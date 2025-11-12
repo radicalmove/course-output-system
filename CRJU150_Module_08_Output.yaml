@@ -1,0 +1,705 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 8
+  title: "Tikanga Māori in the Contemporary Criminal Justice System"
+  material_for_lms:
+    introduction: >-
+      These fundamental differences in approach show us why it's so important to
+      understand tikanga Māori not just as an historical curiosity, but as a living
+      system of law that offers valuable insights for contemporary criminal justice. The
+      focus on restoration, community involvement, and rebalancing relationships
+      provides alternatives to purely punitive approaches and offers pathways toward
+      healing that benefit everyone involved.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Explain why tikanga Māori principles such as utu and muru must inform judicial reasoning in contemporary criminal cases."
+      - "Describe how definitions of harm, victim participation, and community responsibilities differ between tikanga Māori processes and common law sentencing."
+      - "Analyse Māori engagement with adversarial courts and identify practices that enable dialogic, relationship-focused hearings."
+      - "Evaluate how decentralised authority structures within Māori communities can guide institutional reforms in the state justice system."
+      - "Apply tikanga-based reasoning to contemporary criminal justice scenarios to propose restorative responses that uphold mana and collective wellbeing."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection, 150 words, forum post"
+        notes: "Counts toward the 10 percent course total; respond to the Module 8 prompt comparing tikanga-informed remedies with court-based sentencing."
+  module_content:
+    - topic_code: "8.1"
+      topic_title: "Judicial recognition of tikanga Māori in criminal cases"
+      lessons:
+        - lesson_id: "8.1.1"
+          lesson_title: "Utu as a principle courts must recognise"
+          minutes_for_learners: 24
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Why utu matters when courts engage with tikanga"
+            - type: paragraph
+              text: >-
+                Now that we've established the foundational principles of tikanga Māori,
+                we can examine how these principles translate into practice within a
+                criminal justice context. The key principle that governs how justice is
+                restored is utu, a concept that's often misunderstood but absolutely
+                central to understanding tikanga approaches to criminal justice.
+            - type: paragraph
+              text: >-
+                Utu is the principle responsible for how justice occurs and how balance
+                gets restored. Now, utu was often thought about in terms of revenge, and
+                historically in New Zealand there was a movie called Utu, that was all
+                about revenge, bloody revenge, an eye for an eye. That portrayal led to
+                the concept taking on a very negative connotation, where utu was seen as
+                bloody revenge and violent acts designed to avenge harm done to victims'
+                families.
+            - type: paragraph
+              text: >-
+                A more appropriate way of thinking about utu is in terms of reciprocity.
+                Every action has a result and a corresponding action that rebalances. So
+                when there has been a transgression of tikanga and there has been a
+                corresponding influence on mana, there needs to be some sort of action
+                that rebalances that situation, and that action is utu.
+            - type: paragraph
+              text: >-
+                Utu refers to a reciprocal action that rebalances the scales of mana.
+                If, in a criminal justice context, I commit an offence against someone,
+                then that someone needs to exact utu. Their community is also involved in
+                that process of utu. What that looks like might differ depending on the
+                circumstances.
+            - type: paragraph
+              text: >-
+                It's important to understand that utu doesn't necessarily need to be a
+                negative thing. For example, utu might refer to reciprocity for
+                manaakitanga. In a traditional sense, if manuhiri (visitors) came to
+                another community, the tangata whenua (home people) would manaaki those
+                visitors by welcoming them, showing them aroha, and feeding them. Feasts
+                were often used as a way to show manaaki. Because of that, the reflection
+                of mana was higher for the home community, and therefore the visiting
+                community would have wanted to reciprocate or perform utu at some point
+                in order to rebalance their status against the status of the community
+                that had hosted them.
+            - type: paragraph
+              text: >-
+                So utu doesn't necessarily always refer to an offence, but because this is
+                a criminal justice course, we'll talk about it in terms of transgression,
+                rebalancing, and rehabilitation. Utu has strong influences in a
+                restorative approach, a Māori restorative approach to rehabilitation. The
+                mechanisms for restoring balance and rehabilitating are guided by this
+                principle of utu.
+          rise_activities:
+            - type: accordion
+              panels:
+                - title: "Redefining utu"
+                  content_source: "Use two direct sentences from the paragraphs above that emphasise reciprocity rather than revenge."
+                - title: "Community participation"
+                  content_source: "Quote the lines that explain why whānau involvement matters when utu is carried out."
+            - type: reflection_block
+              prompt: >-
+                After reading the lecture excerpt, describe one way a judge could signal
+                they understand utu as reciprocity instead of retaliation. Keep to
+                80–100 words.
+              graded: false
+        - lesson_id: "8.1.2"
+          lesson_title: "Muru and collective remedies"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Understanding muru"
+            - type: paragraph
+              text: >-
+                Utu and transgressions are very community-based, and one mechanism for
+                exacting utu in a criminal justice context was through a process called
+                muru. Muru is a process that can be defined as a ritualistic
+                redistribution of wealth from one community to another.
+            - type: paragraph
+              text: >-
+                The process worked as follows: if one person commits an offence against
+                another, it's a transgression and there's an imbalance of mana. The
+                community's mana is reflected in that action. The victim's whānau has
+                recourse to enter the community of the perpetrator. The perpetrator's
+                community would open their community to the victim's community and place
+                material assets and goods in the open for the victim's family and whānau
+                to take.
+            - type: paragraph
+              text: >-
+                Now, you're probably wondering how that works - why wouldn't the victim's
+                community just completely ransack the community and take more than what's
+                worth the transgression? Because mana was such an important concept, it
+                was always at the back of the community's mind that they must not
+                overstep and therefore have a negative reflection on their mana in
+                return. It could upset the balance of mana should they take more than
+                what was required to rebalance their mana.
+            - type: paragraph
+              text: >-
+                So muru was one way in which communities restored balance for any
+                inappropriate activity. This process demonstrates the sophisticated
+                understanding of justice that exists within tikanga Māori - it's not
+                about punishment for punishment's sake, but about carefully calibrated
+                restoration that maintains the mana of all parties involved.
+          rise_activities:
+            - type: process_block
+              title: "Sequence of a muru response"
+              steps:
+                - "Transgression disrupts mana"
+                - "Victim whānau enters offender community"
+                - "Resources offered for redistribution"
+                - "Balance restored by mutual restraint"
+              instructions: "Keep steps drawn verbatim from the lecture text above."
+            - type: scenario_block
+              prompt: >-
+                Imagine a District Court judge is reviewing a community-led muru plan in
+                a sentencing indication. List two questions the judge should ask to
+                ensure the tikanga process is respected.
+              graded: false
+        - lesson_id: "8.1.3"
+          lesson_title: "Obligations and responsibilities (contemporary practice)"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: paragraph
+              text: >-
+                These foundational principles give rise to specific obligations that shape
+                how justice is understood and practised.
+            - type: paragraph
+              text: >-
+                Manaakitanga represents the obligation to care for those who come into our
+                sphere of influence. This caring reflects our relationships and
+                responsibilities, and maintaining manaakitanga is directly connected to
+                preserving mana. In criminal justice contexts, this principle influences
+                how communities respond to both victims and offenders.
+            - type: paragraph
+              text: >-
+                Kaitiakitanga extends responsibility beyond people to include our
+                environment. This guardianship principle recognises that our obligations
+                encompass the natural world around us, reflecting the interconnected
+                worldview established through whakapapa.
+            - type: paragraph
+              text: >-
+                When applying these principles to criminal justice, several distinctive
+                characteristics emerge that you need to understand for examination
+                purposes. Justice becomes communal in nature - and you can justify this
+                from a Te Tikanga Māori perspective by discussing whakapapa and
+                whakatōhea and that sense of interconnection. When harm occurs, it affects
+                the entire community network, not just individual parties.
+            - type: paragraph
+              text: >-
+                Justice is seen as a process of balancing rather than punishment. This
+                requires discussion of mana and rebalancing the mana where tikanga has
+                been transgressed. It's a collective responsibility to restore that
+                balance, reflecting those interconnected relationships established through
+                the foundational principles. The focus is on restoration rather than
+                retribution.
+            - type: paragraph
+              text: >-
+                Utu serves as the main mechanism of reciprocity for achieving this
+                balance. It's essential to understand that reciprocity in terms of utu
+                extends beyond revenge, and it's not always used in response to negative
+                actions or transgressions against tikanga. Utu might also involve
+                reciprocating manaakitanga, for example. It's a much broader concept of
+                exchange and rebalancing than Western legal systems typically recognise.
+          rise_activities:
+            - type: flip_cards
+              cards:
+                - front: "Manaakitanga"
+                  back: "obligation to care; preserving mana in how communities respond"
+                - front: "Kaitiakitanga"
+                  back: "guardianship that extends responsibilities beyond people"
+        - lesson_id: "8.1.4"
+          lesson_title: "Judicial case note (Moodle)"
+          minutes_for_learners: 35
+          notes:
+            - "Outline guidance for a short written case note analysing how a recent NZ decision referenced tikanga in sentencing."
+            - "Learners post one 250-word case note plus a 100-word peer response; emphasise how judges acknowledge reciprocity and collective remedies."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Highlight how these lessons prepare students for later scenario analysis."
+        heading: "Summary"
+      key_takeaways:
+        - "Courts need to understand utu as reciprocity, not retaliation."
+        - "Muru operationalises community-led restoration under tikanga."
+        - "Judicial reasoning can accommodate collective remedies that uphold mana."
+      summary_text: >-
+        Learners examined utu and muru as restorative principles that courts must
+        recognise when tikanga evidence is presented, focusing on reciprocity,
+        community participation, and mana-preserving outcomes.
+
+    - topic_code: "8.2"
+      topic_title: "Tikanga Māori in sentencing and criminal justice processes"
+      lessons:
+        - lesson_id: "8.2.1"
+          lesson_title: "Defining harm and community responsibility"
+          minutes_for_learners: 18
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Community stakes"
+            - type: paragraph
+              text: >-
+                In tikanga, there's heavy community involvement and responsibility in
+                restorative justice. The entire community has a stake in both the problem
+                and the solution. Within common law, community involvement quite often
+                goes only so far as participation on a jury. Within our state legal
+                system, justice is quite often done separately from community - it's done
+                within the courts, and it's not necessarily interwoven within community
+                life in general.
+            - type: paragraph
+              text: >-
+                In a tikanga sense, harm is committed against the mana of not only the
+                individual but the collective. This gives rise to a collective approach to
+                restorative justice. Everyone's mana is interconnected, so harm to one
+                affects the whole community.
+            - type: paragraph
+              text: >-
+                In a common law context, harm is committed against the Crown, and the
+                victim is often seen as merely a witness to their own offence. Any crime
+                in Aotearoa New Zealand is codified in our Crimes Act. It's only an
+                offence if it's within the Crimes Act, and that crime is therefore an
+                offence against the Crown, not against the individual whom the offence was
+                committed against.
+          rise_activities:
+            - type: flip_cards
+              cards:
+                - front: "Tikanga definition of harm"
+                  back: "Use the exact sentence beginning 'In a tikanga sense, harm is committed...'"
+                - front: "Common law definition of harm"
+                  back: "Use the paragraph describing offences against the Crown."
+            - type: reflection_block
+              prompt: >-
+                Based on the lecture text, outline one sentencing decision point where
+                recognising collective harm would change the outcome. 80–120 words.
+              graded: false
+        - lesson_id: "8.2.2"
+          lesson_title: "Victim roles and outcome goals"
+          minutes_for_learners: 22
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Participation and focus"
+            - type: paragraph
+              text: >-
+                In a tikanga Māori space, the victim has a very important role in the
+                process of utu or rebalancing. Along with that individual's community,
+                there's collective involvement of the victim and the community with both
+                the perpetrator and the perpetrator's community in rebalancing and
+                restoring balance. They come to an agreement as to how it's best to
+                rehabilitate and rebalance the harm that was done.
+            - type: paragraph
+              text: >-
+                In common law, the victim's role is much more limited - they're
+                essentially a witness to what happened to them, rather than an active
+                participant in determining how justice should be achieved.
+            - type: paragraph
+              text: >-
+                Common law restorative justice is generally punishment-focused. It's
+                focused very heavily on the offender and penalising that offender for what
+                they've done. Quite often, it might be a fine, or it involves removing
+                that offender from community and placing them in prison. The idea is that
+                this provides deterrence for the crime they've committed by removing their
+                civil liberties and freedoms, and by removing them from community so they
+                don't commit those crimes again.
+            - type: paragraph
+              text: >-
+                Tikanga Māori is very inquisitorial in nature - it's focused very heavily
+                on maintaining and mending relationships and balance. This goes back to
+                those concepts of whakatōhea, manaakitanga, and kaitiakitanga. Mending
+                relationships is really important, and rebalancing those relationships is
+                the primary goal.
+          rise_activities:
+            - type: matching_activity
+              pairs:
+                - term: "Victim role"
+                  phrase: "Collective participation in utu"
+                - term: "Punishment focus"
+                  phrase: "Deterrence through fines or imprisonment"
+                - term: "Inquisitorial aim"
+                  phrase: "Mending relationships and balance"
+            - type: scenario_block
+              prompt: >-
+                You're advising a probation officer on incorporating victim voice in a
+                post-sentence plan. Using the text above, draft two tikanga-aligned
+                questions they should ask the harmed whānau.
+              graded: false
+        - lesson_id: "8.2.3"
+          lesson_title: "Sentencing comparison workshop"
+          minutes_for_learners: 40
+          notes:
+            - "Set up a Moodle discussion where students map one recent sentencing note against the lecture's collective-harm framework."
+            - "Prompt them to post a 200-word comparison plus a reply suggesting one tikanga-informed adjustment to the sentence."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Provide quick-reference graphic showing harm definitions and outcome goals."
+        heading: "Summary"
+      key_takeaways:
+        - "Harm is collective under tikanga; Crown-centred under common law."
+        - "Victims and whānau participate actively in rebalancing processes."
+        - "Outcome goals emphasise restoration and community wellbeing."
+      summary_text: >-
+        Learners differentiated collective harm, victim participation, and outcome
+        goals across tikanga and common law, building language for sentencing
+        comparisons.
+
+    - topic_code: "8.3"
+      topic_title: "Māori engagement with the criminal courts"
+      lessons:
+        - lesson_id: "8.3.1"
+          lesson_title: "Adversarial and dialogic practices"
+          minutes_for_learners: 23
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Hearing styles"
+            - type: paragraph
+              text: >-
+                The common law criminal justice system is heavily adversarial. Adversarial
+                means that within our court system, our courts are founded on this notion
+                that through argument or through adversarial process, the truth will come
+                out. The judge has a role of adjudicating - they listen impartially to the
+                arguments of either side and through those arguments decide what the truth
+                is.
+            - type: paragraph
+              text: >-
+                From a tikanga Māori perspective, it's more of a dialogue about how
+                relationships ought to be mended and how balance is going to be restored.
+                Much like with our system, it would come down to what facts are known and
+                the veracity of claims. But the focus is on coming to a conclusion as to
+                what's the most likely scenario and then working together to address it.
+            - type: paragraph
+              text: >-
+                Mana dictates social hierarchy, so there would be certain individuals who
+                had the mana to adjudicate in any given situation. That might have been a
+                tohunga (expert) in a particular field, or it might have been a rangatira
+                (chief) of a particular hapū who had the authority to decide what was
+                correct in any given situation through conversation and argument based on
+                tikanga principles and precedent.
+            - type: paragraph
+              text: >-
+                It was never really about punishment - it was more about 'how has this
+                happened and how do we fix the problems it's created?' That said,
+                punishment was sometimes a result of utu. Sometimes violence might be the
+                only reasonable response to violence, for example. But violence, when
+                interrogating these principles, isn't necessarily always the best option in
+                any given situation. While violence might be an option, it also wouldn't
+                mend relationships, and there's also the possibility that if there was a
+                disproportionate form of utu, the balance of mana would swing back even
+                further and work against your favour.
+          rise_activities:
+            - type: sorting_activity
+              prompt: "Sort hearing characteristics into 'Adversarial court' or 'Tikanga dialogue'."
+              items:
+                - label: "Judge as neutral arbiter"
+                - label: "Collective problem-solving"
+                - label: "Mana-based authority"
+                - label: "Punishment as default"
+            - type: reflection_block
+              prompt: >-
+                Using the lecture text, identify one procedural tweak (e.g., order of
+                speakers, involvement of kaumātua) that could make an adversarial hearing
+                feel more dialogic for Māori participants.
+              graded: false
+        - lesson_id: "8.3.2"
+          lesson_title: "Authority structures and court access"
+          minutes_for_learners: 19
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Where decisions sit"
+            - type: paragraph
+              text: >-
+                In a tikanga Māori sense, criminal justice is decentralised. Criminal
+                justice starts at the whānau level. If you think about Māori social
+                structure, authority is bottom-up. It starts with the whānau, the whānau
+                make up hapū (sub-tribes), and then very loosely, hapū make up iwi - those
+                broader political units.
+            - type: paragraph
+              text: >-
+                Criminal justice, because it's very community-based and focused, only
+                works effectively at that community level because of community involvement.
+                The authority starts at the bottom, so how any situation gets restored
+                starts at the bottom. It's very decentralised.
+            - type: paragraph
+              text: >-
+                Within our state legal system, criminal justice is centralised within a
+                central authority structure - within the courts. Our District Court
+                through to the High Court and Court of Appeal represent this centralised
+                approach.
+          rise_activities:
+            - type: timeline
+              description: "Plot the movement from whānau to hapū to iwi alongside the state court hierarchy."
+            - type: scenario_block
+              prompt: >-
+                Draft two questions a court registrar could ask iwi representatives when
+                planning a marae-based appearance to respect decentralised authority.
+              graded: false
+        - lesson_id: "8.3.3"
+          lesson_title: "Putting decentralised authority into practice"
+          minutes_for_learners: 16
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Who leads decision-making?"
+            - type: paragraph
+              text: >-
+                Mana dictates social hierarchy, so there would be certain individuals who
+                had the mana to adjudicate in any given situation. That might have been a
+                tohunga (expert) in a particular field, or it might have been a rangatira
+                (chief) of a particular hapū who had the authority to decide what was
+                correct in any given situation through conversation and argument based on
+                tikanga principles and precedent.
+            - type: paragraph
+              text: >-
+                It was never really about punishment - it was more about 'how has this
+                happened and how do we fix the problems it's created?' That said, punishment
+                was sometimes a result of utu. Sometimes violence might be the only reasonable
+                response to violence, for example. But violence, when interrogating these
+                principles, isn't necessarily always the best option in any given situation.
+                While violence might be an option, it also wouldn't mend relationships, and
+                there's also the possibility that if there was a disproportionate form of utu,
+                the balance of mana would swing back even further and work against your favour.
+          rise_activities:
+            - type: reflection_block
+              prompt: >-
+                Based on the paragraphs above, outline one concrete step a court could
+                take to acknowledge mana-based leadership during a hearing, without
+                compromising judicial function.
+              graded: false
+        - lesson_id: "8.3.5"
+          lesson_title: "Hearing agenda template"
+          minutes_for_learners: 20
+          notes:
+            - "Upload a one-page agenda that sequences speakers to reflect mana-based roles and whānau participation; include one line explaining each choice."
+        - lesson_id: "8.3.4"
+          lesson_title: "Adversarial vs inquisitorial approaches"
+          minutes_for_learners: 18
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: paragraph
+              text: >-
+                The common law criminal justice system is heavily adversarial. Adversarial
+                means that within our court system, our courts are founded on this notion
+                that through argument or through adversarial process, the truth will come
+                out. The judge has a role of adjudicating - they listen impartially to the
+                arguments of either side and through those arguments decide what the truth
+                is.
+            - type: paragraph
+              text: >-
+                From a tikanga Māori perspective, it's more of a dialogue about how
+                relationships ought to be mended and how balance is going to be restored.
+                Much like with our system, it would come down to what facts are known and
+                the veracity of claims. But the focus is on coming to a conclusion as to
+                what's the most likely scenario and then working together to address it.
+        - lesson_id: "8.3.6"
+          lesson_title: "Court design audit"
+          minutes_for_learners: 45
+          notes:
+            - "Learners complete a template reviewing a local courtroom (or published photo) against the dialogue and decentralisation principles above."
+            - "Upload audit plus one tangible suggestion (e.g., seating plan, speaking order) to Moodle; peers comment on feasibility."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Encourage linking observations to Assessment 4 planning."
+        heading: "Summary"
+      key_takeaways:
+        - "Adversarial hearings can be re-shaped toward dialogic practices."
+        - "Mana-based authority and whānau roles improve engagement."
+        - "Decentralised community authority can be acknowledged in central courts."
+      summary_text: >-
+        Learners contrasted adversarial hearings with tikanga-informed dialogues and
+        mapped how decentralised authority can be acknowledged inside centralised
+        courts.
+
+    - topic_code: "8.4"
+      topic_title: "Institutional responses and adaptations"
+      lessons:
+        - lesson_id: "8.4.1"
+          lesson_title: "Rethinking sanctions"
+          minutes_for_learners: 21
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Restorative emphasis"
+            - type: paragraph
+              text: >-
+                These differences indicate how tikanga Māori operates as a way of doing
+                justice. It's very restorative in nature - it's about rebalancing. In our
+                state legal system, there are shifts to create more restorative justice
+                approaches, but traditionally it's been quite punitive.
+            - type: paragraph
+              text: >-
+                Interestingly, imprisoning an individual in a traditional Māori sense
+                wouldn't have been very effective. This comes down to those principles and
+                basic assumptions about the world. One of the worst penalties for a
+                transgression wouldn't have been imprisoning an individual, because
+                imprisoning an individual still maintains connections with community -
+                you're imprisoning them within a community.
+            - type: paragraph
+              text: >-
+                Excluding an individual from the community - locking them out rather than
+                locking them in - would be far more effective punishment. Excluding an
+                individual for committing a heinous crime or transgression against tikanga
+                would be more effective than imprisonment because locking a person out of
+                community severs their connection with their whole identity. Because of
+                concepts like whakatōhea and whakapapa, an individual's identity is bound
+                up with community.
+            - type: paragraph
+              text: >-
+                Within a Western sense - and this is where our common law system comes
+                from - it's much more individualistic, so removing someone from society
+                and placing them in isolation can be seen as punishment. But in a tikanga
+                Māori worldview, where identity is fundamentally communal, exclusion from
+                community represents a much more severe consequence than physical
+                confinement.
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Match the sanction (imprisonment, exclusion, restitution) to the worldview described in the lecture text."
+            - type: reflection_block
+              prompt: >-
+                Identify one institutional policy (e.g., bail, parole, community
+                detention) that could better reflect the communal consequences described
+                above. 100–130 words.
+              graded: false
+        - lesson_id: "8.4.2"
+          lesson_title: "Applying tikanga reasoning to contemporary cases"
+          minutes_for_learners: 26
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Scenario lens"
+            - type: paragraph
+              text: >-
+                Consider the following criminal justice scenario and analyse how it would
+                be approached differently under tikanga Māori versus common law systems:
+            - type: paragraph
+              text: >-
+                Scenario: A 19-year-old university student, Aroha, has been caught
+                shoplifting food from a local supermarket. This is her first offence. She
+                comes from a small rural community and is struggling financially while
+                studying in the city. The store manager is considering whether to press
+                charges.
+            - type: paragraph
+              text: >-
+                Your Task: Create a comparison table showing how this situation would
+                likely be handled under:
+            - type: paragraph
+              text: "A tikanga Māori approach"
+            - type: paragraph
+              text: "A common law approach"
+            - type: paragraph
+              text: "Consider the following aspects:"
+            - type: paragraph
+              text: "Who is considered to be harmed?"
+            - type: paragraph
+              text: "Who is involved in the resolution process?"
+            - type: paragraph
+              text: "What is the primary focus of the response?"
+            - type: paragraph
+              text: "What would constitute an appropriate outcome?"
+            - type: paragraph
+              text: "What role does the community play?"
+            - type: paragraph
+              text: >-
+                | Who is harmed? | The store owner, Aroha herself, both communities (her
+                home community and university community), and the relationships between
+                them. The mana of all parties is affected. | Primarily the store owner
+                (property loss) and the Crown (law has been broken). Aroha is seen as the
+                perpetrator rather than someone who has also been harmed. |
+            - type: paragraph
+              text: >-
+                | Who is involved? | Aroha, her whānau, the store owner, community
+                representatives from both her home and university communities. Extended
+                networks of relationships are engaged. | Aroha, the store owner, police,
+                potentially a judge if charges proceed. Limited community involvement
+                except possibly as jury members. |
+            - type: paragraph
+              text: >-
+                | Primary focus | Restoring balance and relationships. Understanding why
+                the harm occurred and addressing underlying issues. Rebalancing mana for
+                all parties. | Determining guilt and appropriate punishment. Deterring
+                future offending through consequences. |
+            - type: paragraph
+              text: >-
+                | Appropriate outcome | Collaborative solution that might include: Aroha
+                acknowledging harm done, working to restore what was taken, her community
+                supporting her to address financial struggles, ongoing relationship
+                between communities, learning and growth for all parties. | Fine,
+                community service, or criminal conviction. Focus on penalty that fits the
+                crime and serves as deterrent. |
+          rise_activities:
+            - type: scenario_block
+              prompt: >-
+                Extend the Aroha scenario by drafting one tikanga-informed plan the
+                Ministry of Justice could endorse alongside a formal sentence. Include
+                steps for whānau, victims, and state agencies.
+              graded: true
+            - type: checklist
+              title: "Institutional adaptations"
+              items:
+                - "Confirm marae-based conferencing availability"
+                - "Identify support resources for financial hardship"
+                - "Schedule follow-up hui to monitor restored relationships"
+        - lesson_id: "8.4.3"
+          lesson_title: "Policy brief (Major activity)"
+          minutes_for_learners: 60
+          notes:
+            - "Learners submit a 400-word Moodle brief recommending one institutional adaptation (court protocol, corrections policy, or police practice) grounded in Module 8 quotations."
+            - "Require at least two direct references to the lecture text plus one external source; provide rubric focusing on feasibility and tikanga alignment."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Point learners toward Assessment 4 alignment checklist."
+        heading: "Summary"
+      key_takeaways:
+        - "Sanctions can reflect communal identity (exclusion vs imprisonment)."
+        - "Scenario analysis helps translate tikanga reasoning into policy."
+        - "Institutional adaptations should protect mana and relationships."
+      summary_text: >-
+        Learners linked tikanga-based sanctions and applied the Aroha scenario to
+        imagine institution-wide adaptations that protect mana and collective
+        wellbeing.
+
+  module_summary: >-
+    Module 8 focused on how tikanga Māori actively shapes contemporary criminal justice
+    work: learners analysed utu, muru, collective definitions of harm, dialogic hearing
+    practices, decentralised authority, and scenario-based adaptations that justice
+    institutions can adopt.
+  key_takeaways:
+    - "Utu and muru provide reciprocity-focused frameworks that courts must understand when Māori litigants present tikanga evidence."
+    - "Definitions of harm, victim roles, and outcome goals remain collective within tikanga processes, contrasting with Crown-focused sentencing."
+    - "Māori engagement with courts improves when adversarial hearings make space for dialogic, mana-based authority."
+    - "Decentralised whānau and hapū authority structures can guide how state institutions design culturally grounded procedures."
+    - "Scenario analysis (e.g., the Aroha case) shows how restorative adaptations can coexist with formal criminal justice requirements."
+references:
+  - "Jackson, M. (1988). The Māori and the criminal justice system: He whaipaanga hou (A new perspective). Department of Justice."
+  - "Ministry of Justice. (2016). Restorative justice in Aotearoa New Zealand: Best practice framework. Ministry of Justice."
+  - "New Zealand Law Commission. (2001). Māori customs and values in New Zealand law (SP9). New Zealand Law Commission."
+  - "Mead, H. M. (2016). Tikanga Māori: Living by Māori values (Rev. ed.). Huia Publishers."
+  - "Williams, J. (2013). Lex Aotearoa: An heroic attempt to map the Māori dimension in modern New Zealand law. Waikato Law Review, 21(2), 1–34."
+readings:
+  required:
+    - "Jackson, M. (1988). The Māori and the criminal justice system: He whaipaanga hou (A new perspective). Department of Justice."
+    - "Ministry of Justice. (2016). Restorative justice in Aotearoa New Zealand: Best practice framework. Ministry of Justice."
+    - "New Zealand Law Commission. (2001). Māori customs and values in New Zealand law (SP9). New Zealand Law Commission."
+  optional:
+    - "Durie, M. (1998). Te mana, te kāwanatanga: The politics of Māori self-determination. Oxford University Press."
+    - "Williams, J. (2013). Lex Aotearoa: An heroic attempt to map the Māori dimension in modern New Zealand law. Waikato Law Review, 21(2), 1–34."

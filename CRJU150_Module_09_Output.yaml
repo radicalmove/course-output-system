@@ -1,0 +1,1071 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 9
+  title: "Introduction to Statutory Interpretation – Legislation and Reading Statutes"
+  material_for_lms:
+    introduction: >-
+      Statutory interpretation represents one of the most intellectually challenging
+      and practically important areas of legal practice. As we've seen through our
+      various examples - from rugby tackles that might constitute assault, to the
+      meaning of "driving" when someone's in the passenger seat, to whether a USB drive
+      can be considered a "floppy disk" - the application of seemingly clear legislative
+      language to real-world situations often requires sophisticated analysis.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Explain why parliamentary supremacy and the principle of comity shape how courts interpret legislation."
+      - "Describe the life cycle of New Zealand statutes, including royal assent, persistence, and delegated authority."
+      - "Identify the structural features of an Act (purpose clauses, definitions, headings, internal/external aids) and link them to text–context–purpose analysis."
+      - "Analyse real-world scenarios to articulate why statutory interpretation is necessary and how meaning shifts over time."
+      - "Apply the Legislation Act 2019 methodology to read provisions closely and present a reasoned statutory argument in a criminal justice context."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection, 150 words, forum post"
+        notes: "Respond to the Module 9 prompt summarising how you located purpose, text, and context in one statute read this week."
+      - name: "Assessment 4, Interpretation of Tikanga video (prep window)"
+        notes: "20 percent, due in Module 9 / Week 7. Use this module to finalise your storyboard and cite at least one statutory interpretation example in your script."
+  module_content:
+    - topic_code: "9.1"
+      topic_title: "Understanding legislation as a source of law"
+      lessons:
+        - lesson_id: "9.1.1"
+          lesson_title: "Parliamentary supremacy and statutory authority"
+          minutes_for_learners: 26
+          notes:
+            - "[Add relevant imagery of Parliament/Courts relationship]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Balancing Parliament and courts"
+            - type: paragraph
+              text: >-
+                The story of statutory interpretation is really about courts trying to
+                balance two important principles: respecting Parliament's supreme
+                law-making authority whilst ensuring that legislation can be applied fairly
+                in real-world situations. This balance has evolved considerably over the
+                past two centuries.
+            - type: paragraph
+              text: >-
+                Courts have the role to interpret and apply law only, whilst Parliament's
+                job is to create formal sources of law through legislation. This division
+                of labour reflects the principle of comity (C-O-M-I-T-Y) - the idea that
+                different branches of government should respect each other's roles and not
+                overstep their boundaries. Think of it like different departments in a
+                large organisation - each has their specific function, and the system
+                works best when everyone stays in their lane.
+            - type: paragraph
+              text: >-
+                This means courts must be extraordinarily careful not to "legislate from
+                the bench" - they shouldn't interpret legislation so broadly that they're
+                essentially creating new law or going so far beyond what Parliament
+                intended that they're effectively writing new legislation. Instead, their
+                task is to give effect to Parliament's intention when the legislation was
+                created. Think of courts as translators rather than authors - they're
+                trying to understand and apply what Parliament meant, not create something
+                entirely new.
+            - type: subheading
+              text: "Courts' limits in interpretation"
+            - type: paragraph
+              text: >-
+                Courts can interpret statutes, but they cannot amend them. If a court were
+                to ignore Parliament's clear intention and impose their own preferred
+                outcome, this would constitute "judicial legislating from the bench" -
+                essentially, judges making law rather than interpreting it.
+            - type: paragraph
+              text: >-
+                You might wonder - what happens if a judge does overstep and legislates
+                from the bench? Well, all judgments are generally available and reported
+                (or unreported but still accessible). It would be the responsibility of
+                the Crown to challenge such a decision in a higher court, arguing that the
+                judge has exceeded their proper interpretive role.
+            - type: paragraph
+              text: >-
+                "Where it is clear that Parliament has not intended a particular outcome,
+                the courts cannot import it."
+            - type: subheading
+              text: "The courts' interpretive function"
+            - type: paragraph
+              text: >-
+                When we're dealing with statutory interpretation rather than common law
+                development, the court's function becomes quite specific and constrained.
+                The court's clear function in such cases is to give effect to the intention
+                of Parliament. Essentially, it's the court's job to find out what
+                Parliament's intention was in creating that law - what is the objective of
+                that piece of legislation and that particular provision - and then apply
+                that understanding.
+            - type: paragraph
+              text: >-
+                So the courts have a purely interpretive function. They can't make law.
+                They can't amend legislation. Going back to our sports assault example,
+                where the text and wording of the provision suggests quite clearly that
+                there has been an assault, but it would be ridiculous to suggest that
+                Parliament intended that an assault on a sports field ought to be covered
+                by the offence, the court needs to somehow figure out whether Parliament in
+                fact did intend for the crime of assault to be made out in sporting
+                situations.
+            - type: paragraph
+              text: >-
+                Now, it's not always clear what Parliament's intention was. Some pieces of
+                legislation have a section that defines their purpose. Some don't. Some
+                pieces of legislation, especially older ones, make it really difficult to
+                find the parliamentary debates, and from those debates to determine what
+                Parliament's intention actually was. So over time, the courts have had to
+                develop consistent approaches to interpreting legislation in order to give
+                effect to what Parliament's intention was.
+            - type: paragraph
+              text: >-
+                Parliament's intention can be determined through several sources: Hansard
+                debates; the overall form and structure of the legislation and what it's
+                trying to achieve; and the broader context of related legislation and legal
+                principles.
+            - type: subheading
+              text: "Statutes that stay in force"
+            - type: paragraph
+              text: >-
+                Parliament is supreme in our legal system. Unlike countries with
+                constitutional courts that can strike down legislation, Parliament's laws
+                represent the final word - they are the highest law-making authority in
+                our state legal system. Once legislation goes through the formal law-making
+                process, it remains law until Parliament changes or repeals it through
+                another formal process. This principle of "no desuetude" means some
+                legislation can remain in force for decades or even centuries, creating
+                fascinating challenges when language and society change over time. You
+                might encounter really old pieces of legislation with archaic language or
+                references to things no longer in common usage, but they remain valid law
+                until Parliament formally changes them.
+            - type: paragraph
+              text: >-
+                With these boundaries clarified, review the reading below, then complete
+                the quick checks to consolidate the relationship between parliamentary
+                supremacy, comity, and courts’ limits.
+          reading:
+            label: "Required reading"
+            citation: "McGee, D. (2017). Parliamentary Practice in New Zealand (4th ed.). Oratia."
+            learner_instructions:
+              - "📖 Required reading: Parliamentary practice"
+              - "As you read, note how comity and parliamentary supremacy are described."
+              - "⏱ Approximate time: 10–15 minutes."
+          rise_activities:
+            - type: accordion
+              panels:
+                - title: "Comity in plain words"
+                  content_source: "Use the paragraph describing courts as translators; keep sentences verbatim."
+                - title: "No desuetude"
+                  content_source: "Use two sentences from the paragraph on statutes staying in force."
+            - type: reflection_block
+              prompt: >-
+                In 80–100 words, explain how the principle of comity would shape your
+                tone when writing to a client who wants a judge to "change" an Act.
+              graded: false
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Parliament's intention must be honoured unless a court finds the statute unconstitutional."
+                  correct_answer: "False"
+                - prompt: "Old statutes can stay operative for centuries until formally repealed."
+                  correct_answer: "True"
+        - lesson_id: "9.1.2"
+          lesson_title: "H5P Branching scenario: Parliamentary intention adviser"
+          minutes_for_learners: 25
+          notes:
+            - "Interactive, self-managed branching scenario embedded in Moodle (no facilitator marking)."
+            - "Scenario: a client insists a judge should 'change' an Act; choose advice steps that respect comity and courts’ translator role."
+            - "Branches check for: citing courts’ interpretive function, recommending legislative/policy route, and selecting one external aid (Hansard, legislative history)."
+            - "Immediate feedback with brief quotes from the lesson; auto-scored with a 70 percent pass threshold recorded in gradebook."
+            - "Completion rule: achieve ≥70 percent; learners receive a downloadable memo skeleton populated with their correct choices."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Reinforce glossary: comity, parliamentary supremacy, desuetude"
+        heading: "Summary"
+      key_takeaways:
+        - "Courts translate, not create, Parliament’s intention."
+        - "No desuetude keeps old statutes alive until repeal."
+        - "Comity guides restraint between branches of government."
+      summary_text: >-
+        This topic set the constitutional stage for statutory interpretation. Learners
+        examined Parliament’s supremacy and the principle of comity, clarified that
+        courts interpret rather than amend legislation, and saw why "no desuetude"
+        means Acts remain in force until Parliament repeals them. Together these ideas
+        explain why judges act as careful translators of Parliament’s intention while
+        applying statutes to contemporary facts.
+
+    - topic_code: "9.2"
+      topic_title: "The legislative process and delegated authority"
+      lessons:
+        - lesson_id: "9.2.1"
+          lesson_title: "Royal assent and persistence"
+          minutes_for_learners: 18
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Lifecycle and persistence"
+            - type: paragraph
+              text: >-
+                There's also what's called "desuetude" - essentially an archaic word for
+                disuse or discontinuance. Here's the crucial point: legislation has the
+                force of law regardless of whether it hasn't been used for decades. Once
+                legislation has passed, it receives royal assent and becomes law. It
+                remains law until another legislative process repeals or extinguishes that
+                particular statute.
+            - type: paragraph
+              text: >-
+                This situation stems from the notion of parliamentary supremacy. Because
+                Parliament is sovereign, and legislation is the manifestation of
+                Parliament's will, legislation stays in force until it's Parliament's will
+                to amend or extinguish it. Parliament doesn't automatically review and
+                update every piece of legislation as technology advances.
+          rise_activities:
+            - type: sorting_activity
+              prompt: "Sort the lifecycle steps of an Act."
+              items:
+                - label: "Bill passed"
+                - label: "Royal assent"
+                - label: "Statute in force until repealed"
+                - label: "Subsequent amending Act"
+            - type: reflection_block
+              prompt: >-
+                Describe one risk of relying on Parliament to revisit outdated statutes
+                only through formal repeal.
+              graded: false
+        - lesson_id: "9.2.2"
+          lesson_title: "Delegated bodies and statutory responsibilities"
+          minutes_for_learners: 17
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Delegated authority in practice"
+            - type: paragraph
+              text: >-
+                The Film and Literature Board of Review is a statutory body - it's a
+                creature of legislation, created by statute and having delegated authority
+                from Parliament. You'll recall from our earlier discussions that
+                legislation can delegate authority and create statutory bodies with
+                specific rights and powers conferred by statute. This particular board is
+                responsible for reviewing every piece of film and literature that is to be
+                sold, premiered, or viewed in New Zealand, based on factors set out in the
+                Films, Videos, and Publications Classification Act 1993.
+            - type: paragraph
+              text: >-
+                The board essentially provides the ratings you see - whether it's for
+                general audience, restricted 16, R18, and so on. If material doesn't meet
+                the requirements or contravenes the legislation's provisions, the board can
+                ban it from release in New Zealand. Everything centres on whether material
+                is deemed "objectionable" under the Act - this is the main purpose and
+                central concept of the legislation.
+          rise_activities:
+            - type: accordion
+              panels:
+                - title: "Statutory body"
+                  content_source: "Use the sentence explaining the Board as a creature of legislation."
+                - title: "Objectionable material"
+                  content_source: "Use the final sentence describing the Act's central concept."
+            - type: scenario_block
+              prompt: >-
+                List two questions you would ask a statutory board to confirm whether it is
+                acting within the authority Parliament delegated.
+          reading:
+            label: "Required reading"
+            citation: "Ministry of Justice. (2019). Guide to Subordinate Legislation."
+            learner_instructions:
+              - "📖 Required reading: Delegated legislation overview"
+              - "Skim the sections on regulation‑making powers and controls."
+              - "⏱ Approximate time: 10 minutes."
+        - lesson_id: "9.2.3"
+          lesson_title: "Statute lifecycle explainer (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Deliverable: Upload a single-page lifecycle map for an assigned statute (bill stage → royal assent → persistence until repeal → any delegation instruments)."
+            - "Completion rule: Upload lifecycle map (auto‑completion in Moodle; no facilitator marking)."
+            - "Optional peer interaction: Add one comment suggesting an additional delegated instrument or control mechanism."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Select a New Zealand statute. Produce a one‑page map showing: (1) bill
+                stage and enactment; (2) royal assent; (3) persistence until repeal (note
+                that no desuetude applies); and (4) any delegated instruments (regulations,
+                orders, rules) plus the empowering provision. Include one line explaining
+                how the delegated authority is controlled.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Title (Act, year). • Enactment path → Royal assent → “In force until
+                repeal” note. • Delegated instruments: list instrument type + section
+                number granting power (e.g., s 56(1) empowers regulations). • Control:
+                note scrutiny or disallowance mechanism.
+            - type: paragraph
+              text: >-
+                Example (skeleton): Films, Videos, and Publications Classification Act
+                1993 → Royal assent (date) → Remains in force until amendment/repeal →
+                Regulations under s X; Guidelines issued under s Y → LDAC/Regulations
+                Review Committee oversight.
+          rise_activities:
+            - type: process_block
+              title: "Submission steps"
+              steps:
+                - "Choose statute and locate empowering provisions."
+                - "Draft lifecycle map and add one‑line control note."
+                - "Upload PDF/image; optionally comment on a peer’s map."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Link this topic to Assessment 4 storyboard requirements"
+        heading: "Summary"
+      key_takeaways:
+        - "Lifecycle spans bill → assent → persistence until repeal."
+        - "Delegation empowers statutory bodies within defined authority."
+        - "Short, structured drills reinforce lifecycle recall and feedback."
+      summary_text: >-
+        This topic clarified how Acts become and remain law and how Parliament can
+        delegate powers to specialist bodies. Learners linked royal assent to
+        persistence (no desuetude), examined a statutory board’s mandate under the
+        Films, Videos, and Publications Classification Act 1993, and practiced
+        distinguishing core legislation from delegated instruments.
+
+    - topic_code: "9.3"
+      topic_title: "Structure and anatomy of legislation"
+      lessons:
+        - lesson_id: "9.3.1"
+          lesson_title: "Text, purpose, and context"
+          minutes_for_learners: 24
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Section 10 framework"
+            - type: paragraph
+              text: >-
+                Statutory interpretation in New Zealand is governed by section 10 of the
+                Legislation Act 2019. The three fundamental elements you need to remember
+                from that piece of legislation are text, context, and purpose.
+            - type: paragraph
+              text: >-
+                The legislation doesn't restrict you to looking only at the words within
+                the statute itself. You're able to look beyond the legislation to examine
+                external context - what are sometimes called external aids. These might
+                include parliamentary debates (Hansard), although these aren't always
+                readily available, particularly for older legislation. You can also examine
+                the legislative history - how a particular piece of legislation has evolved
+                over time through previous versions and amendments.
+            - type: paragraph
+              text: >-
+                Examples of external context include societal values at the time the
+                legislation was passed, parliamentary debates (though these aren't always
+                readily available, particularly for older historical legislation),
+                ministerial press releases, legislative history, related statutes, and
+                international instruments. When you're reading a piece of legislation and
+                looking at the broader picture, you're cross-referencing both internal
+                context (the words and structure of the Act itself) and external context
+                with purpose and text.
+          rise_activities:
+            - type: matching_activity
+              pairs:
+                - term: "Text"
+                  phrase: "The actual words Parliament has chosen to use."
+                - term: "Context"
+                  phrase: "Internal and external clues ranging from headings to societal values."
+                - term: "Purpose"
+                  phrase: "What Parliament was trying to achieve when the Act was passed."
+            - type: reflection_block
+              prompt: >-
+                Identify one internal aid and one external aid you can use when briefing a
+                supervisor on a new statute.
+              graded: false
+          readings:
+            - label: "Reading"
+              citation: "Burrows, J. & Carter, R. (2018). Statute Law in New Zealand (6th ed.). LexisNexis."
+              learner_instructions:
+                - "📖 Reading: Purposive approach overview"
+                - "Focus on text–purpose–context and the use of internal/external aids."
+                - "⏱ Approximate time: 10 minutes."
+            - label: "Reading"
+              citation: "Legislation Design and Advisory Committee. (2021). Legislation Guidelines."
+              learner_instructions:
+                - "📖 Reading: Drafting guidance"
+                - "Skim relevant sections on purpose clauses and context."
+                - "⏱ Approximate time: 5–10 minutes."
+        - lesson_id: "9.3.2"
+          lesson_title: "Advocacy and the adversarial system"
+          minutes_for_learners: 18
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Advocacy realities"
+            - type: paragraph
+              text: >-
+                Before we dive into the practical methodology of statutory interpretation, it's worth understanding something fundamental about how legal advocacy works - and this applies whether you're training to become lawyers or working in other professional contexts where you need to interpret and apply legislation.
+            - type: paragraph
+              text: >-
+                In our legal system, you don't have to personally believe in every argument you make on behalf of a client. This might seem counterintuitive at first, but it's actually a cornerstone of how justice operates. Your role as an advocate is to secure the best possible outcome for your client within the limits of the law, regardless of your personal views about their situation.
+            - type: paragraph
+              text: >-
+                Yes, you must always abide by the law - that's non-negotiable. But within those legal boundaries, your job is advocacy. If the limits of the law seem unjust, or if the most just outcome appears to lie beyond what current law allows, then that becomes a matter for policy advocacy or legislative change. But when you're interpreting and applying existing law, your role is to work within the system as it currently stands.
+            - type: paragraph
+              text: >-
+                There are important ethical considerations around access to justice that flow from this. In civil matters, you might encounter contingency fee arrangements - where a lawyer agrees to take a case without upfront payment, instead receiving a percentage of any successful outcome. However, this arrangement generally isn't available in criminal proceedings, as it could create problematic ethical conflicts.
+            - type: paragraph
+              text: >-
+                The reality is that legal representation often follows a "you get what you pay for" principle. The most experienced barristers - the King's Counsel at the top of their profession - command higher fees than entry-level practitioners. This creates genuine access to justice concerns, even with legal aid systems that only cover certain amounts. Everyone has the constitutional right to representation and to have their voice heard in court, but the quality of that representation can vary significantly based on what someone can afford.
+          rise_activities:
+            - type: reflection_block
+              prompt: "Name one way advocacy ethics might affect how you frame a statutory argument for a client."
+              graded: false
+        - lesson_id: "9.3.3"
+          lesson_title: "Reading strategy and context"
+          minutes_for_learners: 16
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Reading strategy"
+            - type: paragraph
+              text: >-
+                Now let's get more specific about how context works in practice. Ascertaining context is absolutely crucial for developing how you're going to interpret any particular provision. We need to distinguish between internal context and external context, as both play important roles in your analysis.
+            - type: paragraph
+              text: >-
+                Internal context can be used to establish the appropriate definition of a particular phrase by looking at the immediate words that surround the words you're trying to interpret. This immediate context might be the specific section or provision you're working with. Ask yourself: what is this provision trying to achieve? Look at any subheadings, examine the surrounding words - do they give you clues about what your target words ought to mean?
+            - type: paragraph
+              text: >-
+                This process of using context to understand meaning is something you already do naturally in everyday conversation. Because of the broad nature of the English language and the multiple meanings that any number of words can have, you're constantly making assumptions about what particular words mean based on the context in which they're used. You do this automatically, without even realising it.
+            - type: paragraph
+              text: >-
+                What we're doing with statutory interpretation is creating a more systematic method for applying this natural skill to the more abstract situation of interpreting words on paper. You already have the ability to understand context - you just need to take that skill out of casual conversation and apply it methodically to statutory interpretation while developing your legal arguments.
+            - type: paragraph
+              text: >-
+                The approach I would take in an exam:
+            - type: paragraph
+              text: >-
+                First read-through: Read through all the information available once, quickly, to get a good gist of what all the information is.
+            - type: paragraph
+              text: >-
+                Second read-through: Read through a second time, maybe get a highlighter out, and start thinking about what points or what clues you think might be relevant when it comes to articulating your answer.
+            - type: paragraph
+              text: >-
+                Issue identification: As you're reading through that second time, you'll start to get a feel for what you think the issue is.
+            - type: paragraph
+              text: >-
+                Quite often in an exam, you'll be given additional information - you might be given Hansard debates or excerpts from Hansard debates. You might not. If you don't get more information, then the only aids you can look at, the only clues you can use, are internal ones. Work with what you've got to make your argument.
+          rise_activities:
+            - type: process_block
+              title: "Reading strategy"
+              steps:
+                - "First read-through: Read through all the information available once, quickly, to get a good gist of what all the information is."
+                - "Second read-through: Read through a second time, maybe get a highlighter out, and start thinking about what points or what clues you think might be relevant when it comes to articulating your answer."
+                - "Issue identification: As you're reading through that second time, you'll start to get a feel for what you think the issue is."
+        - lesson_id: "9.3.4"
+          lesson_title: "External aids: Hansard and history"
+          minutes_for_learners: 14
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "External aids"
+            - type: paragraph
+              text: >-
+                The legislation doesn't restrict you to looking only at the words within
+                the statute itself. You're able to look beyond the legislation to examine
+                external context - what are sometimes called external aids. These might
+                include parliamentary debates (Hansard), although these aren't always
+                readily available, particularly for older legislation. You can also
+                examine the legislative history - how a particular piece of legislation
+                has evolved over time through previous versions and amendments.
+            - type: paragraph
+              text: >-
+                Examples of external context include societal values at the time the
+                legislation was passed, parliamentary debates (though these aren't always
+                readily available, particularly for older historical legislation),
+                ministerial press releases, legislative history, related statutes, and
+                international instruments.
+            - type: paragraph
+              text: >-
+                We also have declarations, such as the UN Declaration on the Rights of
+                Indigenous Peoples. A declaration is not binding in the way a treaty is,
+                but once Aotearoa has signalled support for it, the declaration still exerts
+                a powerful normative influence when courts and practitioners are
+                interpreting legislation.
+            - type: paragraph
+              text: >-
+                When analysing a problem, start with internal clues, then move to the
+                external context the question gives you. If you're provided with Hansard
+                excerpts, ministerial press releases, or social context, fold those into
+                your text–purpose–context reasoning. If you are not given those aids in an
+                exam scenario, you must rely on the internal aids available – you cannot
+                cite material you haven't been provided with.
+          rise_activities:
+            - type: matching_activity
+              pairs:
+                - term: "Hansard"
+                  phrase: "Parliamentary debates that can evidence purpose."
+                - term: "Legislative history"
+                  phrase: "Evolution of a provision through versions and amendments."
+                - term: "Related statutes"
+                  phrase: "Neighbouring Acts informing context."
+                - term: "International instruments"
+                  phrase: "External materials that may guide meaning."
+        - lesson_id: "9.3.5"
+          lesson_title: "Moodle glossary: Internal vs external aids (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Deliverable: Post a glossary entry classifying six interpretive aids (internal/external) with a one‑line use‑case for each; tag 'M9‑Aids'."
+            - "Peer interaction: Add one constructive comment to a peer's entry suggesting an additional aid or refining a use‑case."
+            - "Completion rule: Entry + one peer comment (auto‑completion in Moodle; no facilitator marking)."
+            - "Suggested aids: purpose clause, definition section, long title, headings, neighbouring clauses, Hansard, legislative history, ministerial press release, related statutes, international instruments."
+            - "Aim for concise, practice‑ready phrasing (10–15 words per use‑case)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Using the materials from this topic, classify six interpretive aids as
+                "internal" or "external" and write one line explaining the use‑case for
+                each item (how and when you would cite it). Then export your list to the
+                Moodle glossary under “Interpretive aids – Module 9”.
+            - type: subheading
+              text: "Items to classify"
+            - type: paragraph
+              text: >-
+                Choose from: purpose clause, definition section, long title, headings,
+                neighbouring clauses, Hansard, legislative history, ministerial press
+                release, related statutes, international instruments. Add one of your own
+                if useful in your area of practice.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Internal – Definition section: anchors meaning for contested words.
+                External – Hansard: evidences parliamentary purpose where available.
+          rise_activities:
+            - type: process_block
+              title: "Drill steps"
+              steps:
+                - "Pick six aids to classify (include at least two internal and two external)."
+                - "Write a one‑line use‑case for each (10–15 words)."
+                - "Export your list to the Moodle glossary (tag: M9‑Aids)."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Recommend learners bookmark section 10 Legislation Act 2019"
+        heading: "Summary"
+      key_takeaways:
+        - "Section 10 requires text–purpose–context triangulation."
+        - "Internal and external aids illuminate intended meaning."
+        - "Keep a personal glossary to speed future analysis."
+      summary_text: >-
+        This topic introduced section 10 of the Legislation Act 2019 and the
+        structured use of text, purpose, and context. Learners contrasted internal
+        context (headings, neighbouring clauses) with external aids (Hansard,
+        legislative history, related statutes, international instruments) and tied
+        these tools to practical reading strategies and advocacy realities.
+
+    - topic_code: "9.4"
+      topic_title: "Why statutory interpretation is necessary"
+      lessons:
+        - lesson_id: "9.4.1"
+          lesson_title: "Assault on the field"
+          minutes_for_learners: 22
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Assault example"
+            - type: paragraph
+              text: >-
+                Let's start with a practical example to illustrate why statutory
+                interpretation matters. Consider this excerpt from the Crimes Act 1961,
+                which defines the offence of common assault:
+            - type: paragraph
+              text: |-
+                Section 196: Common assault  
+                Everyone is liable to imprisonment for a term not exceeding one year who assaults any other person.
+            - type: paragraph
+              text: >-
+                To establish this offence, we need to understand what "assault" actually
+                means for the purposes of this Act. This leads us to the interpretation
+                section of the legislation.
+            - type: paragraph
+              text: |-
+                Section 2: Interpretation of assault  
+                "Assault" means the act of intentionally applying or attempting to apply force to the person of another, directly or indirectly, or threatening by any act or gesture to apply such force to the person of another, if the person making the threat has, or causes the other to believe on reasonable grounds that he or she has, present ability to effect his or her purpose.
+            - type: paragraph
+              text: >-
+                Now, let's test this definition with a scenario. Picture this: it's a
+                football match, nearing the end of the final quarter. The opposition has
+                the ball and is likely to score the tie-breaking point. There's only one
+                defence player from your team close enough to the opposition player with
+                the ball. In attempting to intercept the ball, the defence player's
+                shoulder makes contact with the opposition player briefly. This contact
+                causes the opposition player to topple over.
+            - type: paragraph
+              text: >-
+                Some of you might say yes - there's physical contact with force, and it
+                appears intentional. Others might argue that it's not really assault
+                because it's part of the game, like in a boxing match where both
+                participants have consented to the activity. Even if it's an illegal tackle,
+                it's still within the context of a legitimate sporting activity.
+            - type: paragraph
+              text: >-
+                This example demonstrates why statutory interpretation is such a vital
+                skill for legal practitioners. The words of a statute may seem clear on
+                their face, but their application to real-world situations often requires
+                careful analysis of Parliament's underlying purpose.
+            - type: paragraph
+              text: >-
+                This approach demonstrates how courts resolve legislative inconsistencies
+                by looking beyond the literal wording to the broader purpose of the
+                legislation. Rather than getting caught up in technical compliance with
+                one provision versus another, the court focused on what Parliament was
+                ultimately trying to achieve - determining the voter's genuine intention.
+          rise_activities:
+            - type: scenario_block
+              title: "Sport or assault?"
+              prompt: >-
+                Using the quoted sections, draft two sentences that explain how consent
+                affects the statutory definition of assault in the rugby scenario.
+              graded: false
+            - type: reflection_block
+              prompt: "Identify another everyday activity where literal wording could mislead." 
+              graded: false
+        - lesson_id: "9.4.2"
+          lesson_title: "Common reasons for statutory interpretation"
+          minutes_for_learners: 18
+          notes:
+            - "[Add relevant image of semantic drift examples]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Why interpretation is necessary"
+            - type: paragraph
+              text: >-
+                First, there's the imprecise nature of language itself. Words often have
+                multiple meanings, and their meanings can shift dramatically over time
+                through what we call semantic drift. Second, you get potential
+                inconsistencies - sometimes within a single statute, but also between
+                different statutes that might conflict with each other. Finally, there's
+                the passage of time, which creates some of the most interesting
+                interpretive challenges.
+            - type: paragraph
+              text: >-
+                One of the fundamental reasons that gives rise to a need for statutory
+                interpretation on an ongoing basis, even if a piece of legislation has
+                been drafted to perfection, is the nature of language itself. Language is
+                inherently imprecise, and this creates ongoing challenges for legal
+                interpretation.
+            - type: paragraph
+              text: >-
+                This principle was articulated in the English case C-Food Court Estates
+                Limited v Asher, where the court stated that "the English language is not
+                an instrument of mathematical precision." While this is a British case, it
+                has been accepted as relevant in our jurisdiction and captures a
+                fundamental truth about legislative drafting.
+            - type: paragraph
+              text: >-
+                There are several reasons why language cannot achieve mathematical
+                precision. Defining words is genuinely difficult because words often have
+                multiple meanings depending on context. Take the word "novel," for
+                example. It can mean a fictional book of a particular length, or it can be
+                an adjective meaning something new or original - as in "novel
+                coronavirus," referring to a new virus. In legal contexts, this ambiguity
+                becomes particularly problematic. Consider the word "vehicle" - does it
+                include bicycles? Wheelchairs? Shopping trolleys? The answer depends
+                entirely on the context and purpose of the particular legislation.
+            - type: paragraph
+              text: >-
+                Language is a living thing that's constantly evolving and developing. One
+                particularly fascinating aspect of this evolution is semantic drift - the
+                process by which word usage changes over time, often to the point where
+                modern usage is completely different from the original meaning. Consider
+                the word "nice." Originally, "nice" meant foolish, ignorant, frivolous, or
+                senseless. The semantic journey of this word is remarkable. Another
+                striking example is the word "gay." Originally it meant light-hearted,
+                joyous, bright and showy. It started shifting towards more negative
+                connotations in the 17th century, when it was used to refer to
+                prostitutes, womanisers, and brothels - a "gay house" was a pleasure
+                house. By the mid-20th century, the word had come to refer to homosexuals,
+                which is still in use. But in contemporary times, there's been another
+                semantic shift, and the term is sometimes used as a derogatory synonym for
+                silly, dumb, or boring.
+          rise_activities:
+            - type: sorting_activity
+              prompt: "Sort common interpretation challenges"
+              items:
+                - label: "Imprecise language / multiple meanings"
+                - label: "Inconsistencies within / between statutes"
+                - label: "Passage of time and semantic drift"
+            - type: flip_cards
+              cards:
+                - front: "Multiple meanings"
+                  back: '"Novel" as book vs "novel" as new; "vehicle" depends on legislative purpose.'
+                - front: "Semantic drift"
+                  back: '"Nice" once meant foolish; "gay" shifted from joyous to other meanings over centuries.'
+        - lesson_id: "9.4.3"
+          lesson_title: "Transport Safety Act 1920 — approaches in practice"
+          minutes_for_learners: 18
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Transport Safety Act example"
+            - type: paragraph
+              text: >-
+                Scenario: The Fictional Transport Safety Act 1920 contains a provision
+                stating: "No person shall operate a motor vehicle on any public highway
+                without proper illumination during hours of darkness."
+            - type: paragraph
+              text: >-
+                In 2024, this provision is being applied to three different situations:
+            - type: paragraph
+              text: >-
+                A traditional petrol car with broken headlights
+            - type: paragraph
+              text: >-
+                An electric scooter being ridden at night without lights
+            - type: paragraph
+              text: >-
+                A horse-drawn carriage without lanterns
+            - type: paragraph
+              text: >-
+                Literal Rule Analysis:
+            - type: paragraph
+              text: >-
+                Petrol car: Clearly covered - "motor vehicle" in 1920 would have meant
+                petrol-powered cars, and this situation fits perfectly within the literal
+                wording.
+            - type: paragraph
+              text: >-
+                Electric scooter: Problematic - while technically a "motor vehicle" by
+                today's standards, this wasn't contemplated in 1920. Literal
+                interpretation might exclude it as it wasn't within the ordinary meaning
+                of "motor vehicle" at the time of drafting.
+            - type: paragraph
+              text: >-
+                Horse-drawn carriage: Not covered - doesn't fit the literal meaning of
+                "motor vehicle" as understood in 1920.
+            - type: paragraph
+              text: >-
+                Golden Rule Analysis:
+            - type: paragraph
+              text: >-
+                No clear absurdities arise from literal interpretation that would trigger
+                the golden rule. The literal meanings, while potentially excluding modern
+                vehicles, don't create the kind of obvious anomaly that would require
+                departure from the text.
+            - type: paragraph
+              text: >-
+                Purposive Approach Analysis:
+            - type: paragraph
+              text: >-
+                Parliament's purpose was clearly road safety - ensuring vehicles operating
+                in darkness have adequate lighting to prevent accidents. Under this
+                approach:
+            - type: paragraph
+              text: >-
+                Petrol car: Clearly covered and violates the provision
+            - type: paragraph
+              text: >-
+                Electric scooter: Should be covered as it falls within the safety
+                purpose, even though not literally contemplated in 1920
+            - type: paragraph
+              text: >-
+                Horse-drawn carriage: Should be covered as it presents the same safety
+                risks the legislation was designed to address
+          rise_activities:
+            - type: scenario_block
+              prompt: >-
+                In two sentences, explain how the purposive approach reaches a different
+                outcome than the literal rule for the electric scooter.
+              graded: true
+        - lesson_id: "9.4.4"
+          lesson_title: "Semantic drift case bank (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Deliverable: Post two examples of semantic drift and a one‑sentence interpretive implication for each to the Moodle glossary; tag 'M9‑Drift'."
+            - "Peer interaction: Comment once on a peer entry by proposing a statute where the drift could matter."
+            - "Completion rule: Entry + one peer comment (auto‑completion in Moodle; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Choose two words that have shifted in meaning over time (semantic drift).
+                For each word, provide the earlier meaning, the modern meaning, and a
+                one‑sentence note on how the drift could mislead literal readings without
+                purpose and context.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Example – "nice": earlier = foolish/fastidious → modern = agreeable; interpretive
+                risk: literal reliance on historical sense could distort intent in older
+                Acts unless purpose shows contemporary usage.
+            - type: paragraph
+              text: >-
+                Example – "gay": earlier = joyous/showy → mid‑20th‑century = homosexual; interpretive
+                risk: ordinary meaning varies by era, so section 10 requires context and
+                purpose to anchor usage.
+          rise_activities:
+            - type: process_block
+              title: "Submission steps"
+              steps:
+                - "Find two drift examples (include source/era if possible)."
+                - "Write one‑sentence interpretive implication for each."
+                - "Post to glossary (tag: M9‑Drift) and add one peer comment."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Prompt learners to collect examples for Assessment 4 scripts"
+        heading: "Summary"
+      key_takeaways:
+        - "Literal text often misleads without context."
+        - "Consent and purpose reshape offences like assault."
+        - "Scenarios sharpen statutory argument skills."
+      summary_text: >-
+        Using assault and road-safety examples, this topic showed why words alone
+        are insufficient without purpose and context. Learners explored language’s
+        imprecision, inconsistencies, and the passage of time (including semantic
+        drift), and compared literal, golden, and purposive outcomes in practice.
+
+    - topic_code: "9.5"
+      topic_title: "Finding and reading statutes"
+      lessons:
+        - lesson_id: "9.5.1"
+          lesson_title: "Working through section 210"
+          minutes_for_learners: 28
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Section 210 — abduction of young person"
+            - type: paragraph
+              text: >-
+                Let's work with a real piece of legislation that came from an actual case.
+                This is section 210 of the Crimes Act 1961, which dealt with "abduction of
+                a young person under the age of 16". This section has since been repealed,
+                but it provides an excellent example for our purposes.
+            - type: paragraph
+              text: |-
+                Section 210 - Abduction of young person under 16
+
+                (1) Everyone is liable to imprisonment for a term not exceeding 7 years who, with intent to deprive a parent or guardian or other person having the lawful care or charge of any child under the age of 16 years of the possession of the child, or with intent to have sexual intercourse with any child being a girl under the age of 16 years, unlawfully takes or entices away or detains the child, or receives the child knowing that the child has been so taken or enticed away or detained.
+
+                (2) It is immaterial whether or not the child consents or is taken or goes willingly or at the child's own suggestion, or whether or not the offender believes the child to be of or over the age of 16 years.
+
+                (3) No one shall be convicted of an offence against this section who gets possession of any child claiming in good faith a right to the possession of the child.
+            - type: paragraph
+              text: >-
+                You'll notice the language is quite anachronistic. We don't talk about
+                children in terms of "possession" anymore - we don't consider that we have
+                ownership over children. This reflects the age of this legislation and the
+                social context in which it was written.
+            - type: paragraph
+              text: >-
+                Before we look at our scenario, we need to consider what the purpose of
+                this section might be. This provision appears designed to criminalise
+                kidnapping, but it extends beyond simple kidnapping scenarios. It could
+                also be relevant in custody situations, particularly where there's been a
+                breakdown in arrangements and children aren't being returned when they're
+                supposed to be.
+          rise_activities:
+            - type: checklist
+              title: "Reading a section"
+              items:
+                - "Highlight the operative verbs in subsection (1)."
+                - "Underline every defence or exception in the text."
+                - "Note one anachronistic term you would flag for plain-language review."
+            - type: reflection_block
+              prompt: >-
+                Describe how subsection (3) might influence your advice to a client in a
+                shared-care dispute.
+              graded: false
+        - lesson_id: "9.5.3"
+          lesson_title: "AISLA: Ambulatory approach coach (Major activity)"
+          minutes_for_learners: 20
+          notes:
+            - "Interactive coach: AISLA guides the two‑condition ambulatory test and checks examples (e.g., floppy disk → USB; carriage → bicycle)."
+            - "Completion rule: Finish all coach checkpoints; auto‑completion recorded in Moodle (no facilitator marking)."
+            - "Optional: Download your AISLA summary and attach to your notes."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Work with AISLA to apply the ambulatory approach. For each example, decide
+                whether (1) the development fits within the statute’s purpose, and (2) the
+                words can stretch to cover the new development. Use the prompts to practise
+                concise statutory reasoning.
+            - type: subheading
+              text: "Examples you may encounter"
+            - type: paragraph
+              text: >-
+                Storage media: floppy disk → USB drive; Vehicles: “carriage” → bicycle; Communications:
+                “telegraph” → email. Explain in one line which condition fails if you say “no”.
+          rise_activities:
+            - type: process_block
+              title: "Coach checkpoints"
+              steps:
+                - "Start coach and review the two conditions."
+                - "Attempt three examples and select yes/no with a one‑line reason."
+                - "Reflect on one borderline case (10–20 words)."
+                - "Finish and record completion; download summary (optional)."
+        - lesson_id: "9.5.2"
+          lesson_title: "The ambulatory approach"
+          minutes_for_learners: 16
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Ambulatory approach"
+            - type: paragraph
+              text: >-
+                The courts have developed what's called an "ambulatory approach" to deal
+                with technological developments. Under this approach, it's possible for
+                courts to determine that legislation referring to a floppy disk can apply
+                to a USB drive. However, this extension is only possible if two conditions
+                are met:
+            - type: paragraph
+              text: >-
+                The development must be within the purpose of the Act - In our storage
+                device example, the purpose of the Act would probably be something to do
+                with data storage devices
+            - type: paragraph
+              text: >-
+                The words of the Act must be capable of being extended to the new
+                developments - The original wording must be broad enough to encompass the
+                new technology
+            - type: paragraph
+              text: >-
+                This approach has historical precedent. In the case of Corkery and
+                Carpenter, the term "carriage" was successfully extended to include a
+                bicycle. The court determined that whilst Parliament may not have
+                specifically contemplated bicycles when drafting the legislation, the
+                purpose of the Act and the breadth of the term "carriage" allowed for this
+                extension.
+          rise_activities:
+            - type: process_block
+              title: "Two-condition ambulatory test"
+              steps:
+                - "Within the purpose of the Act"
+                - "Words broad enough to include new development"
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Remind students to bring statutory excerpts to tutorials"
+        heading: "Summary"
+      key_takeaways:
+        - "Read the whole section; identify verbs and defences."
+        - "Flag anachronisms to understand historical context."
+        - "Purpose narrows or expands literal coverage."
+      summary_text: >-
+        Here the class worked through section 210 of the Crimes Act to practise
+        close reading, element spotting, and purpose analysis. The ambulatory
+        approach was introduced to show when courts can extend older wording to
+        new technology, provided the statute’s purpose and language permit it.
+
+    - topic_code: "9.6"
+      topic_title: "Presenting a statutory argument"
+      lessons:
+        - lesson_id: "9.6.1"
+          lesson_title: "Issue–Law–Application–Conclusion"
+          minutes_for_learners: 27
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Framing arguments"
+            - type: paragraph
+              text: >-
+                Now, you might find yourself arguing both sides of this question - and
+                that's perfectly normal in legal practice. You might argue both sides and
+                then make an argument as to which one is stronger. It's going to depend on
+                your client and what side you're trying to argue, whether you think that
+                particular client is likely to get convicted or is likely to not get
+                convicted. You're essentially trying to discover what the most likely
+                outcome would be.
+            - type: paragraph
+              text: >-
+                Using our systematic approach, we've identified what the issue is - what
+                the question of law is going to be. Essentially, the courts have to
+                determine the meaning of "possession" and "detains" for the purpose of this
+                offence. The court also needs to look at purpose, internal context, and
+                external context to determine this.
+            - type: paragraph
+              text: >-
+                If we've made the decision that the purpose of this legislation is to
+                protect children from people who are trying to do awful things to children,
+                then the father would not potentially be liable for this offence. He did
+                not unlawfully take possession of the child - he is the child's father. He
+                did not detain the child or entice the child away with any intention of
+                unlawful connection under section 210.
+            - type: paragraph
+              text: >-
+                So if we're looking at the purpose, you might say that the interpretation
+                of the legislation - and therefore the advice you're going to give the
+                father - is coloured by that understanding. It's likely that the father is
+                not going to be found guilty of this offence because the purpose and
+                context, cross-referencing with the text, suggests this legislation wasn't
+                designed to criminalise concerned parents in custody disputes.
+            - type: paragraph
+              text: >-
+                Work systematically: identify the issue, set out the relevant law (statutory
+                text plus purpose/context cues), apply the facts and reach a conclusion.
+                The examiner is looking for that discipline. Statutory interpretation is a
+                heavily weighted part of the course, so mastering this structure is
+                essential.
+            - type: paragraph
+              text: >-
+                In examination conditions you can only rely on the material provided. If
+                external aids such as Hansard aren't in the question, focus on internal aids
+                like purpose clauses, headings, definitions, penalties, or neighbouring
+                provisions. State every assumption you make when using those aids so your
+                reasoning is transparent.
+          rise_activities:
+            - type: process_block
+              title: "IRAC walk-through"
+              steps:
+                - "Issue"
+                - "Relevant law"
+                - "Application"
+                - "Conclusion"
+            - type: scenario_block
+              prompt: >-
+                Record a 60-second audio reflection (Rise audio block) mapping the IRAC
+                steps to a different offence provision.
+              graded: false
+        - lesson_id: "9.6.2"
+          lesson_title: "Moodle workshop: Statutory argument clinic"
+          minutes_for_learners: 45
+          notes:
+            - "Learners upload a 400-word IRAC response using any Crimes Act provision; Moodle workshop rubric focuses on issue framing, statutory citation, and conclusion clarity."
+            - "Enable peer review and provide a checklist that reminds students to cite section 10 Legislation Act and to state purpose and context explicitly."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Encourage linking this work to Assessment 4 video scripts"
+        heading: "Summary"
+      summary_text: >-
+        This topic converted method into advocacy. Learners organised issues and
+        analysis with IRAC, weighed competing readings against purpose and context,
+        and prepared concise draft advice to support the Moodle workshop.
+
+  module_summary: >-
+    Module 9 grounded learners in parliamentary supremacy, statute lifecycles, section 10
+    methodology, and hands-on reading of criminal provisions so they can articulate why
+    interpretation matters before moving into advanced techniques.
+  key_takeaways:
+    - "Statutory interpretation starts with Parliament's supremacy and the courts' translator role."
+    - "Acts stay in force after royal assent until formally repealed, and Parliament can delegate authority to specialised boards."
+    - "Section 10 of the Legislation Act 2019 requires meaning to be ascertained from text in light of purpose and context, using both internal and external aids."
+    - "Real-world examples (sporting contact, custody disputes) show why literal readings are insufficient."
+    - "Structured argument tools like IRAC help present defensible statutory advice in criminal justice contexts."
+references:
+  - "Legislation Act 2019 (NZ)."
+  - "Crimes Act 1961 (NZ), section 210 (historic)."
+  - "Films, Videos, and Publications Classification Act 1993 (NZ)."
+  - "Moonen v Film and Literature Board of Review [2000] 2 NZLR 9."

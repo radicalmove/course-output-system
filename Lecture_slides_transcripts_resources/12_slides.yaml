@@ -1,0 +1,183 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L12 Slides.pptx
+extracted_title: "Case Analysis Practice:\vReeve v Police (from 2022 Case Analysis Test)"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - "Case Analysis Practice:\vReeve v Police (from 2022 Case Analysis Test)"
+  - Reeve v New Zealand Police
+  - Anatomy of a Case
+  - Anatomy of a Case cont.
+  - Anatomy of a Case cont.
+  - Anatomy of a Case cont.
+  - Structure of a Case Overview
+  - What were the (important) facts?
+  - What was the issue?
+  - What “rule” does the Judge rely on to decide the issue?
+  - How does the Judge apply the rule to the facts?
+  - What was the outcome? What does this mean for Mr Reeve?
+  - Doctrine of Precedent
+  - What court was Ashby v Police decided in?
+  - What is the relation of Ashby v Police to the present case?
+  - What is the effect of the doctrine of precedent? (i.e. binding, persuasive)
+  - Does the Judge treat Ashby v Police positively, negatively, or neutrally?
+  - Which term best describes how the Judge “treated” Ashby v Police
+  - "Case Analysis Practice:\vReeve v Police (from 2022 Case Analysis Test)"
+content_blocks:
+- type: heading
+  level: 2
+  text: "Case Analysis Practice:\vReeve v Police (from 2022 Case Analysis Test)"
+- type: paragraph
+  text: 'Case Analysis Practice:Reeve v Police (from 2022 Case Analysis Test)
+
+    CRJU150 Legal Method in the Criminal Justice Context
+
+    Revision (Term Break)
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Reeve v New Zealand Police
+- type: images
+  items:
+  - description: Picture 8
+    filename: image.png
+- type: heading
+  level: 2
+  text: Anatomy of a Case
+- type: paragraph
+  text: 'Is the case reported (and, if so, where is it reported)?  How do you know?
+
+    The case is not reported- no headnote, lack of any report series indicator (e.g. NZLR’s or CRNZ’s)
+
+    [2021] NZHC 1775 is not a reported case citation. It is a neutral citation, indicating that this case was the 1775th decision of the HC in 2021'
+- type: heading
+  level: 2
+  text: Anatomy of a Case cont.
+- type: paragraph
+  text: "Who are the parties in the case?  How would you refer to them (e.g. prosecutor, defendant, appellant, applicant, respondent)? \nJohn Reeve was the appellant; New Zealand Police were the respondent"
+- type: heading
+  level: 2
+  text: Anatomy of a Case cont.
+- type: paragraph
+  text: "Who is the Judge in the case?  In which Court is the Judge sitting? \nCooke J, in the High Court (Christchurch Registry). You would pronounce the name of the Judge, including their title, as “Justice Cooke”"
+- type: heading
+  level: 2
+  text: Anatomy of a Case cont.
+- type: paragraph
+  text: "Is it a reserved judgment?  How do you know? \nNo, this is not a reserved judgment. We know this because the judgment was delivered on the same date as the date the case was heard (14 July 2021)"
+- type: heading
+  level: 2
+  text: Structure of a Case Overview
+- type: paragraph
+  text: 'Using the following headings, summarise the case:
+
+    What were the (important) facts?
+
+    What was the issue?
+
+    What “rule” does the Judge rely on to decide the issue?
+
+    How does the Judge apply the rule to the facts (ie how did the Judge answer the issue)?
+
+    What was the outcome?  What does this mean for Mr Reeve?'
+- type: heading
+  level: 2
+  text: What were the (important) facts?
+- type: paragraph
+  text: 'The appellant briefly brandished his hunting rifle at the complainant, from his own land, during a verbal argument between them
+
+    There was conflicting evidence about precisely what had occurred
+
+    The appellant was charged with an offence of presenting a firearm under s 52(1) of the Arms Act 1983, and convicted in the DC'
+- type: heading
+  level: 2
+  text: What was the issue?
+- type: paragraph
+  text: "The essential issue on appeal was:\n Whether, on the evidence, the prosecution had successfully demonstrated to the requisite standard (i.e. “beyond reasonable doubt”), that the appellant had “presented a firearm at another person”, as required by s 52 of the Arms Act (see [8] of the judgment)"
+- type: heading
+  level: 2
+  text: What “rule” does the Judge rely on to decide the issue?
+- type: paragraph
+  text: Drawing on the case of Ashby v Police, Cooke J considered that in order for a person to have “presented” a firearm “at any other person”, that “the display of the firearm…must objectively involve a threat that the firearm might be fired at the person to whom it is displayed” (see [15] and [18] of the judgment)
+- type: heading
+  level: 2
+  text: How does the Judge apply the rule to the facts?
+- type: paragraph
+  text: 'The application of the “rule” to the facts of Reeve is mostly found in paragraph [18] of the judgment:
+
+    “Given [the District Court Judge’s] finding that [the appellant] did not point the firearm at Mr McIntyre, I am not satisfied that the prosecution proved beyond reasonable doubt that he presented it at Mr McIntyre in some other way that is the equivalent of pointing it at him. The circumstances are well short of the kind involved in the Ashby case”'
+- type: heading
+  level: 2
+  text: What was the outcome? What does this mean for Mr Reeve?
+- type: paragraph
+  text: 'The outcome of the case is that the appeal was allowed (i.e. Mr Reeve was successful)
+
+    For Mr Reeve, this means that his conviction in the District Court was quashed. Furthermore, Cooke J considered that a re-trial was not appropriate in the circumstances (at [20])'
+- type: heading
+  level: 2
+  text: Doctrine of Precedent
+- type: paragraph
+  text: 'The Judge refers, at paragraphs [14]-[15] of the judgment to the case of Ashby v Police. Explain how the judge treated this case:
+
+    What Court was the case of Ashby v Police decided in?
+
+    What is its relation to the present case? I.e. is it from a superior court, a co-ordinate court, an inferior court or a court in another jurisdiction?
+
+    What does the answer to (2) mean for the doctrine of precedent, i.e. will the precedent be binding, or merely persuasive (at best)?
+
+    Does the Judge treat Ashby v Police positively, negatively or neutrally?
+
+    What term from within the appropriate category best fits how the Judge treated it?'
+- type: heading
+  level: 2
+  text: What court was Ashby v Police decided in?
+- type: paragraph
+  text: 'The case we are looking at (see the cited part of the District Court’s judgment at [8]) is: Ashby v Police (1993) 12 CRNZ 114
+
+    Ashby was decided in the High Court (see the first line of [14]: “As the District Court noted in Ashby v Police the High Court held that…”)'
+- type: heading
+  level: 2
+  text: What is the relation of Ashby v Police to the present case?
+- type: paragraph
+  text: The case of Ashby v Police is, therefore, a decision from a co-ordinate court
+- type: heading
+  level: 2
+  text: What is the effect of the doctrine of precedent? (i.e. binding, persuasive)
+- type: paragraph
+  text: Since it is a decision of a co-ordinate court in the same jurisdiction, the most it can be is persuasive (i.e. its precedential value is “persuasive at best”)
+- type: heading
+  level: 2
+  text: Does the Judge treat Ashby v Police positively, negatively, or neutrally?
+- type: paragraph
+  text: Cooke J appears to treat this case positively. This is mostly inferred from how the Judge uses the case (i.e. they appear to accept the principle from it, that pointing a firearm is not a requirement of the offence)
+- type: heading
+  level: 2
+  text: Which term best describes how the Judge “treated” Ashby v Police
+- type: paragraph
+  text: 'The term that best describes how Cooke J dealt with the Ashby case is: “Followed”
+
+    This is because Cooke J was not bound by the decision in Ashby but treated it positively (i.e. they adopted it and applied the reasoning from it in their decision)'
+- type: heading
+  level: 2
+  text: "Case Analysis Practice:\vReeve v Police (from 2022 Case Analysis Test)"
+- type: paragraph
+  text: 'Case Analysis Practice:Reeve v Police (from 2022 Case Analysis Test)
+
+    CRJU150 Legal Method in the Criminal Justice Context
+
+    Revision (Term Break)
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

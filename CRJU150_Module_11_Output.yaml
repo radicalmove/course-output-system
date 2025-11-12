@@ -1,0 +1,939 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 11
+  title: "Introduction to International Law and International Criminal Law"
+  material_for_lms:
+    introduction: >-
+      International law forms one of the smaller but still important components of this
+      course. While it sits alongside statutory interpretation, tikanga, and NZBoRA, you
+      still need a clear grasp of what international law is, what it aims to achieve, and
+      how it operates in practice. This module unpacks the doctrine of consent and
+      non-interference, shows how monist and dualist systems absorb international
+      obligations differently, and catalogues the recognised sources of law—treaties,
+      custom, tribunals, and scholarly writings.
+
+      We also connect these sources to international criminal law by tracing how jus
+      dispositivum and jus cogens norms emerge from state practice, why certain crimes
+      trigger universal concern, and how declarations or optional protocols keep dialogue
+      open between domestic institutions and global forums. By the end, you should feel
+      confident explaining where an obligation came from, how it binds Aotearoa New
+      Zealand, and what remedial pathways exist when domestic protections fall short.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Define international law’s purpose and explain the doctrine of non-interference."
+      - "Compare monist and dualist approaches to the relationship between international and domestic law."
+      - "Identify the recognised sources of international law, including treaties, customs, judicial decisions, and scholarship."
+      - "Explain jus dispositivum versus jus cogens norms and link them to international criminal law obligations."
+      - "Apply international law concepts to practical legal problems and describe how international tribunals influence doctrine."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection, 150 words"
+        notes: "Summarise which source of international law best supports a human-rights issue you are tracking."
+  module_content:
+    - topic_code: "11.1"
+      topic_title: "Understanding international law"
+      lessons:
+        - lesson_id: "11.1.1"
+          lesson_title: "Law of consent and sovereignty"
+          minutes_for_learners: 20
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Consent and sovereignty"
+            - type: paragraph
+              text: >-
+                International law is fundamentally responsible for governing relationships
+                between sovereign states. At its core lies the doctrine of
+                non-interference, which recognises that sovereign states are independent
+                entities. There is no hierarchy at international law in the same way we see
+                in domestic legal systems - instead, international law operates essentially
+                as a law of consent because nation states, as sovereign entities, maintain
+                their own self-determination in how they engage with international legal
+                obligations.
+            - type: paragraph
+              text: >-
+                This consensual nature is crucial to understanding how international law
+                functions differently from domestic legal systems. States choose to be
+                bound by international legal obligations, and this choice reflects their
+                sovereignty and independence.
+            - type: paragraph
+              text: >-
+                International law forms one of the smaller but still important components
+                of this course. Even though it receives fewer teaching hours than some
+                other topics, you still need a fundamental understanding of what
+                international law is, what it aims to achieve, and how it operates in
+                practice.
+            - type: paragraph
+              text: >-
+                Remember, international law operates in a fundamentally different way from
+                domestic legal systems because of the sovereignty of states and the
+                absence of a supranational authority that can enforce legal obligations
+                without consent.
+            - type: subheading
+              text: "Why consent controls enforcement"
+            - type: paragraph
+              text: >-
+                The doctrine of non-interference recognises that sovereign states are
+                independent entities. There is no hierarchy at international law in the
+                same way we see in domestic legal systems - instead, international law
+                operates essentially as a law of consent because nation states, as
+                sovereign entities, maintain their own self-determination in how they
+                engage with international legal obligations.
+            - type: paragraph
+              text: >-
+                Because of that consensual foundation, international relations,
+                international law, and international politics are heavily interconnected.
+                States only accept external adjudication or comply with tribunal rulings
+                when they have voluntarily agreed to those mechanisms, so enforcement is
+                always tied to the quality of the consent given.
+            - type: subheading
+              text: "Why this matters for practice"
+            - type: paragraph
+              text: >-
+                These core ideas often introduce any briefing or memo you write about
+                cross-border obligations. People want to know quickly whether the issue
+                involves consent, whether international law can actually be enforced, and
+                how that differs from domestic hierarchies.
+            - type: paragraph
+              text: >-
+                Use this lesson to lock in those core definitions so that whenever you’re
+                asked about an international instrument you can describe sovereignty,
+                equality of states, and the reasons there is no supranational enforcer.
+          rise_activities:
+            - type: reflection_block
+              prompt: "Describe one contemporary example where state consent limits enforcement." 
+              graded: false
+            - type: accordion
+              panels:
+                - title: "Non-interference"
+                  content_source: "Use the first paragraph above."
+                - title: "Consent"
+                  content_source: "Use the second paragraph above."
+          readings:
+            - label: "Reading"
+              citation: "Brownlie, I. (2018). Principles of Public International Law (9th ed.). Oxford University Press."
+              learner_instructions:
+                - "📖 Reading: Foundations and consent"
+                - "Skim introductory chapters on sources and consent."
+                - "⏱ Approximate time: 10–12 minutes."
+            - label: "Optional reading"
+              citation: "Shaw, M. (2021). International Law (9th ed.). Cambridge University Press."
+              learner_instructions:
+                - "📖 Optional reading: Overview chapters"
+                - "Skim for structure of sources and institutions."
+                - "⏱ Approximate time: 5–8 minutes."
+        - lesson_id: "11.1.2"
+          lesson_title: "International law application checklist"
+          minutes_for_learners: 18
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Key areas to master"
+            - type: paragraph
+              text: >-
+                These are the core talking points that let you write concise legal memos,
+                brief iwi or community stakeholders, or explain how an international source
+                feeds into domestic law.
+            - type: paragraph
+              text: >-
+                The key areas to master are:
+
+                The consensual nature of international law and the doctrine of non-interference
+
+                The philosophical differences between monist and dualist approaches
+
+                How these different approaches affect the relationship between international and domestic law
+
+                The various sources of international law and how they operate
+
+                The distinction between jus dispositivum and jus cogens in customary international law
+            - type: subheading
+              text: "Connecting the dots"
+            - type: paragraph
+              text: >-
+                Start by identifying the instrument (treaty, custom, tribunal finding, or
+                scholarly commentary). Next, describe the consent pathway: did Aotearoa New
+                Zealand ratify it, incorporate it through legislation, or simply treat it as
+                persuasive context? Finally, state the domestic effect—does it create a
+                binding obligation, provide guidance for interpretation, or signal emerging
+                practice that policymakers should monitor?
+            - type: paragraph
+              text: >-
+                When you explain these steps out loud or in writing, you demonstrate that
+                you understand both the source and its operational impact. That structure
+                also mirrors how ministers, courts, or community advocates expect briefings
+                to flow.
+            - type: subheading
+              text: "Practice reminder"
+            - type: paragraph
+              text: >-
+                International law operates in a fundamentally different way from domestic
+                legal systems because of the sovereignty of states and the absence of a
+                supranational authority that can enforce legal obligations without consent.
+                Keep these prompts handy so you can quickly explain how a particular treaty
+                or custom binds Aotearoa New Zealand in real-world scenarios.
+            - type: paragraph
+              text: >-
+                Example workflow: (1) Identify the issue (for instance, detention
+                standards). (2) Locate the relevant ICCPR article or custom. (3) Note how
+                New Zealand accepted it (ratification, legislation, or persuasive adoption).
+                (4) Conclude with a clear sentence on what agencies, iwi, or courts should
+                do in light of that obligation.
+          rise_activities:
+            - type: checklist
+              title: "International law readiness"
+              items:
+                - "Note one sentence defining the law of consent."
+                - "List two differences between monist and dualist systems."
+                - "Identify one treaty, one custom, and one tribunal example."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Highlight doctrine of consent for your reference sheet"
+        heading: "Summary"
+      key_takeaways:
+        - "Consent underpins obligations among sovereign states."
+        - "Non-interference shapes enforcement limits."
+        - "International law differs structurally from domestic law."
+      summary_text: >-
+        This topic established international law’s foundations: sovereign equality,
+        consent, and non‑interference. Learners distinguished how these principles
+        shape obligations and enforcement compared with domestic systems.
+
+    - topic_code: "11.2"
+      topic_title: "The relationship between international and domestic law"
+      lessons:
+        - lesson_id: "11.2.1"
+          lesson_title: "Philosophies of absorption"
+          minutes_for_learners: 22
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Monism and dualism"
+            - type: paragraph
+              text: >-
+                Monist systems recognise that international law and domestic legal systems
+                exist as one unified system. There is no fundamental separation between
+                the two - they operate as parts of a single legal framework.
+            - type: paragraph
+              text: >-
+                The philosophy underlying monism accepts that there should be a formal
+                structure to any legal system. This formalist approach suggests a desire
+                to extend the rule of law that exists domestically - with its hierarchy of
+                law and known structure - to the international space. Monists seek to
+                create a formal structure of international law that mirrors domestic legal
+                hierarchies.
+            - type: paragraph
+              text: >-
+                In practical terms, this means that obligations defined at international
+                law automatically become enforceable by domestic courts. There's no need
+                for separate processes to incorporate international obligations into
+                domestic law - they're already part of the same system.
+            - type: paragraph
+              text: >-
+                Dualist systems stand in stark contrast to the monist approach. Dualism is
+                underpinned by a philosophy that prioritises the concept of state
+                sovereignty above all else. This approach emphasises that states are
+                independent of one another, possessing sovereignty and self-determination,
+                and that there isn't a natural hierarchy of international law that
+                supersedes domestic authority.
+            - type: paragraph
+              text: >-
+                Dualist systems recognise that there isn't supranational enforceability of
+                international law unless states specifically consent to that arrangement.
+                This approach acknowledges the heavily political aspect of international
+                law and international relations - recognising that international
+                relations, international law, and international politics are all heavily
+                interconnected.
+            - type: paragraph
+              text: >-
+                This system calls international law "the law of consent" or describes it as
+                "the common will" of sovereign states. For international legal obligations
+                to have application within a domestic system, they need to be consented to
+                by that domestic system through appropriate political and legal processes.
+            - type: paragraph
+              text: >-
+                Crucially, dualist systems recognise that the decision to be bound by
+                international law, by treaties and other international obligations, is a
+                decision that must be made domestically between the state and its
+                citizens. This allows for democratic participation in decisions about
+                international legal obligations and recognises the political dimensions of
+                international law.
+          rise_activities:
+            - type: matching_activity
+              pairs:
+                - term: "Monist"
+                  phrase: "International and domestic law operate as one system."
+                - term: "Dualist"
+                  phrase: "International obligations require domestic consent."
+            - type: reflection_block
+              prompt: "Which approach better describes New Zealand’s treaty practice?"
+              graded: false
+        - lesson_id: "11.2.2"
+          lesson_title: "AISLA tutor: Monist vs dualist (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Interactive tutor: AISLA quizzes the consequences of monism vs dualism for criminal jurisdiction."
+            - "Completion rule: Finish tutor and upload a 50-word takeaway plus screenshot (auto‑completion; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Launch the AISLA tutor. Answer the scenarios comparing how monist and
+                dualist systems absorb treaties and how quickly obligations bite domestically.
+                After the session, write 50 words describing one concrete implication for
+                criminal justice practice.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Example: “Monism – ICCPR article applies immediately, so detainee can rely
+                on it in domestic court. Dualism – needs enabling Act, so argument must focus
+                on statute translation.”
+          rise_activities:
+            - type: process_block
+              title: "Tutor steps"
+              steps:
+                - "Start AISLA tutor; answer comparison prompts."
+                - "Review the tutor’s summary."
+                - "Capture screenshot + draft 50-word takeaway; upload both."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Flag relevance for later incorporation topics"
+        heading: "Summary"
+      key_takeaways:
+        - "Monism merges systems; dualism requires domestic consent."
+        - "Approach affects treaty enforceability at home."
+        - "AISLA can surface applied consequences via Q&A."
+      summary_text: >-
+        Learners compared monist absorption with dualist translation and connected each
+        philosophy to how and when international obligations take effect domestically.
+
+    - topic_code: "11.3"
+      topic_title: "Sources of international law"
+      lessons:
+        - lesson_id: "11.3.1"
+          lesson_title: "Treaties"
+          minutes_for_learners: 18
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Treaties"
+            - type: paragraph
+              text: >-
+                Treaties represent formal agreements developed by nation states and
+                consented to by those states. Different processes exist under either
+                monist or dualist systems for how states consent to and import these legal
+                obligations into their domestic legal systems. Treaties form the most
+                formal and explicit source of international legal obligations.
+            - type: subheading
+              text: "Human rights covenants"
+            - type: paragraph
+              text: >-
+                After World War II, the international community captured core freedoms in
+                the 1948 Universal Declaration of Human Rights. That declaration was
+                persuasive rather than binding, but it set the baseline of values that
+                states agreed should guide future instruments.
+            - type: paragraph
+              text: >-
+                Moving forward to 1968, the international community was determined to
+                ensure that there was a framework in international law that was binding in
+                order to safeguard the individual rights of their citizens. Out of this
+                desire, two treaties - called covenants in this case - were developed,
+                drafted and signed: the International Covenant on Civil and Political
+                Rights and the International Covenant on Economic, Social and Cultural
+                Rights.
+            - type: paragraph
+              text: >-
+                These two covenants codify and turn into a binding instrument the rights
+                and freedoms that were contained within the Universal Declaration of Human
+                Rights. New Zealand ratified the International Covenant on Civil and
+                Political Rights, which is commonly referred to as ICCPR, in 1978.
+                Ratification means that the state has made an obligation to turn that into
+                hard law - they are saying we want to be legally bound by this particular
+                agreement.
+            - type: paragraph
+              text: >-
+                In 1978, we became bound by both the ICCPR and the International Covenant
+                on Economic, Social and Cultural Rights, often referred to as ICESCR. Now
+                we had the Universal Declaration on Human Rights, which is persuasive, and
+                two international covenants that we had signed, which create binding legal
+                obligations on us to protect those fundamental rights.
+            - type: paragraph
+              text: >-
+                Optional protocols essentially are sub-agreements that nations enter into
+                in international law that develop upon an original treaty or a convention.
+                This optional protocol creates further remedies at international law for
+                those countries that ratify it - that state themselves to be bound by that
+                extra agreement.
+            - type: paragraph
+              text: >-
+                Under the Optional Protocol, a declaration would be of value, because what
+                the Optional Protocol does is create an avenue for remedies at
+                international law for any unjustified limit on an individual human right.
+                Any right that is limited under the ICCPR and therefore under NZBORA -
+                should we not find an effective remedy within our domestic courts and
+                there is still a gross and unjustified limitation on our right - we can
+                then take that to international arbitration.
+            - type: paragraph
+              text: >-
+                We can say that because we have, as a country, agreed that our state, if
+                taken to these particular courts of international law, we are bound by
+                those decisions.
+          reading:
+            label: "Required reading"
+            citation: "Vienna Convention on the Law of Treaties 1969, arts 2–26."
+            learner_instructions:
+              - "📖 Required reading: Treaty formation and consent"
+              - "Focus on definitions, consent procedures, and optional protocols."
+              - "⏱ Approximate time: 15 minutes."
+          rise_activities:
+            - type: reflection_block
+              prompt: >-
+                Identify one treaty relevant to criminal justice and note which domestic
+                process gives it effect.
+              graded: false
+        - lesson_id: "11.3.2"
+          lesson_title: "Custom and jus cogens"
+          minutes_for_learners: 24
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Custom and jus cogens"
+            - type: paragraph
+              text: >-
+                State practices over time create norms, and these norms can crystallise
+                into legal obligations. These customs can develop in two ways: individual
+                customs of individual states that become recognised as legally binding, and
+                general customs developed through state practices of the international
+                community as a whole.
+            - type: paragraph
+              text: >-
+                Customs can be categorised into two types based on whether they can be
+                departed from. Jus dispositivum represents customs that are the opinion of
+                civilised states developed over time; these can be derogated from without
+                violating international law. Jus cogens, by contrast, represents
+                fundamental norms that the entire international community agrees permit no
+                derogation.
+            - type: paragraph
+              text: >-
+                Jus Dispositivum represents customs that are the opinion of civilised
+                states developed over time. These customs can be derogated from - states
+                can choose not to follow them without violating international law.
+            - type: paragraph
+              text: >-
+                Jus Cogens represents fundamental norms that the entire international
+                community has decided are so fundamental that no derogation can be
+                permitted. These include prohibitions against slavery, genocide, piracy,
+                and similar fundamental violations of human dignity. Not all customs are
+                jus cogens - only those representing the most basic and universally
+                accepted principles.
+            - type: paragraph
+              text: >-
+                When analysing custom, look for both state practice (what states do) and
+                opinio juris (the sense of legal obligation). The stronger and more
+                consistent those elements are across states, the easier it becomes to
+                argue that a jus cogens rule exists.
+            - type: paragraph
+              text: >-
+                Study tip: state clearly whether a norm is derogable (jus dispositivum) or
+                peremptory (jus cogens). That single sentence frames whether a state can
+                legally opt out of the practice or whether universal jurisdiction might be
+                triggered.
+          rise_activities:
+            - type: scenario_block
+              prompt: >-
+                Explain how a jus cogens prohibition such as genocide underpins
+                international criminal law prosecutions.
+              graded: false
+            - type: reflection_block
+              prompt: "List two reasons states might obey jus dispositivum norms."
+              graded: false
+          reading:
+            label: "Optional reading"
+            citation: "International Law Commission. (2018). Draft Conclusions on Identification of Customary International Law."
+            learner_instructions:
+              - "📖 Optional reading: Identifying custom"
+              - "Focus on practice and opinio juris criteria."
+              - "⏱ Approximate time: 10 minutes."
+        - lesson_id: "11.3.3"
+          lesson_title: "Courts and scholarship"
+          minutes_for_learners: 18
+          notes:
+            - "Tribunal decision content appears in Topic 11.5."
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Tribunals and scholarship"
+            - type: paragraph
+              text: >-
+                Court Decisions: Decisions of international tribunals and courts, where
+                there has been consent to be held accountable by those particular courts
+                and where those courts have jurisdiction by consent, create highly
+                influential precedents. These decisions help clarify and develop
+                international legal principles.
+            - type: paragraph
+              text: >-
+                Scholarly Writings: The writings of the most prolific academics and those
+                considered fundamental experts in particular aspects of international law
+                contribute to the development and understanding of international legal
+                principles. These scholarly contributions help interpret and explain
+                complex areas of international law.
+            - type: paragraph
+              text: >-
+                Much like domestic precedent, these sources are persuasive unless a state
+                has accepted the tribunal's jurisdiction. Cite tribunal decisions to show
+                how principles such as jus cogens or universal jurisdiction have been
+                applied, then use scholarship to interpret contested areas or explain why
+                states diverge.
+            - type: paragraph
+              text: >-
+                Article 38 of the Statute of the International Court of Justice expressly
+                lists “judicial decisions and the teachings of the most highly qualified
+                publicists” as subsidiary means for determining rules of law. Mentioning
+                Article 38 in assessment answers signals that you know why courts and
+                scholarship matter in the hierarchy of international sources.
+            - type: paragraph
+              text: >-
+                When you advise on a cross-border issue, ask two questions: (1) did New
+                Zealand (or the relevant state) consent to the tribunal whose decision you
+                want to cite? (2) does the scholarship you are relying on reflect emerging
+                consensus or highlight divisions? Those answers determine how much weight
+                your audience will give to the source.
+            - type: paragraph
+              text: >-
+                Remember that tribunals also generate procedural lessons—for example, how
+                evidence of genocide was evaluated, or how universal jurisdiction was
+                justified. Summarising those lessons alongside doctrinal holdings helps
+                readers see how international reasoning might translate into domestic
+                institutional reforms.
+          reading:
+            label: "Optional reading"
+            citation: "Statute of the International Court of Justice, Article 38."
+            learner_instructions:
+              - "📖 Optional reading: Tribunal and scholarship sources"
+              - "Review how Article 38 lists judicial decisions and teachings."
+              - "⏱ Approximate time: 8 minutes."
+          rise_activities:
+            - type: accordion
+              panels:
+                - title: "Scholarship"
+                  content_source: "Use the paragraph above."
+        - lesson_id: "11.3.4"
+          lesson_title: "Optional Protocol pathways"
+          minutes_for_learners: 22
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "International law implications"
+            - type: paragraph
+              text: >-
+                International Law Implications
+
+                There would be implications of a declaration under the Optional Protocol to the ICCPR. Optional protocols essentially are sub-agreements that nations enter into in international law that develop upon an original treaty or a convention. This optional protocol creates further remedies at international law for those countries that ratify it - that state themselves to be bound by that extra agreement.
+            - type: paragraph
+              text: >-
+                Under the Optional Protocol, a declaration would be of value, because what the Optional Protocol does is create an avenue for remedies at international law for any unjustified limit on an individual human right. Any right that is limited under the ICCPR and therefore under NZBORA - should we not find an effective remedy within our domestic courts and there is still a gross and unjustified limitation on our right - we can then take that to international arbitration.
+            - type: paragraph
+              text: >-
+                We can say that because we have, as a country, agreed that our state, if taken to these particular courts of international law, we are bound by those decisions.
+            - type: subheading
+              text: "Parliamentary follow-up"
+            - type: paragraph
+              text: >-
+                The declaration of inconsistency would show that we have exhausted the avenues - our internal courts have found it to be inconsistent with these fundamental rights and freedoms, it has not been justified, and therefore that adds to our evidence in international law. It would also be of assistance to Parliament when lobbied to make change for that particular legislation.
+            - type: paragraph
+              text: >-
+                In 2022, NZBORA was amended to include sections 7A and 7B, which provide a comprehensive framework for handling declarations of inconsistency. These sections establish clear procedural requirements that create accountability mechanisms between the judiciary and Parliament.
+            - type: paragraph
+              text: >-
+                Once notified, the responsible Minister must respond to Parliament and
+                outline whether the government will justify keeping the limit (a difficult
+                task after an adverse judgment) or how it will amend the statute to become
+                more rights-consistent. That dialogue is critical evidence for any later
+                international petition.
+            - type: paragraph
+              text: >-
+                Linking the domestic declaration process with the Optional Protocol
+                demonstrates that New Zealand has exhausted internal remedies before
+                approaching an international body, strengthening the legitimacy of any
+                external complaint.
+          reading:
+            label: "Required reading"
+            citation: "Optional Protocol to the International Covenant on Civil and Political Rights, arts 1–5."
+            learner_instructions:
+              - "📖 Required reading: Optional Protocol remedies"
+              - "Review how declarations feed into international petitions."
+              - "⏱ Approximate time: 12 minutes."
+          rise_activities:
+            - type: reflection_block
+              prompt: "Explain how an Optional Protocol petition complements domestic remedies after a declaration of inconsistency."
+              graded: false
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Encourage referencing at least one tribunal case in assessment submissions"
+        heading: "Summary"
+      key_takeaways:
+        - "Treaties bind; customs crystallise through practice and opinio juris."
+        - "Jus cogens norms permit no derogation."
+        - "Tribunals and scholarship develop doctrine."
+      summary_text: >-
+        This topic catalogued sources of international law. Learners linked treaties to
+        consent, traced custom through practice and opinio juris, and noted the
+        influential roles of tribunals and scholarship.
+
+    - topic_code: "11.4"
+      topic_title: "Introduction to international criminal law"
+      lessons:
+        - lesson_id: "11.4.1"
+          lesson_title: "From custom to crimes"
+          minutes_for_learners: 20
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Peremptory norms"
+            - type: paragraph
+              text: >-
+                Jus Cogens represents fundamental norms that the entire international
+                community has decided are so fundamental that no derogation can be
+                permitted. These include prohibitions against slavery, genocide, piracy,
+                and similar fundamental violations of human dignity.
+            - type: paragraph
+              text: >-
+                State practices over time create norms, and these norms can crystallise
+                into legal obligations. These customs can develop in two ways: individual
+                customs of individual states that become recognised as legally binding,
+                and general customs developed through state practices of the international
+                community as a whole.
+            - type: paragraph
+              text: >-
+                Individual customs often arise when one state repeatedly follows a practice
+                and treats it as legally binding. General customs emerge when many states
+                engage in the same practice, accompanied by opinio juris—the belief that
+                they are legally obligated to do so. The stronger both elements are, the
+                easier it becomes to classify a rule as jus cogens.
+            - type: paragraph
+              text: >-
+                Jus dispositivum covers customs that states may derogate from without
+                breaching international law. Jus cogens, by contrast, cannot be derogated
+                from and often underpins international criminal law categories. Crimes
+                like genocide, slavery, or piracy fall into this category because the
+                international community has agreed they offend humanity as a whole.
+            - type: paragraph
+              text: >-
+                When a jus cogens norm is breached, it provides the foundation for
+                universal jurisdiction or for tribunals to assert authority even when the
+                crime was committed outside their territory. That is why proving the jus
+                cogens status of a norm matters in international criminal prosecutions.
+            - type: paragraph
+              text: >-
+                Customs can be categorised into two types based on whether they can be
+                departed from: Jus Dispositivum represents customs that are the opinion of
+                civilised states developed over time, whereas Jus Cogens represents
+                fundamental norms that permit no derogation.
+            - type: paragraph
+              text: >-
+                The distinction between jus dispositivum and jus cogens in customary
+                international law.
+          rise_activities:
+            - type: reflection_block
+              prompt: "Choose one jus cogens crime and connect it to a modern tribunal." 
+              graded: false
+            - type: scenario_block
+              prompt: >-
+                Draft two sentences explaining why jus cogens norms create universal
+                jurisdiction debates in international criminal law.
+              graded: true
+          reading:
+            label: "Required reading"
+            citation: "Cassese, A. (2013). International Criminal Law (3rd ed.). Oxford University Press."
+            learner_instructions:
+              - "📖 Required reading: Crimes and jurisdiction overview"
+              - "Skim overview of crimes and jurisdiction."
+              - "⏱ Approximate time: 12–15 minutes."
+        - lesson_id: "11.4.2"
+          lesson_title: "Case brief swap (Major activity)"
+          minutes_for_learners: 35
+          notes:
+            - "Deliverable: Post a 200-word case brief on a jus cogens precedent (genocide/piracy/etc.) and tag the norm enforced."
+            - "Peer interaction: Provide structured feedback on one peer’s brief using the Moodle workshop prompts."
+            - "Completion rule: Brief + peer review submitted (auto‑completion; facilitator only moderates)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Choose a case from the readings or lectures. Brief it using IRAC: Issue,
+                Rule (cite the jus cogens norm), Application (facts + reasoning), and
+                Conclusion. End with one sentence on why the case matters for contemporary
+                international criminal law.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Example outline: Issue (Was X liable for genocide?). Rule (Jus cogens
+                prohibition + tribunal jurisdiction). Application (Key facts + court’s
+                reasoning). Conclusion (Outcome + significance). Tag: #Genocide or relevant.
+          rise_activities:
+            - type: process_block
+              title: "Workshop steps"
+              steps:
+                - "Draft 200-word IRAC case brief; include citation + tag."
+                - "Submit brief to Moodle workshop."
+                - "Review one peer brief using prompts (accuracy + clarity)."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Link to upcoming Assessment 5 oral discussion"
+        heading: "Summary"
+      key_takeaways:
+        - "Jus cogens anchors serious international crimes."
+        - "Universal jurisdiction debates follow from peremptory norms."
+        - "Case briefs sharpen application to crime categories."
+      summary_text: >-
+        Focusing on peremptory norms, the class connected jus cogens prohibitions to
+        international criminal jurisdiction and practised concise case briefing.
+
+    - topic_code: "11.5"
+      topic_title: "International criminal law institutions"
+      lessons:
+        - lesson_id: "11.5.1"
+          lesson_title: "Applying international law methodologies"
+          minutes_for_learners: 18
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Core focus areas"
+            - type: paragraph
+              text: >-
+                International law often occupies fewer pages in criminal justice work, but
+                stakeholders still expect you to articulate consent, non-interference, and
+                source hierarchies succinctly. Use this lesson as a reminder of the
+                concepts that matter most when you prepare advice or debrief a scenario.
+            - type: paragraph
+              text: >-
+                The essentials: explain the doctrine of consent and non-interference;
+                contrast monist and dualist incorporation; identify the recognised sources
+                (treaties, custom, tribunals, scholarship); and distinguish jus
+                dispositivum from jus cogens when analysing customary norms.
+            - type: subheading
+              text: "Working method"
+            - type: paragraph
+              text: >-
+                When you’re constructing a response, start by naming the question you’re
+                answering (e.g., “Does this detention policy align with ICCPR obligations?”).
+                Then map the method you will apply: text–purpose–context for statutes,
+                Hansen for rights analyses, tikanga principles for Māori justice contexts,
+                and the consent pathway for international sources.
+            - type: paragraph
+              text: >-
+                Treat these methodologies as complementary. A single scenario may require
+                you to blend tikanga-based reasoning with statutory interpretation and an
+                ICCPR reference. Make your working explicit so decision-makers can follow
+                how you moved from principle to conclusion.
+            - type: subheading
+              text: "Linking content"
+            - type: paragraph
+              text: >-
+                Tie each lesson back to a live example. When discussing treaties, name the
+                ICCPR article that applies. When covering custom, specify whether you are
+                dealing with a derogable jus dispositivum rule or a jus cogens norm that
+                underpins international crimes. That habit keeps the doctrine grounded.
+            - type: paragraph
+              text: >-
+                For tribunals and scholarship, ask: did Aotearoa New Zealand consent to
+                this jurisdiction, and does the commentary reflect consensus? Answering
+                those two questions helps your audience weigh how persuasive the source
+                will be in domestic settings.
+            - type: subheading
+              text: "Strategy snapshots"
+            - type: paragraph
+              text: >-
+                Build brief “if/then” notes for recurring tasks. Example: “If a detention
+                scenario raises rights concerns, then cite the relevant ICCPR article,
+                walk through Hansen, and mention any Optional Protocol remedy.” These
+                snapshots speed up your responses without losing analytical depth.
+            - type: paragraph
+              text: >-
+                Another snapshot: “If a tikanga principle conflicts with statutory text,
+                then outline whakapapa/whakatōhea/mana, identify the statutory purpose,
+                and show how international obligations (if any) reinforce a restorative
+                approach.” The aim is to keep consent, tikanga, and statutory reasoning in
+                dialogue.
+          rise_activities:
+            - type: checklist
+              title: "International law revision"
+              items:
+                - "Consent vs enforcement"
+                - "Monist vs dualist"
+                - "Treaties vs custom"
+                - "Jus dispositivum vs jus cogens"
+        - lesson_id: "11.5.2"
+          lesson_title: "Tribunals as institutions"
+          minutes_for_learners: 19
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Tribunals"
+            - type: paragraph
+              text: >-
+                Court Decisions: Decisions of international tribunals and courts, where
+                there has been consent to be held accountable by those particular courts
+                and where those courts have jurisdiction by consent, create highly
+                influential precedents. These decisions help clarify and develop
+                international legal principles.
+            - type: paragraph
+              text: >-
+                Much like domestic legal systems, international law recognises the
+                importance of judicial decisions and academic expertise.
+            - type: paragraph
+              text: >-
+                Scholarly Writings: The writings of the most prolific academics and those
+                considered fundamental experts in particular aspects of international law
+                contribute to the development and understanding of international legal
+                principles. These scholarly contributions help interpret and explain
+                complex areas of international law.
+            - type: paragraph
+              text: >-
+                Remember, international law operates in a fundamentally different way from
+                domestic legal systems because of the sovereignty of states and the
+                absence of a supranational authority that can enforce legal obligations
+                without consent.
+            - type: paragraph
+              text: >-
+                When a tribunal such as the International Court of Justice or the
+                International Criminal Court issues a decision, it demonstrates how states
+                give consent, how jurisdiction is triggered, and what remedies are
+                available. Those lessons inform how we design domestic institutions,
+                particularly when we want Aotearoa New Zealand to align with global best
+                practice.
+            - type: paragraph
+              text: >-
+                Pay attention to the procedural reasoning as well as the outcome. Many of
+                the reforms discussed in this course—dialogic hearings, community
+                involvement, proportional remedies—mirror the way international tribunals
+                balance sovereignty with accountability.
+            - type: subheading
+              text: "Applying tribunal guidance"
+            - type: paragraph
+              text: >-
+                A practical approach is to map tribunal holdings against our own casework.
+                Identify the consent mechanism, note any references to jus cogens or
+                customary practice, and highlight the institutional design features (such
+                as victim participation or reparations panels) that could translate into
+                the domestic criminal justice context.
+          rise_activities:
+            - type: reflection_block
+              prompt: "Identify one tribunal whose decisions influence New Zealand criminal justice debates."
+              graded: false
+            - type: scenario_block
+              prompt: >-
+                A justice reform taskforce wants to cite an international tribunal decision
+                to justify expanding community participation in hearings. Outline which
+                tribunal you would reference, how consent was established, and one design
+                feature you would import.
+              graded: false
+        - lesson_id: "11.5.3"
+          lesson_title: "Timed quiz (Major activity)"
+          minutes_for_learners: 20
+          notes:
+            - "Auto-marked Moodle quiz (5 questions) covering consent, monism/dualism, sources, jus cogens, and tribunals."
+            - "Completion rule: Quiz attempt submitted (Moodle gradebook records score automatically)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Attempt the five-question quiz (mix of MCQ and short answer). You have 20
+                minutes and one attempt. Aim to explain your reasoning briefly for any
+                short-answer items.
+            - type: subheading
+              text: "Topics"
+            - type: paragraph
+              text: >-
+                Q1 consent/non-interference; Q2 monism vs dualism; Q3 sources (treaty/custom);
+                Q4 jus cogens + universality; Q5 tribunal or institution example.
+          rise_activities:
+            - type: process_block
+              title: "Quiz steps"
+              steps:
+                - "Review notes on consent, sources, and tribunals."
+                - "Start quiz (20 minutes, one sitting)."
+                - "Submit and review feedback; note any gaps."
+        - lesson_id: "11.5.4"
+          lesson_title: "LMS Activity — engagement roadmap (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Deliverable: Upload a one-page plan that maps how you will keep each methodology (statutory interpretation, tikanga, NZBoRA, international law) active in your practice."
+            - "Completion rule: Plan uploaded to Moodle with checkpoints ticked (auto-completion; no facilitator grading)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Build a short roadmap that captures how you will revisit each methodology
+                over the next few weeks. Include specific actions (e.g., “apply Hansen to a
+                current news story” or “summarise one treaty per hui”), note any community
+                or workplace contexts where you can practise, and identify the resources
+                you will lean on.
+            - type: paragraph
+              text: >-
+                Include a short section on support: identify who you will contact for help
+                (office hours, friends, advisors) if you hit any blocks, and how you will
+                troubleshoot submission issues ahead of time.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Template suggestion — Section A: Methodologies + actions; Section B:
+                Contexts where you will apply them; Section C: Support plan. Save as PDF or
+                DOCX and upload.
+          rise_activities:
+            - type: process_block
+              title: "Roadmap checklist"
+              steps:
+                - "List each methodology + the action you will take."
+                - "Add the setting or audience where you will apply it."
+                - "Document at least two support contacts + submission safeguards."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Encourage creating personalised flashcards from quiz feedback"
+        heading: "Summary"
+      key_takeaways:
+        - "Be concise: highlight consent, sources, and institutions."
+        - "Use tribunal examples to anchor answers."
+        - "Balance breadth (sources) with depth (one example)."
+      summary_text: >-
+        The final topic translated doctrine into practical workflows: sequencing the
+        methodologies, using consent/sources/tribunal references in advice, and keeping
+        short checklists that support ongoing engagement.
+
+  module_summary: >-
+    Module 11 introduced learners to international law’s consensual foundations, compared
+    monist and dualist systems, catalogued treaty/custom/case sources, linked jus cogens to
+    international criminal law, and translated those ideas into actionable study and practice
+    plans.
+  key_takeaways:
+    - "International law operates as a law of consent among sovereign states."
+    - "Monist and dualist systems determine how quickly international obligations enter domestic law."
+    - "Treaties, custom, tribunal decisions, and scholarship supply the main sources of international law."
+    - "Jus cogens offences like genocide and piracy underpin international criminal jurisdiction."
+    - "Effective explanations spotlight consent, sources, and institutions concisely."
+references:
+  - "United Nations Charter (1945)."
+  - "Vienna Convention on the Law of Treaties 1969."
+  - "Rome Statute of the International Criminal Court 1998."

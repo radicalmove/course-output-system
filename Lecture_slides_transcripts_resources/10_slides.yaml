@@ -1,0 +1,257 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L10 Slides.pptx
+extracted_title: Legal Reasoning
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - Legal Reasoning
+  - Admin Points
+  - Previous Lecture Recap
+  - 5-Step Method For Determining How Authorities Are Treated
+  - 5-Step Method For Determining How Authorities Are Treated
+  - 'Homework: Treatment of Melser v Police in the Kinney Case'
+  - Legal Reasoning – Why is it important?
+  - Scientific Argument vs Legal Argument
+  - Scientific Argument vs Legal Argument
+  - Types of Reasoning used in Case Law
+  - Deductive Reasoning
+  - Deductive Reasoning in a Legal Context
+  - Deductive Reasoning cont.
+  - Analogical Reasoning
+  - Analogical Reasoning cont.
+  - Analogical Reasoning in a Legal Context
+  - Inductive Reasoning
+  - Types of Legal Reasoning Summary
+  - Next Lecture
+  - Legal Reasoning
+content_blocks:
+- type: heading
+  level: 2
+  text: Legal Reasoning
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 6, Lecture 1
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Admin Points
+- type: paragraph
+  text: 'Teaching evaluation for Jono Folwell available to complete on LEARN (until 14 April)
+
+    Round 2 Tutorial taking place this week
+
+    Office hours (Zoom) during Term Break:
+
+    Friday 5 April: 9:00am – 11:00am
+
+    Thursday 11 April: 12:00pm – 2:00pm
+
+    Very limited availability for student queries between 15 April and the Test'
+- type: heading
+  level: 2
+  text: Previous Lecture Recap
+- type: paragraph
+  text: 'The corollary to a case standing for a principle of law is the doctrine of precedent
+
+    Types of precedent: a Court is bound to follow an earlier case if it is relevant (similar facts and legal issue) and from a superior Court in the same jurisdiction. If the Court is not bound (because the earlier case was in a co-ordinate Court, inferior Court or a Court from another jurisdiction), it may still find the earlier case persuasive
+
+    Treatment – there is specific terminology – categorised by whether it is positive, negative or neutral – to describe how a Court treated an earlier case.  We are focussing on: “followed”, “approved”, “distinguished”, “not followed”, “overruled”, “considered”, “explained”'
+- type: heading
+  level: 2
+  text: 5-Step Method For Determining How Authorities Are Treated
+- type: paragraph
+  text: 'What Court was the earlier case decided in?
+
+    What is its relation to the present case? I.e. is the earlier case from a superior court, a co-ordinate court, an inferior court or a court in another jurisdiction?
+
+    What does the answer to (2) mean for the doctrine of precedent, i.e. will the precedent be binding, or merely persuasive (at best)?
+
+    Is the earlier case treated positively, negatively or neutrally by the Judge?
+
+    What term from within the appropriate category best fits how the Judge treated it?'
+- type: heading
+  level: 2
+  text: 5-Step Method For Determining How Authorities Are Treated
+- type: paragraph
+  text: 'Where “binding if relevant” and treated positively:
+
+    Followed
+
+    Where “binding if relevant” and treated negatively:
+
+    Distinguished
+
+    Where “persuasive at best” and treated positively = either:
+
+    Followed (if co-ordinate court)
+
+    Approved (if inferior court)
+
+    Where “persuasive at best” and treated negatively = either:
+
+    Not followed (if co-ordinate court)
+
+    Overruled (if inferior court)'
+- type: heading
+  level: 2
+  text: 'Homework: Treatment of Melser v Police in the Kinney Case'
+- type: paragraph
+  text: 'In Kinney, Woodhouse J refers to Melser v Police [1967] NZLR 437 in the discussion– how did he treat this case?
+
+    Use the 5-Step method:
+
+    What Court was Melser v Police decided in?
+
+    What is its relation to the Court in Kinney (superior, inferior, co-ordinate)
+
+    What does this mean for the doctrine of precedent (i.e. is Melser binding or not?
+
+    Woodhouse J’s treatment: positive, negative or neutral?
+
+    What is the appropriate term to use?'
+- type: heading
+  level: 2
+  text: Legal Reasoning – Why is it important?
+- type: paragraph
+  text: 'Judges reason to reach decisions in cases
+
+    what the rule / principle of law is
+
+    how to apply a rule / principle of law to a legal dispute
+
+    Lawyers reason to persuade judges
+
+    that a certain rule / principle of law applies
+
+    as to the way in which the rule / principle of law should be applied
+
+    that the current matter is similar/different to an earlier case'
+- type: heading
+  level: 2
+  text: Scientific Argument vs Legal Argument
+- type: paragraph
+  text: 'Scientific logic is based on data and measurement and aims to explain, describe or to predict outcomes based on probabilities
+
+    Legal logic is (generally) based on rules, rights, duties/obligations, permissions and aims to regulate behaviour (more prescribe than describe)'
+- type: heading
+  level: 2
+  text: Scientific Argument vs Legal Argument
+- type: paragraph
+  text: 'Penk & Russell (2nd ed) at 350:
+
+    It is precisely because the law is concerned with the vagaries of human nature, and human activity, that mathematical or scientific precision cannot be expected in legal reasoning
+
+    Scragg (3rd ed) at 53:
+
+    Common law method is not the slave of the rules of formal logic
+
+    There is often no objectively “right” answer in legal cases – the “right” answer is that which you can persuade someone to accept'
+- type: heading
+  level: 2
+  text: Types of Reasoning used in Case Law
+- type: paragraph
+  text: 'Deductive – reasoning from the general to the specific
+
+    Analogical – reasoning from the specific to specific (like for like)
+
+    Inductive – reasoning from the specific to the general'
+- type: heading
+  level: 2
+  text: Deductive Reasoning
+- type: paragraph
+  text: 'Usually syllogistic (A+B  C) – mainly used where the rule is obvious and the facts are settled
+
+    Reason from the general (rule) (A) to the specific (fact scenario) (B) to reach a conclusion (C) E.g.
+
+    Premise (major/general/rule): All students are human
+
+    Premise (minor/specific/fact): You are a student.
+
+    Conclusion (therefore): You are human
+
+    Interpretation of statutes lends itself to deductive reasoning'
+- type: heading
+  level: 2
+  text: Deductive Reasoning in a Legal Context
+- type: paragraph
+  text: "Rule (major premise):\nSection 11 Land Transport Act 1998: Drivers not to exceed specified alcohol limits\nA person may not drive or attempt to drive a motor vehicle …\n\t(c) if the person is younger than 20,—\n\t\t(i) the person’s breath, as ascertained by an evidential breath test subsequently \t\tundergone by the person under section 69, contains alcohol; or\n\t\t(ii) the person’s blood, as ascertained from an analysis of a blood specimen \t\tsubsequently taken from the person under section 72 or 73, contains alcohol; or\nFacts (minor premise):\nLouis drove a motor vehicle, he is 18 years old and a subsequent evidential breath test revealed Louis’s breath contained alcohol\nConclusion: \nLouis has breached section 11 of the LTA 1998"
+- type: heading
+  level: 2
+  text: Deductive Reasoning cont.
+- type: paragraph
+  text: "The strongest form of argument, but it only works when the premises are certain\nDeductive arguments can be disproven by showing either that: \nthe premises are untrue/not accepted; and/or\nthe reasoning is invalid/conclusion doesn’t logically flow\nE.g. – in the previous example, what if Louis was sitting in the driver’s seat and steering with the car being pushed (because it was out of petrol)?"
+- type: heading
+  level: 2
+  text: Analogical Reasoning
+- type: paragraph
+  text: 'Assumption that if two or more things share common characteristics they will also be similar in respect of other characteristics
+
+    If two or more cases share common issues and facts, they should be similar in outcome - a “blueprint”
+
+    Involves an exercise in comparing material similarities and differences of previous case(s) to the current situation'
+- type: heading
+  level: 2
+  text: Analogical Reasoning cont.
+- type: paragraph
+  text: 'The ability to identify similarities and differences is critical
+
+    Some similarities/differences are material and others not
+
+    If materially similar and no material differences -> valid analogy
+
+    Reasons from the specific to the specific
+
+    It is about justifying, rather than proving, an outcome'
+- type: heading
+  level: 2
+  text: Analogical Reasoning in a Legal Context
+- type: paragraph
+  text: "1. Fact pattern A has certain characteristics X, Y and Z;\n2. Fact pattern B differs from A in some certain respects but shares characteristics X, Y and Z;\n3. The law treats A in a certain way;\n 4. Because B shares certain characteristics with A, the law should treat B in the same way (principle that “like cases should be treated alike”)\nTherefore, Fact pattern B should be treated like Fact pattern A"
+- type: heading
+  level: 2
+  text: Inductive Reasoning
+- type: paragraph
+  text: 'Reason from the specific to the general
+
+    Develops over time – specific cases get decided and compared (reasoning by analogy) and over time recognised principles of law emerge from the decided cases
+
+    These principles of law can then be applied deductively and the cycle continues'
+- type: heading
+  level: 2
+  text: Types of Legal Reasoning Summary
+- type: images
+  items:
+  - description: Picture 6
+    filename: image.png
+- type: heading
+  level: 2
+  text: Next Lecture
+- type: paragraph
+  text: '2020 Case Analysis Assessment (Question Paper + associated case up on LEARN now)
+
+    Have a go at the questions in advance!
+
+    Q&A about anything covered in my lectures to date'
+- type: heading
+  level: 2
+  text: Legal Reasoning
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 6, Lecture 1
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

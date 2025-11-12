@@ -1,0 +1,434 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 1
+  title: "Introduction to the criminal justice system in Aotearoa New Zealand"
+  material_for_lms:
+    introduction: >-
+      Welcome to CRJU150’s opening module. We set the constitutional stage for the
+      course by clarifying what a “criminal justice context” looks like in Aotearoa New
+      Zealand, who exercises legal authority, and where each source of law originates.
+      By the end of the module you will know how these fundamentals feed into every
+      reflection, quiz, and scenario you meet later in the term.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Describe how criminal law differs from civil law and explain why this course focuses on the criminal justice context."
+      - "Summarise the unwritten constitutional framework and identify the key institutions that exercise public power."
+      - "Differentiate between case law, statute law, tikanga Māori, international law, and other sources of authority."
+      - "Recognise the principal actors in the criminal justice system and explain how they collaborate or contest decisions."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection – Module 1 prompt (150 words)"
+        notes: "Link your reflection to a specific source of law discussed this week; counts toward Assessment 1."
+      - name: "Foundation knowledge quiz preparation"
+        notes: "Start building concise notes on Modules 1–3 ahead of the Week 3 quiz (Assessment 2)."
+  module_content:
+    - topic_code: "1.1"
+      topic_title: "The constitutional framework of Aotearoa New Zealand"
+      lessons:
+        - lesson_id: "1.1.1"
+          lesson_title: "Framing the criminal justice context"
+          minutes_for_learners: 25
+          notes:
+            - "Add a simple diagram illustrating criminal vs civil pathways."
+            - "Link the diagram to the Module 1 tutorial page."
+          content_blocks:
+            - type: subheading
+              text: "Criminal law versus civil law"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "What do we mean by a 'criminal justice context'?" (Suggested
+                ~130 words.) Recast the bullet points to emphasise that criminal matters pit the
+                state against an individual with punishment or public-safety outcomes, whereas
+                civil disputes involve private parties seeking compensation. Finish by defining the
+                phrase “criminal justice context” for this course.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Some criminal law participants." (Suggested ~110 words.) Briefly
+                explain how MPs, Police, offenders, judges, lawyers, communities, interest groups,
+                and media each influence case trajectories in Aotearoa New Zealand.
+          reading:
+            citation: "Penk, J., & Russell, R. (2020). *New Zealand’s constitutional setting* (pp. 1–18)."
+            learner_instructions:
+              - "📌 Skim the overview of public power before watching the lesson."
+              - "Highlight where the text distinguishes criminal and civil law examples."
+              - "⏱ Plan for 20 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Criminal cases always involve the state as a party."
+                  correct_answer: "True"
+                - prompt: "Media commentary has no impact on criminal justice actors."
+                  correct_answer: "False"
+            - type: drag_and_drop
+              prompt: "Match each participant to their core contribution in a criminal matter."
+              pairs:
+                - left: "Members of Parliament"
+                  right: "Enact offences, procedures, and oversight"
+                - left: "NZ Police"
+                  right: "Investigate and lay informations"
+                - left: "Judges"
+                  right: "Apply law and give reasons"
+                - left: "Community/whānau"
+                  right: "Provide context, accountability, and scrutiny"
+            - type: timeline
+              title: "Comparing legal pathways"
+              steps:
+                - "Offence reported vs civil dispute filed."
+                - "Charges laid by the state vs statement of claim served."
+                - "Pre-trial hearings vs interlocutory applications."
+                - "Trial and sentencing vs judgment and remedies."
+                - "Appeal rights in the criminal vs civil hierarchy."
+        - lesson_id: "1.1.2"
+          lesson_title: "An unwritten constitution"
+          minutes_for_learners: 22
+          notes:
+            - "Illustrate the mosaic of statutes, practices, and conventions mentioned on the slide."
+          content_blocks:
+            - type: subheading
+              text: "Key concept: unwritten constitution"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Key concept: An 'unwritten' constitution." (Suggested ~140 words.)
+                Explain that no single document captures Aotearoa New Zealand’s constitutional
+                arrangements; describe how statutes (e.g., Constitution Act 1986), conventions,
+                institutions, and practices interact to distribute power.
+            - type: paragraph
+              text: >-
+                Provide a short paragraph (Suggested ~90 words.) showing learners where each
+                constitutional source reappears later (quiz, case analysis, or tutorials) so they
+                appreciate why the vocabulary matters.
+          reading:
+            citation: "Joseph, P. A. (2018). *Constitutional and administrative law in New Zealand* (Chapter 2 excerpts via LEARN)."
+            learner_instructions:
+              - "📖 Read the section on constitutional sources."
+              - "Write one sentence per source describing how it might surface in a criminal case file."
+              - "⏱ Aim for 15 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "A minister relies on an unwritten convention to bypass consultation. Which constitutional source gives that convention force?"
+              feedback_correct: "Conventions derive authority from recognised practice."
+              feedback_incorrect: "Conventions differ from statutes; revisit the mosaic metaphor."
+            - type: flashcards
+              title: "Constitutional building blocks"
+              cards:
+                - "Statutes supply explicit powers (e.g., Constitution Act 1986)."
+                - "Conventions guide behaviour where the law is silent."
+                - "Institutions operationalise power."
+            - type: reflection_block
+              prompt: "List one statute, one convention, and one institution you can cite in Assessment 2."
+    - topic_code: "1.2"
+      topic_title: "Key features of the Aotearoa New Zealand legal system"
+      lessons:
+        - lesson_id: "1.2.1"
+          lesson_title: "Participants and power"
+          minutes_for_learners: 22
+          notes:
+            - "Embed a short audio clip from the lecture welcoming learners to the system."
+          content_blocks:
+            - type: subheading
+              text: "People who shape criminal justice"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Some criminal law participants." (Suggested ~120 words.) Group
+                actors into lawmakers, decision-makers, practitioners, and communities; link each group
+                to why it matters for the course.
+            - type: paragraph
+              text: >-
+                Add a short example (~90 words) showing how collaboration (Police advising Ministers) or
+                tension (media scrutiny of sentencing) can shift outcomes.
+          reading:
+            citation: "Scragg, R. (2021). *The New Zealand legal system: Structures and processes* (pp. 33–47)."
+            learner_instructions:
+              - "Annotate where Scragg references MPs, courts, or agencies."
+              - "Note any vocabulary to clarify during tutorials."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_multi_select
+              prompt: "Select all participants with direct law-making power."
+              options:
+                - "Cabinet ministers"
+                - "District Court judges"
+                - "Members of Parliament"
+                - "Interest groups"
+              correct_answers:
+                - "Cabinet ministers"
+                - "Members of Parliament"
+            - type: quote_block
+              lines:
+                - "Criminal justice is a networked system; no single actor completes the process alone."
+            - type: accordion
+              panels:
+                - title: "Law makers"
+                  content: "Cabinet, Ministers, and MPs set legislative agendas and pass Acts."
+                - title: "Decision-makers"
+                  content: "Judges, juries, and tribunal members apply law to facts."
+                - title: "Community partners"
+                  content: "Iwi, advocacy groups, media, and the public provide scrutiny and context."
+        - lesson_id: "1.2.2"
+          lesson_title: "Branches snapshot"
+          minutes_for_learners: 18
+          notes:
+            - "Create an interactive accordion describing each branch."
+          content_blocks:
+            - type: subheading
+              text: "Three institutions of government"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Three Institutions of government – Legislature, Executive, Judiciary." (Suggested ~120 words.) Summarise each branch’s
+                core function and provide a criminal-justice example (offence creation, policing policy,
+                bail hearings).
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Monarch/Sovereign (Head of State)." (Suggested ~60 words.) Clarify how the
+                Sovereign/Governor-General fits constitutionally even though day-to-day work is carried out
+                by elected representatives.
+          reading:
+            citation: "Penk & Russell (2020), pp. 65–78."
+            learner_instructions:
+              - "List two questions about cross-branch accountability."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: sorting_cards
+              prompt: "Sort actions into Legislature / Executive / Judiciary."
+              categories:
+                - name: "Legislature"
+                  items:
+                    - "Passes Crimes (Theft) Amendment Bill"
+                - name: "Executive"
+                  items:
+                    - "Publishes Police charging guidelines"
+                - name: "Judiciary"
+                  items:
+                    - "Interprets search and surveillance powers"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "The Governor-General provides Royal Assent as part of the Legislature."
+                  correct_answer: "True"
+            - type: process_block
+              title: "Checks and balances"
+              steps:
+                - "Legislature questions ministers and can amend legislation."
+                - "Executive proposes bills and implements statutes."
+                - "Judiciary reviews executive action and interprets statutes."
+    - topic_code: "1.3"
+      topic_title: "Sources of law in the New Zealand legal system"
+      lessons:
+        - lesson_id: "1.3.1"
+          lesson_title: "Case law as evolving reasoning"
+          minutes_for_learners: 24
+          notes:
+            - "Link to Lecture 1 audio clip around the case-law explanation."
+          content_blocks:
+            - type: subheading
+              text: "Case law"
+            - type: paragraph
+              text: >-
+                Lecture quote: "Cases will always have a decision... The law, in conjunction with the facts, forms the reasons." (Suggested ~150 words.) Explain
+                why CRJU150 focuses on reasons rather than outcomes and how patterns of decisions create
+                precedent.
+            - type: paragraph
+              text: >-
+                Encourage learners to note that case law often spans multiple decisions, so we read across
+                time to extract principles (~80 words).
+          reading:
+            citation: "Scragg, R. (2021). *Case law and legal method* (pp. 51–60)."
+            learner_instructions:
+              - "Skim Goodhart’s summary of case analysis; highlight confusing terminology."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: flashcards
+              title: "Why case law matters"
+              cards:
+                - "Case reasons tell us the rule, not just who won."
+                - "Series of cases reveal doctrinal shifts."
+                - "Precedent underpins later assessments."
+            - type: sba_questions
+              note: "Draft one short-answer question asking students to explain why outcomes alone are insufficient."
+            - type: image_or_icon_set
+              description: "Icons illustrating facts, issues, reasoning, and conclusions to reinforce FIRAC thinking."
+        - lesson_id: "1.3.2"
+          lesson_title: "Statute law and parliamentary sovereignty"
+          minutes_for_learners: 20
+          notes:
+            - "Reuse the Lecture 1 statute clip as audio."
+          content_blocks:
+            - type: subheading
+              text: "Statute law"
+            - type: paragraph
+              text: >-
+                Lecture quote: "Statutes are the primary output of Parliament..." (Suggested ~150 words.) Summarise
+                why statute law is explicit, cite the Crimes Act 1961 and Sentencing Act 2002, and explain why
+                statute is the highest form of law.
+            - type: paragraph
+              text: >-
+                Add a short note (~80 words) on how knowing a statute’s purpose helps with the Week 3 quiz and
+                future statutory interpretation tasks.
+          reading:
+            citation: "New Zealand Parliament. (n.d.). *How a bill becomes law* (LEARN link)."
+            learner_instructions:
+              - "Trace each step and jot one criminal-law example."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Statute law overrides inconsistent case law."
+                  correct_answer: "True"
+                - prompt: "Once enacted, statutes never need interpretation."
+                  correct_answer: "False"
+            - type: scenario_block
+              prompt: "A new cybercrime bill passes Parliament. Explain when courts will still use case law."
+              feedback_correct: "Courts interpret statutory language and fill gaps for new facts."
+              feedback_incorrect: "Statutes provide wording, but judges must apply words to facts."
+            - type: reflection_block
+              prompt: "Identify one statute you read this week and note where you would look for commentary interpreting it."
+        - lesson_id: "1.3.3"
+          lesson_title: "Tikanga Māori and international law"
+          minutes_for_learners: 22
+          notes:
+            - "Signal that tikanga will return in Module 7."
+          content_blocks:
+            - type: subheading
+              text: "Tikanga Māori – our unique legal heritage"
+            - type: paragraph
+              text: >-
+                Lecture quote: "Tikanga Māori is unique..." (Suggested ~150 words.) Summarise how tikanga provides
+                culturally embedded norms, may conflict with common law (e.g., burial decisions), and is a recognised
+                source of law.
+            - type: subheading
+              text: "International law – global connections"
+            - type: paragraph
+              text: >-
+                Lecture quote: "Finally, we have international law..." (Suggested ~90 words.) Describe how treaties and
+                conventions influence domestic criminal justice and foreshadow Module 12.
+          reading:
+            citation: "Mead, H. M. (2016). *Tikanga Māori: Living by Māori values* (pp. 11–16)."
+            learner_instructions:
+              - "Focus on how tikanga shapes obligations and responses to harm."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_multi_select
+              prompt: "Which scenarios rely primarily on tikanga Māori?"
+              options:
+                - "Whānau-led restorative hui after offending"
+                - "Supreme Court considers a Privy Council precedent"
+                - "Sentencing draws on rangatahi court values"
+                - "Interpol issues a red notice"
+              correct_answers:
+                - "Whānau-led restorative hui after offending"
+                - "Sentencing draws on rangatahi court values"
+            - type: drag_and_drop
+              prompt: "Match the source of law to an example."
+              pairs:
+                - left: "International law"
+                  right: "Extradition for alleged war crimes"
+                - left: "Tikanga Māori"
+                  right: "Deciding burial location via whānau consensus"
+            - type: checklist
+              title: "Source hunt"
+              items:
+                - "Find one statute, one case, and one tikanga example in this week’s readings."
+                - "Bookmark where each example appears for quick retrieval later."
+                - "Share at least one example on the discussion board."
+    - topic_code: "1.4"
+      topic_title: "The criminal justice system overview"
+      lessons:
+        - lesson_id: "1.4.1"
+          lesson_title: "Course scope and assessment map"
+          minutes_for_learners: 18
+          notes:
+            - "Use the Lecture 1 overview to show how the five course parts align with assessments."
+          content_blocks:
+            - type: subheading
+              text: "What you’ll learn in CRJU150"
+            - type: paragraph
+              text: >-
+                Lecture quote: "The course is structured across five main parts..." (Suggested ~160 words.) Outline each
+                part (sources of law, case analysis, statute interpretation, Te Ao Māori, international law) and link them
+                to upcoming assessments.
+            - type: paragraph
+              text: >-
+                Draw on the Lecture 1 "Assessment Overview" section (~110 words.) Emphasise that smaller assessments
+                (reflections, quizzes, tutorials) scaffold the major pieces (case brief, tikanga video, integrative oral).
+          reading:
+            citation: "Course Guide (LEARN) – Assessment overview section."
+            learner_instructions:
+              - "Note every assessment date mentioned; align with your calendar."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: matching
+              prompt: "Match each course part to its primary assessment link."
+              pairs:
+                - left: "Case analysis"
+                  right: "Assessment 3 – Case brief"
+                - left: "Tikanga Māori"
+                  right: "Assessment 4 – Video"
+                - left: "International law"
+                  right: "Assessment 5 – Integrative oral"
+            - type: scenario_block
+              prompt: "You are preparing for the Week 3 quiz. Which Module 1 resources will you revisit first and why?"
+              feedback_correct: "Prioritise sources-of-law content, then reinforce it through the reflection prompt."
+              feedback_incorrect: "Tie your plan back to the quiz scope (Modules 1–3) and explain each resource."
+            - type: timeline
+              title: "Assessment ramp"
+              steps:
+                - "Week 1: Submit Module 1 reflection (150 words)."
+                - "Weeks 1–2: Consolidate source notes for the quiz."
+                - "Week 3: Sit the Foundation Knowledge Quiz and log clarifications."
+                - "Week 4 onwards: Apply Module 1 vocabulary to case analysis tutorials."
+        - lesson_id: "1.4.2"
+          lesson_title: "Applying multiple sources of law"
+          minutes_for_learners: 26
+          notes:
+            - "Use the 'Student Exercise: Identifying Sources of Law' text as onscreen instructions."
+          content_blocks:
+            - type: subheading
+              text: "Source identification exercise"
+            - type: paragraph
+              text: >-
+                Lecture activity: "Read the scenarios and identify relevant sources of law." (Suggested ~150 words.) Restate the
+                four scenarios (burglary charge, exclusion of evidence, tikanga-informed sentencing, extradition) and prompt learners
+                to justify their reasoning using Module 1 vocabulary.
+            - type: paragraph
+              text: >-
+                Provide the model answers (~90 words) and require students to explain how multiple sources interact where relevant.
+          reading:
+            citation: "Penk & Russell, pp. 95–99 (source interaction case studies)."
+            learner_instructions:
+              - "Identify one recent NZ case where two sources conflicted."
+              - "Bring the example to the tutorial."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: branching_scenario
+              prompt: "Choose the correct combination of sources for fresh scenarios."
+              feedback_correct: "Note how evidence issues mix statute and case law."
+              feedback_incorrect: "Revisit Topic 1.3 to clarify what each source regulates."
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "A single problem can require more than one source of law."
+                  correct_answer: "True"
+                - prompt: "International law never influences domestic justice."
+                  correct_answer: "False"
+            - type: flip_cards
+              title: "Source mash-ups"
+              cards:
+                - front: "Case law + statute"
+                  back: "Judges interpret the Crimes Act to define theft in Peterson v Police."
+                - front: "Tikanga + statute"
+                  back: "Sentencing Act allows tikanga-based submissions in Rangatahi Court."
+                - front: "International + domestic"
+                  back: "ICC obligations inform extradition decisions via treaties."
+        - lesson_id: "1.4.3"
+          lesson_title: "Source reflection journal (Moodle)"
+          minutes_for_learners: 35
+          notes:
+            - "Set up a Moodle forum where students upload a 200-word reflection identifying one scenario that drew on at least two sources of law."
+            - "Require a 75-word peer response posing a clarifying question or extension."
+          content_blocks:
+            - type: subheading
+              text: "Moodle prompt"
+            - type: paragraph
+              text: >-
+                Ask learners to describe a real or hypothetical scenario that engages at least two sources discussed in Module 1. They
+                should cite specific authorities and explain how each source contributes to resolving the problem. Peers respond with a
+                clarifying or extending question.

@@ -1,0 +1,356 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 3
+  title: "Court structure, the legal profession, and foundations of criminal law"
+  material_for_lms:
+    introduction: >-
+      Module 3 moves us inside the institutions you will encounter most often—the courts,
+      the legal profession, and the processes that carry a file from charge to appeal. We
+      map each level of the hierarchy, unpack who does what in a criminal case, and link
+      those roles to the procedural statutes that keep matters moving.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Describe the jurisdiction and appellate pathways of the Supreme Court, Court of Appeal, High Court, District Court, and specialist forums."
+      - "Summarise the legal profession’s statutory obligations and explain how practitioners support the administration of criminal justice."
+      - "Differentiate criminal law (public law) from civil law and list supporting procedural statutes."
+      - "Outline the typical progression of a prosecution from charge to appeal and note key decision points."
+      - "Apply this system knowledge when preparing for the Foundation Knowledge Quiz and upcoming case-analysis tutorials."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection – Module 3 prompt"
+        notes: "Analyse one court’s role in maintaining the rule of law; cite a statute or case."
+      - name: "Foundation Knowledge Quiz (Assessment 2)"
+        notes: "Complete the quiz window (Week 3) and debrief in tutorials."
+  module_content:
+    - topic_code: "3.1"
+      topic_title: "The court hierarchy in Aotearoa New Zealand"
+      lessons:
+        - lesson_id: "3.1.1"
+          lesson_title: "Supreme Court and Court of Appeal"
+          minutes_for_learners: 24
+          notes:
+            - "Display the Court of Appeal | Te Kōti Pīra slide."
+          content_blocks:
+            - type: subheading
+              text: "Supreme Court | Te Kōti Mana Nui"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Supreme Court – established in 2004..." (Suggested ~130 words.) Explain its
+                purpose (independent NZ jurisprudence, Treaty matters), composition, and leave requirements.
+            - type: subheading
+              text: "Court of Appeal | Te Kōti Pīra"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Court of Appeal – jurisdiction and composition." (Suggested ~130 words.) Describe
+                appeals from the High Court and give a sentencing example.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Next two lectures – Executive & Judiciary / Court system." (Suggested ~120 words.)
+                Remind learners that Module 2 focused on Parliament while Module 3 pivots to courts and appeals.
+          reading:
+            citation: "Courts of New Zealand. (2023). *Guide to appellate courts*."
+            learner_instructions:
+              - "Sketch the Supreme Court → Court of Appeal → High Court pathway."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "The Supreme Court hears direct appeals from the District Court."
+                  correct_answer: "False"
+                - prompt: "The Court of Appeal may hear criminal appeals from the High Court."
+                  correct_answer: "True"
+            - type: drag_and_drop
+              prompt: "Match each court to its typical jurisdiction."
+              pairs:
+                - left: "Supreme Court"
+                  right: "Final appeals with public-importance issues"
+                - left: "Court of Appeal"
+                  right: "Appeals from High Court jury trials"
+            - type: timeline
+              title: "Appeal ladder"
+              steps:
+                - "District Court delivers decision."
+                - "High Court hears conviction/sentence appeal."
+                - "Court of Appeal reviews points of law."
+                - "Supreme Court grants leave on matters of general importance."
+        - lesson_id: "3.1.2"
+          lesson_title: "High Court, District Court, and specialist forums"
+          minutes_for_learners: 26
+          notes:
+            - "Use the High Court, District Court, and specialist division slides."
+          content_blocks:
+            - type: subheading
+              text: "High Court | Te Kōti Matua"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "High Court – serious first-instance cases." (Suggested ~130 words.) Outline jurisdiction,
+                appeals received, judicial review, and leadership."
+            - type: subheading
+              text: "District Courts and specialist divisions"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "District Courts – biggest court in Australasia." (Suggested ~140 words.) Summarise size,
+                civil/criminal limits, jury vs judge-alone, and specialist divisions (Family, Youth, Rangatahi, Pasifika, AOD, etc.)."
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Coroner’s Court" (Suggested ~90 words.) Explain inquisitorial approach and review options."
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Court Martial & Court Martial Appeal Court." (Suggested ~120 words.) Describe military justice
+                and appeal pathways.
+          reading:
+            citation: "Penk & Russell (2020), pp. 90–105."
+            learner_instructions:
+              - "Note one unique procedural feature of each specialist list."
+              - "⏱ 18 minutes."
+          rise_activities:
+            - type: sorting_cards
+              prompt: "Sort matters into the correct forum."
+              categories:
+                - name: "High Court"
+                  items:
+                    - "Murder trial"
+                - name: "District Court"
+                  items:
+                    - "Shoplifting jury trial"
+                - name: "Coroner’s Court"
+                  items:
+                    - "Inquiry into unexplained death"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Coroners issue criminal convictions."
+                  correct_answer: "False"
+            - type: reflection_block
+              prompt: "Which specialist jurisdiction surprised you and why might it intersect with your career interests?"
+    - topic_code: "3.2"
+      topic_title: "The legal profession and criminal justice practitioners"
+      lessons:
+        - lesson_id: "3.2.1"
+          lesson_title: "Obligations under the Lawyers and Conveyancers Act"
+          minutes_for_learners: 20
+          notes:
+            - "Display s 4 obligations verbatim for discussion."
+          content_blocks:
+            - type: subheading
+              text: "Fundamental obligations"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Fundamental obligations of lawyers..." (Suggested ~140 words.) Translate clauses (a)–(d) into
+                plain language and link each to a criminal practice example.
+            - type: paragraph
+              text: >-
+                Add a short note (~110 words) reminding learners that Assessment 3 expects them to cite how lawyers uphold these
+                obligations when drafting case briefs.
+          reading:
+            citation: "Lawyers and Conveyancers Act 2006, s 4."
+            learner_instructions:
+              - "Highlight verbs describing duties; rewrite them in your own words."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_multi_select
+              prompt: "Select the obligations listed in s 4."
+              options:
+                - "Uphold the rule of law"
+                - "Advertise fees weekly"
+                - "Remain independent"
+                - "Protect client interests"
+              correct_answers:
+                - "Uphold the rule of law"
+                - "Remain independent"
+                - "Protect client interests"
+            - type: accordion
+              panels:
+                - title: "Rule of law"
+                  content: "Explain why defending unpopular clients still upholds legality."
+                - title: "Independence"
+                  content: "Describe when lawyers must decline instructions due to conflicts."
+                - title: "Client care"
+                  content: "List two actions that show loyalty without misleading the court."
+        - lesson_id: "3.2.2"
+          lesson_title: "Practitioner ecosystem"
+          minutes_for_learners: 22
+          notes:
+            - "Use the 'Lawyers and the criminal justice system' slide."
+          content_blocks:
+            - type: subheading
+              text: "Roles around the courtroom"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Judges, prosecution, defence, Crown Solicitors, etc." (Suggested ~150 words.) Provide one-sentence
+                descriptions for each role and how they interact during a prosecution.
+          reading:
+            citation: "Penk & Russell (2020), pp. 120–128."
+            learner_instructions:
+              - "Map the chain of accountability from Police charges to Crown appeals."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Match each role to its description."
+              pairs:
+                - left: "Solicitor-General"
+                  right: "Leads the Crown Law Office and major appeals"
+                - left: "Duty lawyer"
+                  right: "Provides initial representation in District Court"
+                - left: "Public Defence Service"
+                  right: "Government-funded defence counsel"
+            - type: flashcards
+              title: "Professional snapshots"
+              cards:
+                - "Crown Solicitors prosecute serious matters on behalf of the Crown."
+                - "King’s Counsel are senior advocates appointed for excellence."
+            - type: checklist
+              title: "Shadowing prep"
+              items:
+                - "Identify which practitioner you would like to interview."
+                - "List two questions about their obligations in court."
+                - "Note one way their role intersects with tikanga or community partners."
+    - topic_code: "3.3"
+      topic_title: "Criminal law fundamentals vs civil law"
+      lessons:
+        - lesson_id: "3.3.1"
+          lesson_title: "Criminal law as public law"
+          minutes_for_learners: 18
+          notes:
+            - "Use the 'It is a form of public law' slide."
+          content_blocks:
+            - type: subheading
+              text: "Public vs private"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Public law vs private law." (Suggested ~130 words.) Explain why criminal law sits within public law and
+                contrast with private disputes.
+          reading:
+            citation: "Scragg (2021), pp. 15–25."
+            learner_instructions:
+              - "Write a short definition of public vs private law for quiz prep."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Criminal prosecutions are primarily disputes between private parties."
+                  correct_answer: "False"
+                - prompt: "Administrative law is another branch of public law."
+                  correct_answer: "True"
+            - type: reflection_block
+              prompt: "Describe one criminal justice scenario that illustrates the difference between public and private law."
+        - lesson_id: "3.3.2"
+          lesson_title: "Micro classifications and related legislation"
+          minutes_for_learners: 22
+          notes:
+            - "Reference the 'Other matters related to criminal law' slide."
+          content_blocks:
+            - type: subheading
+              text: "Micro classifications"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Criminal procedure, rights, evidence, sentencing." (Suggested ~130 words.) Explain how each statute (Criminal
+                Procedure Act, Evidence Act, Sentencing Act) supports substantive offences.
+            - type: paragraph
+              text: >-
+                Encourage learners to keep a micro-classification table for the quiz and later case analysis (~80 words).
+          reading:
+            citation: "Criminal Procedure Act 2011 – overview (Ministry of Justice factsheet)."
+            learner_instructions:
+              - "Identify two procedural safeguards relevant to your reflection."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Pair each statute with its focus."
+              pairs:
+                - left: "Criminal Procedure Act 2011"
+                  right: "Stages from charge to appeal"
+                - left: "Evidence Act 2006"
+                  right: "Admissibility rules"
+                - left: "Sentencing Act 2002"
+                  right: "Penalties and purposes"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Sentencing principles are part of substantive offence elements."
+                  correct_answer: "False"
+            - type: process_block
+              title: "Micro-classification checklist"
+              steps:
+                - "Identify the procedural statute relevant to your case brief."
+                - "Note which stages it governs (pre-trial, trial, sentencing)."
+                - "Record one example of how it links to Assessment 3."
+    - topic_code: "3.4"
+      topic_title: "The criminal justice process"
+      lessons:
+        - lesson_id: "3.4.1"
+          lesson_title: "Progression of a typical prosecution"
+          minutes_for_learners: 26
+          notes:
+            - "Use the Week 3 slide that lists the seven steps."
+          content_blocks:
+            - type: subheading
+              text: "Charge to sentencing"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "NZ Police charges... Appears... Pre-trial..." (Suggested ~160 words.) Rephrase each step with a short example and highlight key decisions.
+          reading:
+            citation: "Penk & Russell (2020), pp. 140–150."
+            learner_instructions:
+              - "Annotate which statutes regulate each step."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: branching_scenario
+              prompt: "Follow a burglary case through the process; choose actions at each stage."
+              feedback_correct: "Shows understanding of procedural branches."
+              feedback_incorrect: "Re-examine the slide sequence."
+            - type: flashcards
+              title: "Process anchors"
+              cards:
+                - "Step 1–2: Charge filed, first appearance and bail."
+                - "Step 3–5: Pre-trial rulings and trial/hearing."
+                - "Step 6–7: Sentencing and appeal opportunities."
+        - lesson_id: "3.4.2"
+          lesson_title: "Linking process to assessments"
+          minutes_for_learners: 16
+          notes:
+            - "Encourage quiz debrief."
+          content_blocks:
+            - type: subheading
+              text: "Constructive use of process"
+            - type: paragraph
+              text: >-
+                Explain (~120 words) how mastery of the prosecution flow helps with the quiz, reflections, and upcoming case analysis. Suggest writing a short “process paragraph” in the weekly reflection."
+          reading:
+            citation: "Quiz feedback guide (posted after completion)."
+            learner_instructions:
+              - "Identify one concept to revisit for Module 4."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Understanding process stages is irrelevant to case analysis."
+                  correct_answer: "False"
+            - type: flashcards
+              title: "Process checkpoints"
+              cards:
+                - "Charge laid"
+                - "Plea entered"
+                - "Pre-trial applications"
+                - "Trial"
+                - "Sentencing"
+                - "Appeal"
+            - type: matching_activity
+              prompt: "Link each checkpoint to an Assessment 3 section."
+              pairs:
+                - term: "Facts"
+                  phrase: "Summarise charge and pre-trial context."
+                - term: "Issue"
+                  phrase: "Identify the key legal question."
+                - term: "Rule/Application"
+                  phrase: "Explain how sentencing or appeal reasoning answered the issue."
+        - lesson_id: "3.4.3"
+          lesson_title: "Court observation plan (Moodle)"
+          minutes_for_learners: 40
+          notes:
+            - "Ask learners to draft a plan for observing a District or High Court sitting and post it to Moodle for peer feedback."
+          content_blocks:
+            - type: subheading
+              text: "Observation planning prompt"
+            - type: paragraph
+              text: >-
+                Learners outline which court they intend to observe (or follow via published decisions), note the procedural steps they expect to see, and list two learning goals. Peers respond with practical tips (security, etiquette, relevant readings).

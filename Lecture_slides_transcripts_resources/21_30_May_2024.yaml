@@ -1,0 +1,680 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecA
+recorded_date: 2024-05-30
+source_file: "May 30 - CRJU150-24S1-LecA-Le-s1-full (2)_course_content.docx"
+extracted_title: "Te Tikanga Māori and the Criminal Justice System"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes:
+    - "Verbatim import from the May 30 Word file; includes exam strategy sections."
+render_hints:
+  exporter_target: "word"
+  paragraph_split: "blank_line"
+  subheading_detection: "match-exact-paragraph-start"
+  word_roundtrip:
+    heading_detection:
+      description: "Blocks with type=heading at level 2–3 map to Word Heading 2–3."
+      map:
+        level_2: "Heading 2"
+        level_3: "Heading 3"
+structure:
+  section_outline:
+    - Te Tikanga Māori and the Criminal Justice System
+    - Core Principles of Te Tikanga Māori
+    - Obligations and Responsibilities
+    - Te Tikanga Māori Approach to Justice
+    - Differences from Common Law
+    - Statutory Interpretation
+    - The Role of Courts
+    - Historical Development
+    - Why Statutory Interpretation is Necessary
+    - The New Zealand Approach
+    - Text, Purpose, and Context
+    - Using Internal and External Aids
+    - Methodology in Practice
+    - Step 1: Identify the Problem
+    - Step 2: Relevant Law
+    - Step 3: Apply the Framework Systematically
+    - Step 4: Apply to Facts
+    - Step 5: Conclusion
+    - Exercise: Statutory Interpretation Practice
+    - The New Zealand Bill of Rights Act and Statutory Interpretation
+    - Key Operative Sections
+    - Section 3: Application
+    - Section 4: Other Enactments Not Affected
+    - Section 5: Justified Limitations
+    - Section 6: Interpretation Consistent with Rights and Freedoms
+    - Requirements for Justified Limitations
+    - Analytical Framework for NZBORA Questions
+    - Step 1: Identify the Act
+    - Step 2: Identify the Right
+    - Step 3: Assess Reasonableness
+    - The Hansen Test
+    - Examination Success
+    - International law forms one of the smaller but still important components of this course.
+    - Nature and Purpose of International Law
+    - Relationship Between International and Domestic Law
+    - Monist Systems
+    - Dualist Systems
+    - Sources of International Law
+    - Understanding International Law for Examinations
+    - Examination Guidance and Strategy
+    - Examination Format
+    - Question Structure and Weighting
+    - Time Management Strategy
+    - Strategic Approach to Question Order
+    - Understanding the Assessment Requirements
+    - Examination Technique
+    - Final Preparation Tips
+    - Getting Additional Support
+    - Exercise: NZBORA Analysis Practice
+content_blocks:
+  - type: heading
+    level: 2
+    text: "Te Tikanga Māori and the Criminal Justice System"
+  - type: heading
+    level: 2
+    text: "Core Principles of Te Tikanga Māori"
+  - type: heading
+    level: 2
+    text: "Obligations and Responsibilities"
+  - type: heading
+    level: 2
+    text: "Te Tikanga Māori Approach to Justice"
+  - type: heading
+    level: 2
+    text: "Differences from Common Law"
+  - type: heading
+    level: 2
+    text: "Statutory Interpretation"
+  - type: heading
+    level: 2
+    text: "The Role of Courts"
+  - type: heading
+    level: 2
+    text: "Historical Development"
+  - type: heading
+    level: 2
+    text: "Why Statutory Interpretation is Necessary"
+  - type: heading
+    level: 2
+    text: "The New Zealand Approach"
+  - type: heading
+    level: 2
+    text: "Text, Purpose, and Context"
+  - type: heading
+    level: 2
+    text: "Using Internal and External Aids"
+  - type: heading
+    level: 2
+    text: "Methodology in Practice"
+  - type: heading
+    level: 3
+    text: "Step 1: Identify the Problem"
+  - type: heading
+    level: 3
+    text: "Step 2: Relevant Law"
+  - type: heading
+    level: 3
+    text: "Step 3: Apply the Framework Systematically"
+  - type: heading
+    level: 3
+    text: "Step 4: Apply to Facts"
+  - type: heading
+    level: 3
+    text: "Step 5: Conclusion"
+  - type: heading
+    level: 2
+    text: "Exercise: Statutory Interpretation Practice"
+  - type: heading
+    level: 2
+    text: "The New Zealand Bill of Rights Act and Statutory Interpretation"
+  - type: heading
+    level: 2
+    text: "Key Operative Sections"
+  - type: heading
+    level: 3
+    text: "Section 3: Application"
+  - type: heading
+    level: 3
+    text: "Section 4: Other Enactments Not Affected"
+  - type: heading
+    level: 3
+    text: "Section 5: Justified Limitations"
+  - type: heading
+    level: 3
+    text: "Section 6: Interpretation Consistent with Rights and Freedoms"
+  - type: heading
+    level: 2
+    text: "Requirements for Justified Limitations"
+  - type: heading
+    level: 2
+    text: "Analytical Framework for NZBORA Questions"
+  - type: heading
+    level: 3
+    text: "Step 1: Identify the Act"
+  - type: heading
+    level: 3
+    text: "Step 2: Identify the Right"
+  - type: heading
+    level: 3
+    text: "Step 3: Assess Reasonableness"
+  - type: heading
+    level: 2
+    text: "The Hansen Test"
+  - type: heading
+    level: 2
+    text: "Examination Success"
+  - type: heading
+    level: 2
+    text: "International law forms one of the smaller but still important components of this course."
+  - type: heading
+    level: 2
+    text: "Nature and Purpose of International Law"
+  - type: heading
+    level: 2
+    text: "Relationship Between International and Domestic Law"
+  - type: heading
+    level: 3
+    text: "Monist Systems"
+  - type: heading
+    level: 3
+    text: "Dualist Systems"
+  - type: heading
+    level: 2
+    text: "Sources of International Law"
+  - type: heading
+    level: 2
+    text: "Understanding International Law for Examinations"
+  - type: heading
+    level: 2
+    text: "Examination Guidance and Strategy"
+  - type: heading
+    level: 3
+    text: "Examination Format"
+  - type: heading
+    level: 3
+    text: "Question Structure and Weighting"
+  - type: heading
+    level: 3
+    text: "Time Management Strategy"
+  - type: heading
+    level: 3
+    text: "Strategic Approach to Question Order"
+  - type: heading
+    level: 3
+    text: "Understanding the Assessment Requirements"
+  - type: heading
+    level: 3
+    text: "Examination Technique"
+  - type: heading
+    level: 3
+    text: "Final Preparation Tips"
+  - type: heading
+    level: 3
+    text: "Getting Additional Support"
+  - type: heading
+    level: 2
+    text: "Exercise: NZBORA Analysis Practice"
+transcript:
+  format: raw_text
+  content: |-
+    Generated Course Content
+
+    Te Tikanga Māori and the Criminal Justice System
+
+    The principles of Te Tikanga Māori offer a fundamentally different approach to understanding justice compared to Western legal systems. These principles form the foundation of how Māori communities have traditionally understood relationships, obligations, and responses to wrongdoing.
+
+    Core Principles of Te Tikanga Māori
+
+    Whakapapa represents that fundamental sense of connection with one another as individuals and within community, tracing right back to Papatūānuku (Earth Mother) and Ranginui (Sky Father) and their children. This principle shows how the entire world is interconnected, creating a web of relationships that extends far beyond what Western legal systems typically consider. In criminal justice contexts, this interconnectedness means that any transgression affects multiple layers of community - the impact extends well beyond individual parties.
+
+    Whakatōhea defines our relationships and obligations not only to our immediate whānau but much broader than that. This principle establishes the networks of responsibility that bind communities together. Understanding whakatōhea is essential because it explains why, from a Te Tikanga Māori perspective, there's always this interconnection between victim and perpetrator through their respective communities.
+
+    Mana encompasses concepts of prestige, authority, and hierarchy. What's really important for understanding criminal justice from a Te Tikanga Māori perspective is that mana serves as the gauge for when an offence has occurred. Every time there's a transgression of tikanga, there will be a corresponding impact on the mana of the individual, but also on the mana of that individual's community. This affects both sides - the victim and the perpetrator - because of the interconnected nature established through whakapapa and whakatōhea. Mana becomes the foundation for understanding what constitutes an offence in Te Tikanga Māori, rather than the Western legal definitions we might be more familiar with.
+
+    Obligations and Responsibilities
+
+    These foundational principles give rise to specific obligations that shape how justice is understood and practised.
+
+    Manaakitanga represents the obligation to care for those who come into our sphere of influence. This caring reflects our relationships and responsibilities, and maintaining manaakitanga is directly connected to preserving mana. In criminal justice contexts, this principle influences how communities respond to both victims and offenders.
+
+    Kaitiakitanga extends responsibility beyond people to include our environment. This guardianship principle recognises that our obligations encompass the natural world around us, reflecting the interconnected worldview established through whakapapa.
+
+    Te Tikanga Māori Approach to Justice
+
+    When applying these principles to criminal justice, several distinctive characteristics emerge that you need to understand for examination purposes. Justice becomes communal in nature - and you can justify this from a Te Tikanga Māori perspective by discussing whakapapa and whakatōhea and that sense of interconnection. When harm occurs, it affects the entire community network, not just individual parties.
+
+    Justice is seen as a process of balancing rather than punishment. This requires discussion of mana and rebalancing the mana where tikanga has been transgressed. It's a collective responsibility to restore that balance, reflecting those interconnected relationships established through the foundational principles. The focus is on restoration rather than retribution.
+
+    Utu serves as the main mechanism of reciprocity for achieving this balance. It's essential to understand that reciprocity in terms of utu extends beyond revenge, and it's not always used in response to negative actions or transgressions against tikanga. Utu might also involve reciprocating manaakitanga, for example. It's a much broader concept of exchange and rebalancing than Western legal systems typically recognise.
+
+    Muru represents one particular process for achieving utu. This involves the ritualistic redistribution of physical goods from one community to another in order to rebalance or repay for a wrong committed against an individual within the community. Remember, if we're describing this from a Te Tikanga Māori perspective, we need to justify why a transgression against an individual becomes a community matter - and that goes back to those concepts of whakatōhea and whakapapa that establish these interconnected relationships.
+
+    Differences from Common Law
+
+    The contrast between Te Tikanga Māori and common law approaches becomes clear when examining their underlying philosophies. Te Tikanga Māori emphasises community involvement and responsibility because of the relationship networks established through whakapapa and whakatōhea. Harm is understood as being committed against mana and therefore affects the collective, not just individuals.
+
+    The purpose of justice in Te Tikanga Māori is restorative rather than punitive, focusing on both victim and offender within their community context. This approach seeks to repair relationships and rebalance mana rather than simply punish wrongdoing.
+
+    Understanding these principles provides the foundation for analysing how Te Tikanga Māori influences approaches to criminal justice and restorative practices. The key is recognising how concepts like whakapapa, whakatōhea, and mana work together to create a justice system that prioritises community healing and relationship restoration.
+
+    Statutory Interpretation
+
+    Statutory interpretation forms the backbone of how our legal system applies legislation to real-world situations. This process involves much more than simply reading the words of a statute - it requires understanding Parliament's intentions and applying them to specific factual scenarios.
+
+    The Role of Courts
+
+    Courts have a clearly defined role in our legal system that differs fundamentally from Parliament's function. The legislature creates law, while the judiciary interprets and applies it. This separation means that courts cannot legislate - they cannot decide what they think would be the best interpretation of legislation based on their own preferences or views.
+
+    Instead, courts must ascertain what Parliament intended when it passed the legislation and then apply that intention to the facts before them. Legislation represents the highest source of law in our system, and the court's primary responsibility is to give effect to Parliament's intention as expressed in that legislation.
+
+    Historical Development
+
+    Our current approach to statutory interpretation has evolved from three historical methods: the literal rule, the golden rule, and the mischief rule. While you don't need to memorise these historical approaches, understanding their influence helps explain why our contemporary method incorporates elements from each.
+
+    The literal rule focused strictly on the plain meaning of words. The golden rule allowed departure from literal meaning when it would lead to absurd results. The mischief rule looked at what problem Parliament was trying to solve when it passed the legislation. Our modern approach draws from all these methods while providing a more sophisticated framework for interpretation.
+
+    Why Statutory Interpretation is Necessary
+
+    Several factors make statutory interpretation essential in our legal system. Language itself can be imprecise - words may have multiple meanings or may not clearly cover every possible situation. Legislation can contain inconsistencies, either within a single act or between different pieces of legislation.
+
+    Perhaps most significantly, the passage of time creates interpretation challenges. Legislation is static once passed, but society, technology, and circumstances continue to evolve. Laws written decades ago must be applied to situations that Parliament could never have specifically anticipated. This means courts must determine whether new technologies or changed circumstances fall within the natural meaning of existing legislative language, or whether they align with Parliament's broader intentions.
+
+    The New Zealand Approach
+
+    New Zealand has adopted a purposive approach to statutory interpretation. This means that courts focus on the purpose of the legislation to identify Parliament's intention. This approach extends beyond judicial practice - Parliament has legislated the method that courts must follow when interpreting legislation.
+
+    The Legislation Act 2019, specifically section 10, governs how courts must ascertain the meaning of legislation. You don't need to know this section by heart, but you should know it's the Legislation Act 2019, section 10, and understand the broad thrust of what section 10 requires in terms of your statutory interpretation method. Section 10 requires that "the meaning of an enactment must be ascertained from its text and in the light of its purpose and context." This creates a three-part framework focusing on text, purpose, and context.
+
+    Text, Purpose, and Context
+
+    Text represents the most straightforward element - it's what the legislation literally says. You begin by examining whether the words of the statute clearly cover the situation in your scenario. This involves careful analysis of the specific language Parliament chose to use.
+
+    Purpose requires identifying Parliament's intention when it enacted the law. What problem was Parliament trying to solve? What mischief was the legislation designed to remedy? Understanding purpose helps determine whether particular situations fall within Parliament's intended scope, even if the text might be ambiguous.
+
+    Context takes a holistic approach to understanding how the text should be interpreted. This involves examining the legislation as a whole, including interpretation sections and definitions, the structure of the act, titles and headings, and the words surrounding the specific provision you're analysing. Context helps colour the meaning of the text by showing how it fits within the broader legislative scheme.
+
+    Using Internal and External Aids
+
+    When applying this framework, you can use various aids to identify purpose and context. Internal aids are found within the legislation itself - things like the long title, purpose statements, definitions, and the overall structure of the act. External aids might include parliamentary debates (Hansard), select committee reports, or other historical materials that shed light on Parliament's intentions.
+
+    However, in examination scenarios, you can only work with the information provided. If you're not given external materials like parliamentary debates, you cannot refer to them. Focus on what you have available, whether that's just the legislative text or additional contextual materials provided in the question.
+
+    Methodology in Practice
+
+    When approaching a statutory interpretation problem, work systematically through the text, purpose, and context framework. Here's a structured methodology that students find helpful in examinations:
+
+    Step 1: Identify the Problem
+
+    What is the issue? What is the word or phrase that relates to the facts? Does the scope of the provision in question cover what we are trying to apply to the facts of the case?
+
+    Step 2: Relevant Law
+
+    Section 10 of the Legislation Act 2019 should be your starting point. This demonstrates that you understand there is an approach that you are required to take, or the courts are required to take by way of the law.
+
+    Step 3: Apply the Framework Systematically
+
+    Start with the everyday ordinary meaning or natural meaning of the term. Does this work? Does this align with the immediate statutory context? Look at those internal aids - the immediate words that surround that particular provision, the structure of the section itself, the subsection, then go broader than that.
+
+    Does it align with the broader statutory context? Look at the definitions, the titles. Then you can go, if you are provided it, to the external materials. If you are given political context or social context that the legislation was passed within, that can inform how you argue how broader context is going to colour how you interpret the text.
+
+    Step 4: Apply to Facts
+
+    Apply all of those clues to the intended facts. Discuss the facts with regards to what you have decided is the purpose and the intention of Parliament and how we might interpret the text itself and apply that to the facts.
+
+    Step 5: Conclusion
+
+    Come to your conclusion. Remember, do not tell the court in certain terms what the outcome would be. You are required to give advice. Always start your conclusion or your advice by using words like "it is likely the court will" or "it may be that the courts will find" and so on. Don't say that the court will, or that Johnny will be found guilty of an offence because of X, Y and Z.
+
+    The main thing with this question is that I can see that you have followed a process, that you understand how the contemporary method works, that you are using text, purpose and context to come to a conclusion. I don't necessarily care what conclusion you're coming to so long as it's a logical conclusion. You are using relevant clues from within the legislation that you're provided. You're using appropriate arguments. You're not making stuff up essentially. But I don't care if you come to a different conclusion than what I might have come up with.
+
+    Remember, this methodology helps structure your approach. You don't have to follow this exact method, but it provides a framework that helps ensure you cover all the necessary elements systematically.
+
+    Exercise: Statutory Interpretation Practice
+
+    Consider this scenario: The Noise Control Act 2023 (fictional) contains a provision stating that "no person shall operate amplified sound equipment in a residential area between 10pm and 7am." 
+
+    Sarah runs a 24-hour gym in a building that has residential apartments on the upper floors and commercial spaces on the ground floor. She wants to know if she can continue playing music during her late-night fitness classes.
+
+    Apply the statutory interpretation methodology to advise Sarah:
+
+    Answer and Explanation:
+
+    Step 1: Identify the Problem
+
+    The issue is whether Sarah's gym constitutes a "residential area" under the Act. The key phrase requiring interpretation is "residential area."
+
+    Step 2: Relevant Law
+
+    Section 10 of the Legislation Act 2019 requires us to ascertain meaning from text, purpose, and context.
+
+    Step 3: Apply the Framework
+
+    Text: The ordinary meaning of "residential area" typically refers to zones where people live. However, the text doesn't define whether mixed-use buildings fall within this definition.
+
+    Purpose: The Act's purpose appears to be protecting residents' sleep and quiet enjoyment of their homes during night hours.
+
+    Context: The provision focuses on "amplified sound equipment" and specifies night-time hours (10pm-7am), suggesting concern about noise disturbing sleeping residents.
+
+    Step 4: Apply to Facts
+
+    Sarah's gym is in a mixed-use building with residents living above. The purpose of protecting residents' sleep would be served by including such locations within "residential area." The presence of residential apartments makes this location one where the Act's protective purpose applies.
+
+    Step 5: Conclusion
+
+    It is likely the court would find that Sarah's gym operates within a "residential area" due to the residential apartments above, and therefore the noise restrictions would apply to her late-night classes.
+
+    The New Zealand Bill of Rights Act and Statutory Interpretation
+
+    The New Zealand Bill of Rights Act 1990 (NZBORA) creates an additional layer of complexity in statutory interpretation that you need to understand thoroughly. It's essential that you understand the operative sections that are relevant to statutory interpretation and how they work together.
+
+    Key Operative Sections
+
+    Section 3: Application
+
+    Section 3 defines the limit or scope of when a NZBORA interpretation is required. NZBORA is only relevant to acts done by someone acting in an official capacity. This includes the legislature, but it's not just legislation that comes under NZBORA. It also covers delegated authority to officials, for example.
+
+    So if legislation limits a fundamental right or freedom, then that counts. If a decision or an act done by an official who is acting in their official capacity - either delegated by legislation or by a responsible minister - limits or impinges on a fundamental right or freedom, then that too comes under NZBORA by virtue of section 3.
+
+    Section 4: Other Enactments Not Affected
+
+    This establishes that NZBORA is subordinate legislation. If there is an inconsistency, the courts must give effect to that other piece of legislation regardless of its inconsistency with NZBORA.
+
+    Section 5: Justified Limitations
+
+    This recognises that rights are not absolute. Rights exist, but they can be limited, but they can only be limited in certain circumstances. Section 5 states that "subject to section 4, the rights and freedoms contained in this bill of rights may be subject only to such reasonable limits prescribed by law as can be demonstrably justified in a free and democratic society."
+
+    This essentially recognises that individual freedoms are necessarily limited by membership of society, by the rights of others and the interests of the community. This is quite helpful in understanding how you might balance what is justified because any justification for limiting a particular right must be thought of in terms of other members in society and balancing against their individual rights as well.
+
+    Section 6: Interpretation Consistent with Rights and Freedoms
+
+    This section requires or directs the court to find an interpretation that is consistent with the bill of rights. This creates a tension with section 4, which requires courts to give effect to other legislation even if inconsistent with NZBORA.
+
+    Requirements for Justified Limitations
+
+    For any limitation on a fundamental right or freedom to be justified under section 5, there must be:
+
+    A legitimate objective for that limitation
+
+    Proportionality - the chosen mechanism to attain that limitation must be proportionate to the objective
+
+    So you need to consider: how does the decision of an official or how does a piece of legislation actually limit that particular aspect of a right or freedom? It might be a particular element of the right to freedom of expression. That might be through the censorship of fictitious works, for example. So that aspect might be limited and the mechanism for limiting it is through a committee that decides whether or not it is objectionable.
+
+    Analytical Framework for NZBORA Questions
+
+    When dealing with NZBORA issues, work through these steps systematically:
+
+    Step 1: Identify the Act
+
+    What is the issue in essence? Does it fall under section 3? Remember, the act only applies to acts done by the legislative, executive, or judicial branch of government, or any person or body in the performance of any public function, power or duty conferred or imposed on that person or body pursuant to law. You need to identify: is the act done by any one of those people? Is it an act done in an official capacity? If yes, then NZBORA has jurisdiction essentially and it raises questions about the proportionality of that limit and the mechanism for attaining that limit.
+
+    Step 2: Identify the Right
+
+    What is the right that is being infringed upon? Start quite broadly - begin by reading this as including all aspects of that fundamental right or freedom. Think about it as our starting point being an unlimited right or freedom. Then identify how exactly that act or decision actually impacts or limits that fundamental right or freedom or an aspect of that fundamental right or freedom.
+
+    Because it might not necessarily be the entire scope of the right or freedom that is being limited, it might just be one aspect of it.
+
+    Step 3: Assess Reasonableness
+
+    Assess the reasonableness of the particular limit on those rights or aspects of a right that we have identified in step 2. In undertaking that particular assessment, the court will have regard to the importance of the particular right or aspect that is being limited and then undertake essentially a balancing analysis with regards to the mechanisms or the proportionality of that mechanism to achieving its purpose.
+
+    Here you want to discuss things like the importance of protecting that particular right or fundamental freedom. Then look at how the government has or that particular decision or act has limited that particular freedom and you want to look at the proportionality. Is it a blunt policy that essentially bluntly limits a particular right without any justifiable reason for the way that it has limited that fundamental right, or is there some sort of policy behind it? Is it for the protection of members of society, for example? And if so, is the way that that particular right has been limited proportionate to the individual right but also society's rights as a whole?
+
+    Look at the policy essentially behind the broad policy thrust behind the legislation. What is the intention of the legislation? What is the intention of the decision as a whole? Balance that against the fundamental right and the way that that particular decision has in fact limited it. Does it go beyond the necessary requirements in order to achieve that fundamental policy thrust, or does it go beyond what's required? If it goes beyond what is required to protect society, then you go into an analysis of section 6.
+
+    The Hansen Test
+
+    The Hansen Test provides an easy framework to help us understand how the operative sections actually work and the purpose of these provisions:
+
+    Step 1: Ascertain Parliament's intended meaning
+
+    Step 2: Ascertain whether that meaning is apparently inconsistent with a relevant right or freedom
+
+    Step 3: Look at whether or not the inconsistency is justified in terms of section 5 (that balancing analysis we just discussed)
+
+    Step 4: If the inconsistency is a justified limit, the apparent inconsistency at step 2 is legitimised and Parliament's intended meaning prevails
+
+    Step 5: If it is not justified, the courts are directed by section 6 to find a more rights-consistent interpretation
+
+    The idea here is that Parliament can limit a fundamental right or freedom. Sometimes they go a little bit too far because they may not have assessed the full reach of the particular decision or legislation that has been passed, and it needs to be tested in the court of law.
+
+    It's important that any rights-consistent interpretation is still consistent with section 10 of the Legislation Act direction, which is that we must give effect to Parliament's intention through text in light of context and purpose. The flexibility of the words provided by Parliament within the provision or the decision that limits a fundamental right or freedom needs to be tenable - the definition that you provide can fit within the natural flexibility or the definition of those particular words.
+
+    Examination Success
+
+    Understanding these concepts is essential for examination success, particularly when applying Te Tikanga Māori principles to specific scenarios. You might encounter questions that ask you to discuss particular concepts like whakapapa and how they relate to criminal justice, or you might face scenarios similar to those covered in tutorials where you need to analyse how tikanga principles influenced the processes undertaken by different parties.
+
+    The key to success is applying these principles to particular contexts. Whether it's a direct question about concepts or a scenario-based problem, focus on demonstrating how the foundational principles of whakapapa, whakatōhea, and mana work together to create a justice system that prioritises community involvement, collective responsibility, and restorative outcomes.
+
+    For statutory interpretation questions, remember that this area carries the most weight in the examination. Your success depends on mastering the method of interpretation and learning how to construct arguments when giving advice to fictitious clients. Work systematically through the text, purpose, and context framework, always providing your reasoning at each step. In examination conditions, you can only work with the materials provided - if you're not given external aids like parliamentary debates, focus on the internal aids available within the legislation itself.
+
+    When dealing with NZBORA questions in examinations, you might encounter scenarios recognising within a piece of legislation that a fundamental right or freedom has been limited and then discussing how the courts might approach it. Questions could ask you to discuss the importance of section 5 and the process that section 5 provides, or how the court would approach a NZBORA limit found in legislation.
+
+    The most important thing to remember is that all these areas - Te Tikanga Māori, statutory interpretation, and NZBORA - require you to demonstrate understanding of underlying principles and show how they apply to specific situations. Take detailed notes on the reasoning processes, as these analytical skills are what examiners are looking for.
+
+    International law forms one of the smaller but still important components of this course. While it represents a smaller portion of your examination, you need to develop a fundamental understanding of what international law is, what it aims to achieve, and how it operates in practice.
+
+    Nature and Purpose of International Law
+
+    International law is fundamentally responsible for governing relationships between sovereign states. At its core lies the doctrine of non-interference, which recognises that sovereign states are independent entities. There is no hierarchy at international law in the same way we see in domestic legal systems - instead, international law operates essentially as a law of consent because nation states, as sovereign entities, maintain their own self-determination in how they engage with international legal obligations.
+
+    This consensual nature is crucial to understanding how international law functions differently from domestic legal systems. States choose to be bound by international legal obligations, and this choice reflects their sovereignty and independence.
+
+    Relationship Between International and Domestic Law
+
+    Understanding the relationship between international law and domestic legal systems is essential. There are two fundamental approaches that exist: monist and dualist systems. These approaches are underpinned by fundamentally different philosophies about how law should operate.
+
+    Monist Systems
+
+    Monist systems recognise that international law and domestic legal systems exist as one unified system. There is no fundamental separation between the two - they operate as parts of a single legal framework.
+
+    The philosophy underlying monism accepts that there should be a formal structure to any legal system. This formalist approach suggests a desire to extend the rule of law that exists domestically - with its hierarchy of law and known structure - to the international space. Monists seek to create a formal structure of international law that mirrors domestic legal hierarchies.
+
+    In practical terms, this means that obligations defined at international law automatically become enforceable by domestic courts. There's no need for separate processes to incorporate international obligations into domestic law - they're already part of the same system.
+
+    Dualist Systems
+
+    Dualist systems stand in stark contrast to the monist approach. Dualism is underpinned by a philosophy that prioritises the concept of state sovereignty above all else. This approach emphasises that states are independent of one another, possessing sovereignty and self-determination, and that there isn't a natural hierarchy of international law that supersedes domestic authority.
+
+    Dualist systems recognise that there isn't supranational enforceability of international law unless states specifically consent to that arrangement. This approach acknowledges the heavily political aspect of international law and international relations - recognising that international relations, international law, and international politics are all heavily interconnected.
+
+    This system calls international law "the law of consent" or describes it as "the common will" of sovereign states. For international legal obligations to have application within a domestic system, they need to be consented to by that domestic system through appropriate political and legal processes.
+
+    Crucially, dualist systems recognise that the decision to be bound by international law, by treaties and other international obligations, is a decision that must be made domestically between the state and its citizens. This allows for democratic participation in decisions about international legal obligations and recognises the political dimensions of international law.
+
+    Sources of International Law
+
+    International law is created through several recognised sources that you need to understand:
+
+    Treaties
+
+    Treaties represent formal agreements developed by nation states and consented to by those states. Different processes exist under either monist or dualist systems for how states consent to and import these legal obligations into their domestic legal systems. Treaties form the most formal and explicit source of international legal obligations.
+
+    International Custom and State Practice
+
+    State practices over time create norms, and these norms can crystallise into legal obligations. These customs can develop in two ways:
+
+    Individual customs of individual states that become recognised as legally binding
+
+    General customs developed through state practices of the international community as a whole
+
+    Customs can be categorised into two types based on whether they can be departed from:
+
+    Jus Dispositivum represents customs that are the opinion of civilised states developed over time. These customs can be derogated from - states can choose not to follow them without violating international law.
+
+    Jus Cogens represents fundamental norms that the entire international community has decided are so fundamental that no derogation can be permitted. These include prohibitions against slavery, genocide, piracy, and similar fundamental violations of human dignity. Not all customs are jus cogens - only those representing the most basic and universally accepted principles.
+
+    Decisions of Courts and Scholarly Writing
+
+    Much like domestic legal systems, international law recognises the importance of judicial decisions and academic expertise:
+
+    Court Decisions: Decisions of international tribunals and courts, where there has been consent to be held accountable by those particular courts and where those courts have jurisdiction by consent, create highly influential precedents. These decisions help clarify and develop international legal principles.
+
+    Scholarly Writings: The writings of the most prolific academics and those considered fundamental experts in particular aspects of international law contribute to the development and understanding of international legal principles. These scholarly contributions help interpret and explain complex areas of international law.
+
+    Understanding International Law for Examinations
+
+    When approaching international law questions, focus on demonstrating your understanding of these fundamental concepts. Remember that international law questions typically carry fewer marks than other sections, reflecting the amount of time spent on this topic during the course.
+
+    The key areas to master are:
+
+    The consensual nature of international law and the doctrine of non-interference
+
+    The philosophical differences between monist and dualist approaches
+
+    How these different approaches affect the relationship between international and domestic law
+
+    The various sources of international law and how they operate
+
+    The distinction between jus dispositivum and jus cogens in customary international law
+
+    Remember, international law operates in a fundamentally different way from domestic legal systems because of the sovereignty of states and the absence of a supranational authority that can enforce legal obligations without consent.
+
+    Examination Guidance and Strategy
+
+    Now that we've covered all the substantive content, it's important to understand how to approach your examination strategically. This examination is structured differently from your earlier assessments, so understanding the format and developing an effective approach is crucial for success.
+
+    Examination Format
+
+    This is a closed book examination lasting 120 minutes. Unlike your first test, which was a limited open book exam where you could take notes, this examination requires you to rely entirely on your knowledge and understanding of the material.
+
+    You are responsible for checking your examination details - including date, time, and location - through the exam dates, rooms and timetables link on your myUC portal. Don't assume these details - verify them yourself to avoid any issues on examination day.
+
+    Question Structure and Weighting
+
+    The examination contains four questions, and you are expected to answer all of them. Each question carries different weightings that reflect the amount of time spent on each topic during the course:
+
+    International Law: 5 marks
+
+    Statutory Interpretation Problem Question: 20 marks
+
+    Te Tikanga Māori and Criminal Justice: 10 marks
+
+    New Zealand Bill of Rights Act: 15 marks
+
+    Time Management Strategy
+
+    Given the different weightings, strategic time management becomes crucial. Here's a suggested approach based on the mark allocation:
+
+    International Law (5 marks): Spend no more than 12 minutes on this question. Because it's worth only 5 marks, you might complete it in less than 12 minutes - don't spend 30 minutes on this question just because it appears first. You can only earn 5 marks regardless of how much time you invest.
+
+    Statutory Interpretation (20 marks): This question is worth the most marks, so allocate approximately 48 minutes to it. This reflects both the weighting and the complexity of working through the statutory interpretation methodology systematically.
+
+    Te Tikanga Māori and Criminal Justice (10 marks): Spend no more than 24 minutes on this question, which reflects its moderate weighting in the overall examination.
+
+    New Zealand Bill of Rights Act (15 marks): Allocate approximately 36 minutes to this question.
+
+    Set yourself these time limits and stick to them. Once you've completed a question within its allocated time, move on to the next one. You can always return to earlier questions if you finish ahead of schedule, but don't sacrifice time on high-value questions by spending too long on lower-weighted sections.
+
+    Strategic Approach to Question Order
+
+    You can answer questions in any order you choose, and taking a strategic approach to question order can maximise your performance. Don't feel obligated to answer questions chronologically - this often leads to time management problems.
+
+    When you first receive the examination paper:
+
+    Read through all questions quickly to get an overview
+
+    Identify which questions you feel most confident about
+
+    Consider the mark weighting of each question
+
+    Plan your approach to maximise marks across all questions
+
+    Consider starting with questions where you feel most confident, or prioritise the highest-weighted questions to ensure you have adequate time for them. The goal is to maximise your total marks across all available questions.
+
+    Understanding the Assessment Requirements
+
+    Remember that this examination is worth 35% of your total course grade. Combined with your two quizzes and participation marks (totalling 25%), this creates multiple pathways to achieving a passing grade.
+
+    A pass requires 50% overall (C minus grade). If you haven't yet achieved the 5% participation marks through worksheet submissions, prioritise submitting at least three worksheets before the examination. These participation marks can provide crucial buffer for your overall grade.
+
+    The course structure - breaking assessment across quizzes, participation, and examination rather than having a single 50% exam - is designed to give you more opportunities to demonstrate your knowledge and achieve a passing grade.
+
+    Examination Technique
+
+    For each question type, apply the methodologies covered throughout the course:
+
+    Statutory Interpretation: Work systematically through the text, purpose, and context framework. Show your reasoning at each step, and remember you can only work with materials provided in the question.
+
+    NZBORA Questions: Apply the Hansen Test methodology, working through each step systematically and demonstrating your understanding of how the operative sections work together.
+
+    Te Tikanga Māori: Focus on applying the foundational principles (whakapapa, whakatōhea, mana) to specific scenarios, showing how they create a justice system emphasising community involvement and restorative outcomes.
+
+    International Law: Demonstrate understanding of fundamental concepts, the distinction between monist and dualist approaches, and the sources of international law.
+
+    Final Preparation Tips
+
+    Focus your study time proportionally on the examination weightings. Spend most of your preparation time on statutory interpretation, as it carries the highest marks. Ensure you're comfortable with the methodologies for each area rather than trying to memorise specific details.
+
+    Practice applying these methodologies to different scenarios, as examination success depends on demonstrating analytical skills rather than rote memorisation. The reasoning process you follow is often more important than the specific conclusion you reach, provided your conclusion flows logically from your analysis.
+
+    Remember, this examination tests your ability to apply legal principles to specific situations. Focus on understanding the underlying frameworks and practising their application to various scenarios.
+
+    Getting Additional Support
+
+    If you're struggling with any mathematical calculations that might appear in legal contexts, don't hesitate to seek help. Whether you're good at maths yourself, have a friend who can assist, or need to consult with your academic advisor, there are always options available to help you understand what you need to achieve for a C minus grade or above.
+
+    Remember that lecturers maintain office hours specifically to provide additional support when you need it. Take advantage of these opportunities - having a consistent group of engaged students makes teaching more effective and creates a better learning environment for everyone.
+
+    For assessment submissions, if you've completed work in good faith but encountered technical difficulties or other genuine obstacles to proper submission, communicate with your tutor promptly. Most academic staff understand that genuine attempts to complete coursework shouldn't be penalised due to circumstances beyond your control, provided you can demonstrate that you made a good faith effort to meet the requirements.
+
+    Exercise: NZBORA Analysis Practice
+
+    Consider this scenario: The government has passed the Public Safety Act 2024 (fictional), which requires all public gatherings of more than 20 people to obtain a permit 48 hours in advance. The permit can be denied if police believe the gathering might "cause public disorder." 
+
+    A community group wants to organise a peaceful protest about housing costs in a public park. They argue this law violates their rights under NZBORA.
+
+    Analyse this situation using the NZBORA framework:
+
+    Answer and Explanation:
+
+    Step 1: Section 3 Application
+
+    This involves government action (the Public Safety Act) limiting rights, so NZBORA applies as this is an act by the legislative branch affecting people's rights.
+
+    Step 2: Identify the Right
+
+    The relevant right is likely section 14 (freedom of expression) and section 16 (freedom of peaceful assembly). The permit requirement and potential denial based on "public disorder" concerns limits these rights.
+
+    Step 3: Hansen Test Analysis
+
+    Parliament's intended meaning: Require permits for large gatherings to prevent disorder
+
+    This appears inconsistent with freedom of assembly and expression rights
+
+    Section 5 analysis: Is this a justified limitation?
+
+    Legitimate objective: Public safety and order
+
+    Proportionality question: Is requiring permits 48 hours in advance with discretionary denial proportionate to achieving public safety?
+
+    Step 4: Assessment
+
+    The broad discretion to deny permits based on subjective "public disorder" concerns may go beyond what's necessary for public safety. A more rights-consistent interpretation might require clearer criteria for denial or shorter notice periods.
+
+    Conclusion:
+
+    It is likely a court would find this limitation unjustified under section 5, as the broad discretionary power and 48-hour requirement may be disproportionate to the public safety objective, requiring a more rights-consistent interpretation under section 6.
+
+
+
+    In-Confidence
+
+    In-Confidence
+
+
+
+    In-Confidence
+
+    In-Confidence
+
+
+
+    In-Confidence
+
+    In-Confidence

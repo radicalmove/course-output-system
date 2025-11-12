@@ -1,0 +1,384 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 6
+  title: "Case analysis – reading and understanding cases"
+  material_for_lms:
+    introduction: >-
+      The final module in Part Two pulls every case-analysis skill together. Building on
+      the structure work in Module 4 and the precedent tools from Module 5, you’ll
+      practise isolating material facts, framing issues, stating rules, explaining the
+      court’s reasoning, and wrapping it all into crisp IRAC paragraphs. Think of this
+      as your rehearsal space before drafting the Assessment 3 submission.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Identify the material facts of a case by abstracting details to the appropriate level."
+      - "Formulate precise legal issues and connect them to relevant statutory elements or principles."
+      - "Extract the governing legal rule/ratio decidendi and differentiate it from obiter dicta."
+      - "Explain how judges apply rules to facts and state conclusions clearly."
+      - "Use the IRAC framework to write concise case summaries and scenario analyses."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection – Module 6 prompt"
+        notes: "Produce a mini IRAC for a case (Kinney, Gracie, or Peterson) and cite your sources."
+      - name: "Assessment 3 preparation sprint"
+        notes: "Draft the case-analysis portion of your Assessment 3 outline; bring questions to the next tutorial."
+  module_content:
+    - topic_code: "6.1"
+      topic_title: "Identifying the material facts"
+      lessons:
+        - lesson_id: "6.1.1"
+          lesson_title: "Material facts and abstraction"
+          minutes_for_learners: 26
+          notes:
+            - "Use the 'What is a material fact?' slide."
+          content_blocks:
+            - type: subheading
+              text: "Class facts not real facts"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Material facts..." (Suggested ~150 words.) Explain abstraction and warn against over- or under-generalising."
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "All facts the judge specifically states..." (Suggested ~150 words.) Show how statutory elements indicate materiality and highlight when precise details matter."
+          reading:
+            citation: "Scragg (2021), pp. 44–48."
+            learner_instructions:
+              - "Annotate two cases by coding facts as 'material' or 'immaterial'."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "Given a fact list, choose which details to abstract."
+              feedback_correct: "Great—remember to justify why the fact matters."
+              feedback_incorrect: "Revisit the slide’s examples of abstraction."
+            - type: flashcards
+              title: "Material fact cues"
+              cards:
+                - "Does the statute mention it?"
+                - "Did the judge dwell on it?"
+                - "Would changing it alter the outcome?"
+            - type: accordion
+              panels:
+                - title: "Statutory elements"
+                  content: "Facts that prove an element are almost always material."
+                - title: "Context"
+                  content: "Facts that explain the setting may become immaterial once agreed."
+                - title: "Behavioural detail"
+                  content: "Ask whether the detail changes the reasoning or outcome."
+        - lesson_id: "6.1.2"
+          lesson_title: "Worked example – Kinney v Police"
+          minutes_for_learners: 24
+          notes:
+            - "Use the Kinney slide plus case PDF."
+          content_blocks:
+            - type: subheading
+              text: "From colourful facts to class facts"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Kinney – charge required proof..." (Suggested ~150 words.) Demonstrate abstracting the duck-pond prank into class facts."
+            - type: paragraph
+              text: >-
+                Include a short note referencing the case PDF (~120 words) emphasising which details were immaterial and why."
+          reading:
+            citation: "Kinney v Police [1971] (PDF extract)."
+            learner_instructions:
+              - "Highlight every fact Woodhouse J treated as important."
+              - "⏱ 18 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Whether Kinney wore shoes was material."
+                  correct_answer: "False"
+                - prompt: "Being in a public place was undisputed and excluded from the material list."
+                  correct_answer: "True"
+            - type: drag_and_drop
+              prompt: "Match each fact to 'material' or 'immaterial'."
+              pairs:
+                - left: "Public place status"
+                  right: "Not in dispute"
+                - left: "Mild exhibitionist prank"
+                  right: "Material"
+                - left: "Presence of goldfish"
+                  right: "Immaterial"
+            - type: reflection_block
+              prompt: "Rewrite Kinney’s facts as class facts in two sentences."
+    - topic_code: "6.2"
+      topic_title: "Recognising the legal issue"
+      lessons:
+        - lesson_id: "6.2.1"
+          lesson_title: "Issue statements"
+          minutes_for_learners: 20
+          notes:
+            - "Tie back to Module 4 FIRAC slide."
+          content_blocks:
+            - type: subheading
+              text: "Framing the question"
+            - type: paragraph
+              text: >-
+                Explain (~140 words) how to frame issues as yes/no questions tied to statutory elements."
+          reading:
+            citation: "Scragg (2021), pp. 48–50."
+            learner_instructions:
+              - "Rewrite three issues from recent cases in question form."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "An issue statement should include the relevant legal test."
+                  correct_answer: "True"
+            - type: flashcards
+              title: "Issue formula"
+              cards:
+                - "Subject"
+                - "Legal test"
+                - "Factual trigger"
+            - type: timeline
+              title: "Issue drafting"
+              steps:
+                - "Identify the parties and contested step."
+                - "Locate the relevant test."
+                - "Phrase the issue as a question referencing the test."
+                - "Check alignment with the judgment."
+        - lesson_id: "6.2.2"
+          lesson_title: "Issue practice – Gracie v Police"
+          minutes_for_learners: 26
+          notes:
+            - "Use Gracie v Police PDF."
+          content_blocks:
+            - type: subheading
+              text: "Careless driving issue"
+            - type: paragraph
+              text: >-
+                Restate the High Court’s issue (~140 words) and reference s 8 Land Transport Act 1998 and r 2.8 Road User Rule."
+            - type: paragraph
+              text: >-
+                Provide instructions (~120 words) for writing an issue referencing both statutes."
+          reading:
+            citation: "Gracie v Police [2020] NZHC 3300."
+            learner_instructions:
+              - "Underline paras [6]–[11] and note issue language."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "Write a one-sentence issue statement for Gracie; compare with model answer."
+              feedback_correct: "Great—remember to mention careless driving causing injury."
+              feedback_incorrect: "Re-read paras [6]-[8] to capture the statute."
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Rule 2.8 (passing on the left) was irrelevant to the issue."
+                  correct_answer: "False"
+            - type: checklist
+              title: "Issue quality check"
+              items:
+                - "Names the parties or actors."
+                - "References the statutory provision."
+                - "Frames the issue as a yes/no question."
+    - topic_code: "6.3"
+      topic_title: "Finding the rule"
+      lessons:
+        - lesson_id: "6.3.1"
+          lesson_title: "From material facts to ratio"
+          minutes_for_learners: 24
+          notes:
+            - "Reuse Goodhart slides plus Kinney ratio."
+          content_blocks:
+            - type: subheading
+              text: "Crafting the rule"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Material facts + Decision = Principle." (Suggested ~150 words.) Show how to merge class facts with the outcome to express the ratio."
+          reading:
+            citation: "Scragg (2021), pp. 50–53."
+            learner_instructions:
+              - "Write ratios for two cases discussed so far."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Pair each material-fact set with its ratio."
+              pairs:
+                - left: "Mild exhibitionist prank in public"
+                  right: "Not disorderly under s 3D"
+                - left: "Driver turning left with right of way; cyclist overtakes on left"
+                  right: "Careless driving not proven if reasonable lookout wouldn’t reveal cyclist"
+            - type: reflection_block
+              prompt: "Write one sentence stating the ratio for a case you summarised this week."
+        - lesson_id: "6.3.2"
+          lesson_title: "Rule practice – Gracie and Lowen"
+          minutes_for_learners: 26
+          notes:
+            - "Connect Gracie to Lowen."
+          content_blocks:
+            - type: subheading
+              text: "Inter-case dialogue"
+            - type: paragraph
+              text: >-
+                Explain (~140 words) how Downs J applied Lowen to Gracie, highlighting binding precedent.
+            - type: paragraph
+              text: >-
+                Suggest (~120 words) that learners draft a comparison table tracking Lowen’s influence.
+          reading:
+            citation: "Lowen v Police [2012] NZHC 2057 (summary)."
+            learner_instructions:
+              - "Extract the ratio and note how it was used in Gracie."
+              - "⏱ 18 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Lowen provided persuasive authority only."
+                  correct_answer: "False"
+            - type: flashcards
+              title: "Rule-building tips"
+              cards:
+                - "Use statutory language."
+                - "State class facts."
+                - "Tie to outcome."
+            - type: matching_activity
+              prompt: "Match each case to its guiding question."
+              pairs:
+                - term: "Gracie v Police"
+                  phrase: "Did the driver keep a reasonable lookout?"
+                - term: "Lowen v Police"
+                  phrase: "Was the motorcyclist’s conduct the true cause?"
+    - topic_code: "6.4"
+      topic_title: "Application and conclusion"
+      lessons:
+        - lesson_id: "6.4.1"
+          lesson_title: "Explaining judicial reasoning"
+          minutes_for_learners: 20
+          notes:
+            - "Use the Kinney reasoning paragraphs."
+          content_blocks:
+            - type: subheading
+              text: "Application"
+            - type: paragraph
+              text: >-
+                Summarise (~140 words) how Woodhouse J applied Melser to Kinney, noting references to public reaction, degree of annoyance, and statutory purpose."
+          reading:
+            citation: "Melser v Police [1967] NZLR 437 (case note)."
+            learner_instructions:
+              - "Identify the key passage Woodhouse J relied on."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "Given a reasoning paragraph, label which fact and rule the judge connects."
+              feedback_correct: "Translate it into your own words."
+              feedback_incorrect: "Return to the case to verify the fact-rule link."
+            - type: flashcards
+              title: "Reasoning steps"
+              cards:
+                - "Reference the statute or ratio."
+                - "Apply material facts."
+                - "Explain the logical bridge to the conclusion."
+        - lesson_id: "6.4.2"
+          lesson_title: "Conclusion statements"
+          minutes_for_learners: 16
+          notes:
+            - "Tie to FIRAC 'Conclusion'."
+          content_blocks:
+            - type: subheading
+              text: "Clear endings"
+            - type: paragraph
+              text: >-
+                Provide (~120 words) on writing concise conclusions: restate the issue, answer it, cite the order.
+          reading:
+            citation: "Case analysis tutorial sheet – conclusion section."
+            learner_instructions:
+              - "Draft two concluding sentences for cases of your choice."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Conclusion paragraphs may introduce new facts."
+                  correct_answer: "False"
+            - type: flashcards
+              title: "Conclusion template"
+              cards:
+                - "Answer the issue."
+                - "State the outcome."
+                - "Note remedy or order."
+            - type: timeline
+              title: "Closing steps"
+              steps:
+                - "Restate the issue."
+                - "Answer it directly."
+                - "Mention the order or disposition."
+                - "Reference the relevant paragraph."
+    - topic_code: "6.5"
+      topic_title: "The IRAC method"
+      lessons:
+        - lesson_id: "6.5.1"
+          lesson_title: "Building IRAC summaries"
+          minutes_for_learners: 24
+          notes:
+            - "Use FIRAC flashcards from Module 4."
+          content_blocks:
+            - type: subheading
+              text: "IRAC applied"
+            - type: paragraph
+              text: >-
+                Explain (~150 words) how to structure an IRAC paragraph and emphasise word limits (150–200 words per case for Assessment 3)."
+          reading:
+            citation: "Assessment 3 instructions (case brief section)."
+            learner_instructions:
+              - "Highlight the criteria referencing case analysis."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Order IRAC components for Gracie."
+              pairs:
+                - left: "Issue"
+                  right: "Did Mr Gracie drive carelessly when turning left?"
+                - left: "Rule"
+                  right: "Careless driving defined in s 8 + Lowen precedent"
+                - left: "Application"
+                  right: "Facts about cyclist overtaking on left"
+                - left: "Conclusion"
+                  right: "Conviction quashed"
+            - type: reflection_block
+              prompt: "Draft a one-sentence IRAC summary for a case of your choice."
+        - lesson_id: "6.5.2"
+          lesson_title: "IRAC practice set – Gracie, Peterson, Kinney"
+          minutes_for_learners: 30
+          notes:
+            - "Combine all three case PDFs."
+          content_blocks:
+            - type: subheading
+              text: "Multi-case drill"
+            - type: paragraph
+              text: >-
+                Provide instructions (~160 words) for drafting three IRAC paragraphs (Gracie – careless driving, Peterson – theft intent, Kinney – disorderly behaviour). Include suggested word counts and remind learners to cite paragraphs."
+            - type: paragraph
+              text: >-
+                Encourage peer review: swap IRAC write-ups, highlight where classmates identified each element (~90 words)."
+          reading:
+            citation: "Case pack (Kinney, Gracie, Peterson)."
+            learner_instructions:
+              - "Complete the IRAC drill before the tutorial."
+              - "⏱ 30 minutes."
+          rise_activities:
+            - type: branching_scenario
+              prompt: "Choose which IRAC element needs strengthening in sample answers."
+              feedback_correct: "Use the checklist to refine your paragraph."
+              feedback_incorrect: "Revisit Module 6 notes for each element."
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Each IRAC section should reference authority or facts explicitly."
+                  correct_answer: "True"
+            - type: process_block
+              title: "Peer feedback steps"
+              steps:
+                - "Read the IRAC paragraph aloud."
+                - "Underline where the authority is cited."
+                - "Circle sentences lacking facts or reasoning."
+                - "Write one suggestion for improvement."
+        - lesson_id: "6.5.3"
+          lesson_title: "IRAC peer workshop (Moodle)"
+          minutes_for_learners: 45
+          notes:
+            - "Set up a Moodle workshop where students upload a full IRAC paragraph and grade two peers."
+          content_blocks:
+            - type: subheading
+              text: "Workshop instructions"
+            - type: paragraph
+              text: >-
+                Learners submit a 200-word IRAC response to a short scenario. Moodle assigns two peers to evaluate each submission using a rubric (issue, rule accuracy, application depth, conclusion clarity). Encourage references to paragraph numbers in feedback.

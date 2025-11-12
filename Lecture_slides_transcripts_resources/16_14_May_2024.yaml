@@ -1,0 +1,318 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecB
+recorded_date: 2024-05-14
+source_file: "May 14 - CRJU150-24S1-LecB-Le-s1-full (3)_course_content.docx"
+extracted_title: "Modern Statutory Interpretation in New Zealand"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes: ["Verbatim import from source; contains instructional prose, methodology, and exercises."]
+render_hints:
+  word_roundtrip:
+    heading_detection:
+      description: "Blocks with type=heading at level=2/3/4 should map to Word Heading 2/3/4."
+      map:
+        level_2: Heading 2
+        level_3: Heading 3
+        level_4: Heading 4
+    paragraph_split:
+      mode: blank_line
+      keep_soft_linebreaks: false
+  accessibility:
+    alt_text_required_for_images: true
+structure:
+  section_outline:
+    - Using AI Tools Responsibly in Your Studies
+    - Modern Statutory Interpretation in New Zealand
+    - New Zealand's Legislative Framework
+    - Understanding Text, Purpose, and Context
+    - Advocacy and the Adversarial System
+    - Understanding Context in Statutory Interpretation
+    - A Practical Methodology: IRAC for Statutory Interpretation
+    - Practical Example: The Oranga Tamariki Act 1989
+    - Understanding Words in Context
+    - Student Exercise: Applying the IRAC Method (Dog Control Act)
+    - Moving Forward
+    - In-Confidence markers
+content_blocks:
+  - type: heading
+    level: 2
+    text: Using AI Tools Responsibly in Your Studies
+  - type: heading
+    level: 2
+    text: Modern Statutory Interpretation in New Zealand
+  - type: heading
+    level: 2
+    text: New Zealand's Legislative Framework
+  - type: heading
+    level: 2
+    text: Understanding Text, Purpose, and Context
+  - type: heading
+    level: 2
+    text: Advocacy and the Adversarial System
+  - type: heading
+    level: 2
+    text: Understanding Context in Statutory Interpretation
+  - type: heading
+    level: 2
+    text: A Practical Methodology: IRAC for Statutory Interpretation
+  - type: heading
+    level: 2
+    text: Practical Example: The Oranga Tamariki Act 1989
+  - type: heading
+    level: 2
+    text: Understanding Words in Context
+  - type: heading
+    level: 2
+    text: Student Exercise: Applying the IRAC Method
+  - type: heading
+    level: 3
+    text: Scenario (Dog Control Act 1996)
+  - type: heading
+    level: 3
+    text: Sample Answer
+  - type: heading
+    level: 2
+    text: Moving Forward
+  - type: heading
+    level: 2
+    text: In-Confidence
+transcript:
+  format: raw_text
+  content: |-
+    Generated Course Content
+
+    Using AI Tools Responsibly in Your Studies
+
+    Before we move into today's content on statutory interpretation, there's an important matter to address regarding the use of AI tools like ChatGPT in your assessments.
+
+    The recent quiz results have highlighted some concerning patterns that we can actually detect when AI tools like ChatGPT are used. When AI tools are used to directly answer assessment questions, the responses are frequently incorrect or misleading - more often than not, they're either completely wrong or substantially inaccurate. These tools often generate fabricated references and inaccurate information that can actually harm your understanding of legal concepts.
+
+    If you choose to use AI tools in your studies, use them strategically. They can help with structuring essays or clarifying how to articulate complex ideas, but they shouldn't replace your own analysis and understanding. Always verify any information an AI tool provides, and remember that when you submit assessments, you're declaring the work is your own. Simply copying AI-generated responses constitutes plagiarism.
+
+    The consequences extend beyond individual assignments. For essays and formal examinations, academic misconduct procedures will apply. Relying on AI tools for answers also undermines the very learning these assessments are designed to support.
+
+    Modern Statutory Interpretation in New Zealand
+
+    Today we're building on our previous exploration of how courts interpret legislation. We've traced the historical development from the narrow literal rule through to broader approaches that consider Parliament's underlying purpose.
+
+    Let's recap our journey through the historical development of statutory interpretation. The literal rule focused strictly on the plain text of legislation, looking quite literally at the words themselves to derive intention. The golden rule started with this literal approach but allowed courts to move beyond it when literal interpretation would create absurdity or injustice - essentially allowing us to assume Parliament's intention in these circumstances. The mischief rule introduced the idea of looking at what problem Parliament was trying to solve - what was the mischief that the legislation was trying to remedy, and how can we give effect to Parliament's purpose based on this broad policy thrust? Each of these approaches contributed to what we now call the purposive approach - our modern method of statutory interpretation.
+
+    The purposive approach recognises that words don't exist in isolation. They're shaped by their context and the broader purpose they're meant to serve - essentially looking not only at the words themselves, but how those words are coloured by the context and purpose around them. The literal rule starts quite narrowly with just the words alone, but the purposive approach goes much broader, taking many more considerations into account when trying to determine what Parliament was actually trying to achieve and how we can interpret and apply that intention.
+
+    New Zealand's Legislative Framework
+
+    New Zealand has taken the significant step of legislating how courts should interpret statutes. This isn't just judicial preference or tradition - it's a legal requirement found in the Legislation Act 2019.
+
+    Section 10 of this Act establishes the general principles of interpretation that all courts must follow. This provision is fundamental to any statutory interpretation exercise you'll encounter, so you'll need to reference it whenever you're analysing how legislation should be understood. In any statutory interpretation question, you'll want to indicate that your method is dictated by the Legislation Act 2019, section 10, as this demonstrates you understand the legal source of your interpretive approach.
+
+    The approach is captured in three essential concepts that you should commit to memory: text, purpose, and context. These three elements form the foundation of New Zealand's statutory interpretation method.
+
+    Understanding Text, Purpose, and Context
+
+    Section 10(1) of the Legislation Act 2019 states that "the meaning of legislation must be ascertained from its text in light of its purpose and context." This statement contains a sophisticated interpretive framework that guides all statutory interpretation in New Zealand.
+
+    Text represents your starting point - the actual words Parliament has chosen to use. This connects to the traditional literal approach, focusing on the plain, ordinary, and everyday meaning of the words. However, you can't simply stop there. Section 10 makes it crystal clear that meaning must be ascertained from the text in light of its purpose and context.
+
+    This requirement is fundamental to proper legal analysis - you can't just say "this is the ordinary meaning of this piece of legislation, therefore my advice is that the court would find them guilty of this offence." The legislation explicitly tells us that text needs to be read in light of purpose and context. You need to go further. Your conclusion might well be that the literal definition aligns perfectly with Parliament's purpose and the broader context, but you need to walk through that process to demonstrate sound legal reasoning.
+
+    As the court stated in Accident Compensation Corporation v Algie, even if the meaning of text appears plain in isolation, that meaning must be cross-checked against purpose to meet the requirements of section 10. You're always cross-referencing the everyday meaning of the text with purpose and context.
+
+    Purpose requires you to consider Parliament's intention when enacting the law. What problem was Parliament trying to address? What policy objective was the legislation designed to achieve? This connects back to the historical mischief rule, but with broader application.
+
+    Section 10(4) provides examples of internal aids you can use when searching for clues about Parliamentary purpose. Often there's a purpose section in a statute, though not always. If there is one, absolutely go to it - but don't stop there. The purpose can be broader than just what's written in that purpose section. The problem with a stated purpose frozen in time by ink is that it's difficult to apply to every single situation that purpose might need to address.
+
+    When interpreting a provision and whether it should apply in the name of justice, you sometimes need to go beyond what's written in black and white in the purpose section. Look at the purpose section, but also examine the broader context of the legislation. You're always cross-referencing text with purpose, and purpose with context.
+
+    When looking at purpose, examine the title of the legislation - does it give clues about what this piece of legislation is trying to achieve? Do any sections provide hints? Are there words within your provision that need defining? Do those words appear in the interpretation section? Is there a category of words in the interpretation section that might give clues about the definition you're seeking?
+
+    For example, if a provision refers to "vehicle" and all the words listed in the interpretation section refer to different types of hovercraft, you can reasonably assume that "vehicle" most likely refers to a type of hovercraft, not just any vehicle. Even though the provision doesn't specifically state that the vehicle is a hovercraft, you can draw this conclusion from the clues within the legislation.
+
+    Context takes the broadest view and is probably one of the most important elements alongside purpose. Context helps ascertain both the meaning of the text and the purpose of the legislation as a whole. While text must always be cross-checked with purpose, purpose must always be cross-checked with context, and both context and purpose colour the text.
+
+    You can look beyond just the legislation itself to the broader context in which it was created. Consider the broad policy thrust - what was the environment that gave birth to this legislation? You can examine the debates that might discuss the social situation this legislation was designed to rectify. Perhaps that social context has changed, so the context has evolved, and you need to determine whether the purpose still applies in the same way or needs interpreting differently.
+
+    This is where you become a bit like a detective, taking in all the clues provided by the legislation and even beyond it. We can look at explanatory notes and examine the debates that occurred during the bill-making process. These are all published in Hansard (H-A-N-S-A-R-D), and they can provide clues about what Parliament intended. Sometimes the responsible Minister was crystal clear about the intention; sometimes it's less clear given the facts before you, and you need to interpret and read Parliament's intention from the available evidence.
+
+    But you can't just guess or assume - you must back up your interpretation with evidence. Draw from those debates, draw from the clues within the legislation, and form your argument about Parliament's most likely intention. Where Parliament isn't completely clear about their intention, you need to give an educated guess - and an educated guess isn't just a guess. It means backing up your conclusion with evidence and argument.
+
+    Section 10(4) expands on what constitutes context, including preambles, tables of contents, headings, diagrams, graphics, examples, explanatory material, and the organisation and format of the legislation itself. Even how Parliament has structured and presented the law can provide clues about its intended meaning and application.
+
+    This approach gives courts considerable latitude compared to the restrictive literal rule. It allows interpretation that goes beyond the immediate words to consider the broader legislative context and Parliamentary intention. When interpreting words in light of context and purpose, you don't have to be restricted by a strict definition of those words. So long as the words can reasonably be understood to include a meaning that applies to your particular situation - provided this interpretation serves the legislation's purpose and fits within its context - you can move beyond the most obvious definition of the text.
+
+    There's always an obvious, everyday definition of a particular word - the first definition that comes to mind. But when examining the facts before you, that everyday definition might give rise to injustice or might not serve your client's best interests. You then need to look at the legislation's purpose and context. If you want an interpretation that isn't that everyday meaning - if you're reaching for a definition that might not be as common for that particular word - you need to back up your choice of definition based on purpose and context.
+
+    When making an argument about Parliament's intention, you need to justify your interpretation. Sometimes you might argue for what seems like an unusual definition for a particular word, but it works for your scenario and potentially serves justice. However, you need to be able to back that up - to stand up in court and say "this is what this provision means, and these are the reasons why, because the context and purpose suggest this is the most appropriate definition in the circumstances" - and then list your reasons.
+
+    The three elements work together rather than in isolation. You don't simply analyse text, then purpose, then context separately. Instead, you use purpose and context to illuminate and inform your understanding of what the text means in its full legislative environment. You're always cross-referencing text with purpose, purpose with context.
+
+    This framework represents a sophisticated balance between respecting Parliamentary language choices and ensuring that legislation can fulfil its intended function in the real world situations where it must be applied. There may be a broad number of interpretations available to you - what matters is understanding the method and applying it logically to reach a well-reasoned conclusion.
+
+    It's important to understand that our legal system operates on an adversarial basis, and this fundamentally shapes how statutory interpretation works in practice. In an adversarial system like New Zealand's, the whole point is that there are always two sides to an argument. Each side has their own agenda and will put forward the best possible argument to achieve the best outcome for their client.
+
+    The judge acts as an adjudicator, essentially deciding who had the best argument. The underlying theory is that through this adversarial process - through rigorous argument from both sides - the truth will prevail, and justice will be served.
+
+    This means that when you're asked to advise a client like Donnie, you're trying to put forward the best possible argument for Donnie within the limits of the law. You're always working towards justice and the best possible solution for your client.
+
+    With statutory interpretation, this translates to a practical reality: there may be a broad number of interpretations available to you. The goal isn't necessarily to find the single "correct" interpretation - it's to demonstrate that you understand the method and can apply it logically to reach a sound conclusion.
+
+    You must give a definitive answer and back it up with logic and method. You need to show your reasoning, demonstrate your logical process, and explain how you reached your conclusion. The strength of your argument lies in both your conclusion and the quality of reasoning that supports it.
+
+    This is what distinguishes legal analysis from mere guesswork. You're making educated arguments based on evidence, method, and logical reasoning - always within the framework of text, purpose, and context that section 10 requires.
+
+    Before we dive into the practical methodology of statutory interpretation, it's worth understanding something fundamental about how legal advocacy works - and this applies whether you're training to become lawyers or working in other professional contexts where you need to interpret and apply legislation.
+
+    In our legal system, you don't have to personally believe in every argument you make on behalf of a client. This might seem counterintuitive at first, but it's actually a cornerstone of how justice operates. Your role as an advocate is to secure the best possible outcome for your client within the limits of the law, regardless of your personal views about their situation.
+
+    Yes, you must always abide by the law - that's non-negotiable. But within those legal boundaries, your job is advocacy. If the limits of the law seem unjust, or if the most just outcome appears to lie beyond what current law allows, then that becomes a matter for policy advocacy or legislative change. But when you're interpreting and applying existing law, your role is to work within the system as it currently stands.
+
+    This principle extends even to criminal law, where barristers regularly defend clients who may have clearly broken the law. The barrister's job involves arguing for the best possible legal outcome within the framework of the law rather than judging their client's guilt or innocence. Their role is to uphold the law as it exists, ensuring it's applied fairly and properly.
+
+    There are important ethical considerations around access to justice that flow from this. In civil matters, you might encounter contingency fee arrangements - where a lawyer agrees to take a case without upfront payment, instead receiving a percentage of any successful outcome. However, this arrangement generally isn't available in criminal proceedings, as it could create problematic ethical conflicts.
+
+    The reality is that legal representation often follows a "you get what you pay for" principle. The most experienced barristers - the King's Counsel at the top of their profession - command higher fees than entry-level practitioners. This creates genuine access to justice concerns, even with legal aid systems that only cover certain amounts. Everyone has the constitutional right to representation and to have their voice heard in court, but the quality of that representation can vary significantly based on what someone can afford.
+
+    These ethical dimensions matter because they remind us that statutory interpretation isn't just an academic exercise - it's a tool that affects real people's lives and access to justice.
+
+    Understanding Context in Statutory Interpretation
+
+    Now let's get more specific about how context works in practice. Ascertaining context is absolutely crucial for developing how you're going to interpret any particular provision. We need to distinguish between internal context and external context, as both play important roles in your analysis.
+
+    Internal context can be used to establish the appropriate definition of a particular phrase by looking at the immediate words that surround the words you're trying to interpret. This immediate context might be the specific section or provision you're working with. Ask yourself: what is this provision trying to achieve? Look at any subheadings, examine the surrounding words - do they give you clues about what your target words ought to mean?
+
+    This process of using context to understand meaning is something you already do naturally in everyday conversation. Because of the broad nature of the English language and the multiple meanings that any number of words can have, you're constantly making assumptions about what particular words mean based on the context in which they're used. You do this automatically, without even realising it.
+
+    What we're doing with statutory interpretation is creating a more systematic method for applying this natural skill to the more abstract situation of interpreting words on paper. You already have the ability to understand context - you just need to take that skill out of casual conversation and apply it methodically to statutory interpretation while developing your legal arguments.
+
+    The difference is that in everyday conversation, you don't usually articulate your reasoning or explain your assumptions when you're defining a word based on context. In legal analysis, you need to make that reasoning explicit and defensible.
+
+    A Practical Methodology: IRAC for Statutory Interpretation
+
+    You may be familiar with IRAC from case analysis - Issue, Relevant law, Application, and Conclusion. It's an easy-to-remember format for structuring legal analysis. We've adapted this familiar framework specifically for statutory interpretation, though remember this is just one approach. What matters is that you're doing proper section 10 analysis - text, purpose, context - giving a strong argument and reaching a clear conclusion. If this particular method doesn't work for you, that's fine, so long as you're following the required legal framework.
+
+    Here's how IRAC works for statutory interpretation:
+
+    Issue: Identify the problematic term, word, or phrase within the statute. What exactly is the issue? What does the case turn on? It might be a particular word or phrase within the provision that creates uncertainty about how the law should apply.
+
+    For example, think back to a case involving someone disqualified from driving who was sitting in the passenger seat but leaning over to control the vehicle. The problematic word - the issue - is "driving". What does it mean to be "driving" in this context?
+
+    Relevant Law: We always start with section 10 of the Legislation Act 2019. This requires us to look at the text in light of its purpose and context. Begin with the ordinary, everyday, natural meaning of the term. Why is this an issue? What makes the meaning uncertain or problematic?
+
+    Application: Work through the systematic analysis using these steps:
+
+    Start with the immediate statutory context. Does the everyday meaning fit (or "vibe") with the immediate statutory context? If not, what different meaning can you ascertain from that immediate context?
+
+    Consider the broader statutory context. When you look at all the internal aids as a whole - the title, interpretation sections, stated purpose, how the legislation is structured into different sections - does the everyday meaning work with all of that? If it doesn't, what is the legislation trying to achieve overall? How can you interpret the provision in a way that better matches the overall purpose and context, while still working within the natural flexibility of the words provided?
+
+    Examine extrinsic material - the external context. Look at Hansard records of parliamentary debates. What was the context in which this legislation was developed and argued in the House of Representatives? What problem was it trying to fix? Is that problem still current, or is it more historical? Does the purpose you can ascertain from that broader context suggest a different interpretation of what Parliament's intention might have been?
+
+    Once you've worked through each of these steps, you've essentially developed your argument. The extrinsic material might colour how you interpret the definition of that problematic term, word, or phrase you identified in the first step.
+
+    Conclusion: Draw all your analysis together and apply your intended meaning to the facts of the scenario you've been given. State your conclusion clearly.
+
+    This methodology provides a solid foundation for legal argument. You're building a defensible position based on systematic legal analysis rather than simply seeking any available answer.
+
+    Practical Example: The Oranga Tamariki Act 1989
+
+    Let's work through a practical example to see how this methodology applies in real situations. We'll look at the Oranga Tamariki Act 1989, specifically section 113A, which deals with special guardianship orders for children.
+
+    Section 113A sets out the context in which a special guardianship order for a child can be made. It's worth understanding that special guardianship orders are quite rare - there's a high threshold that courts must meet before making such orders. The reason for this high threshold is that these orders are permanent and essentially sever the child from their biological parents.
+
+    The legislation states that the appointment is made "for the purpose of providing the child or young person with a long term safe nurturing stable and secure environment that enhances their interests." This gives us very particular context about when courts can make these orders.
+
+    Now, imagine you're advocating for a whānau who are facing a special guardianship application that you don't think is appropriate given the context of the whānau you're supporting. You would need to work through a statutory interpretation analysis to build your argument.
+
+    Let's assume we have a mother who is married, but the father is unknown. The mother and therefore the child's whakapapa is also unknown - we don't know what the mother's whakapapa is, but we're unsure what her father's background is. The courts are considering an application for a special guardianship order for this child.
+
+    Your task is to argue whether or not it's appropriate, where the whakapapa of the child is unknown, for a special guardianship order to be made in these circumstances. You believe that whakapapa is fundamentally important, and if there's to be a special guardianship order made, it's crucial that whakapapa is taken into consideration. So that becomes your argument.
+
+    Using our methodology, we would look to the internal and external aids - the purpose and context of the legislation as a whole. Looking at the title and commencement in section one, it can be taken that this Act is concerned with children, young people and their well-being. Well-being is paramount in any dealings under this legislation.
+
+    So an argument can be made that ascertaining that child's whakapapa in order to maintain that connection is of paramount importance when the courts are making an order for special guardianship. But we need to cross-reference that with purpose and context.
+
+    If we look to the purpose section to better understand what the Act is aimed at and how it helps guide the achievement of well-being for children and young people, we can see from section 4 that the purposes of this Act are to promote the well-being of children, young persons and their families, whānau, hapū, iwi and family groups.
+
+    There are some important clues here. The legislation includes not just the individual child but their whānau, hapū, iwi and family. So it goes beyond just that individual to the broader context within which they exist - it includes their identity.
+
+    Section 4A moves beyond just the purpose section to define what well-being and best interests of a child or young person actually are. It's clear from section 4A that any decision about the best interests and well-being of the child or young person is paramount, and it defines further what that means.
+
+    We can read this in the context of maintaining and recognising whakapapa - maintaining and strengthening the relationship between children and young persons who have come to the attention of the department and their family, whānau, hapū, iwi and family group, as well as their siblings.
+
+    In terms of section 113A, on a textual analysis of the words in section 4's purposes, "recognising" in subsection (g) can be taken to mean acknowledging. In order to acknowledge and therefore recognise, one must know what is being recognised. So in creating and allowing the courts to make an order for special guardianship, there must be recognition of whakapapa. This colours the definition and application of section 113A.
+
+    Where there hasn't been recognition of that child's whakapapa - where there have been no positive steps towards ascertaining what that child's whakapapa are - your argument would be that reading that provision in light of the purpose of the legislation as a whole and the well-being of that particular child in the context of the situation would require that the courts take positive steps to ascertain the whakapapa of that child.
+
+    Furthermore, the words "maintain and strengthen" clearly indicate an imperative to take active steps to ensure that connection is not only maintained (it cannot regress), but also made stronger. So a child's relationship with their whānau, hapū, iwi and family ought to be taken into consideration when making such an order.
+
+    The purpose of the Act goes against making an immediate order in this context of special guardianship. It would indicate that there's a high threshold in making such an application or order, and the courts have found that where there has been no effort to establish whakapapa or whakapapa connection, and to ensure that this is considered in an application for special guardianship order, it won't be granted.
+
+    This example shows how a whole provision can be read in light of the context and purpose of the legislation as a whole. In the particular facts of this case, there's a child who is very clearly of Māori whakapapa - they might not know what the whakapapa is, but it's the obligation of the court to take that into consideration.
+
+    Understanding Words in Context
+
+    Before we conclude, it's worth noting that statutory interpretation often comes down to understanding how words work contextually. A word is understood in terms of the words that come before it and the words that come after it. This means there could be a number of definitions that could be given to one word, depending on its context.
+
+    This contextual understanding is fundamental to the purposive approach. Words don't have fixed, immutable meanings - they're shaped by their legislative environment, the problems they're meant to solve, and the purposes they're meant to serve.
+
+    Moving Forward
+
+    Student Exercise: Applying the IRAC Method
+
+    Scenario: The Dog Control Act 1996 requires all dogs to be "under effective control" when in public spaces. Sarah's dog Max is on a 10-metre retractable lead in a park. Max runs towards another dog, extending the lead to its full length, but Sarah calls him back before any incident occurs. A dog control officer issues Sarah a fine, arguing Max was not "under effective control."
+
+    Your Task: Using the IRAC methodology for statutory interpretation, analyse whether Max was "under effective control" within the meaning of the Act.
+
+    Work through each step:
+
+    Issue: What is the problematic term that needs interpretation?
+
+    Relevant Law: What does section 10 of the Legislation Act 2019 require you to consider?
+
+    Application: Analyse the text, purpose, and context of "under effective control"
+
+    Conclusion: Apply your interpretation to Sarah's situation
+
+    Sample Answer:
+
+    Issue: The problematic term is "under effective control" - what does this phrase mean in the context of dog control legislation?
+
+    Relevant Law: Section 10 of the Legislation Act 2019 requires us to ascertain meaning from the text in light of its purpose and context. The ordinary meaning of "effective control" suggests the ability to direct or restrain the dog's behaviour successfully.
+
+    Application: 
+
+    Text: "Effective control" in everyday language means having the power to influence or direct behaviour with successful results.
+
+    Purpose: The Dog Control Act aims to protect public safety and prevent incidents involving dogs. The legislation seeks to balance dog owners' rights with public safety.
+
+    Context: The Act contains various provisions about leads, muzzles, and owner responsibilities, suggesting Parliament intended practical measures for control rather than absolute physical restraint.
+
+    Conclusion: Max was likely "under effective control." Although he moved towards another dog, Sarah maintained the ability to recall him (which she demonstrated), and no incident occurred. The retractable lead provided a physical means of control, and Sarah's successful recall demonstrated effective behavioural control. This interpretation serves the Act's purpose of preventing incidents while allowing reasonable dog exercise.
+
+    Learning Note: This exercise demonstrates how the same facts could support different interpretations depending on how you analyse purpose and context. A dog control officer might emphasise public safety and argue for stricter physical control, while a dog owner's advocate might emphasise the successful prevention of any incident.
+
+    Moving Forward
+
+    This foundation in statutory interpretation methodology will serve you well as we examine more complex interpretive challenges. Understanding how to systematically work through text, purpose, and context - and how to build defensible legal arguments based on this analysis - is a skill you'll use throughout your legal studies and professional practice.
+
+    The goal involves demonstrating sound legal reasoning that leads to a well-supported conclusion rather than finding the single "right" answer. Whether you're advocating for clients, advising on policy, or simply trying to understand how law applies in particular situations, this methodical approach to statutory interpretation will be one of your most valuable tools.
+
+    
+
+    In-Confidence
+
+    In-Confidence
+
+    
+
+    In-Confidence
+
+    In-Confidence
+
+    
+
+    In-Confidence
+
+    In-Confidence

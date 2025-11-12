@@ -1,0 +1,209 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L11 Slides.pptx
+extracted_title: "Case Analysis Practice – \v2020 Test & Final Q&A"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - "Case Analysis Practice – \v2020 Test & Final Q&A"
+  - Peterson v New Zealand Police
+  - Question 1
+  - Question 2
+  - Question 3
+  - Question 4
+  - Question 5
+  - 5(a) What were the (important) facts?
+  - 5(b) What was the issue?
+  - 5(c) What “rule” does the Judge rely on to decide the issue?
+  - 5(d) How does the Judge apply the rule to the facts?
+  - 5(e) What was the outcome? What does this mean for Mr Peterson?
+  - Question 6
+  - 6(a) Was Hare from a superior, co-ordinate, or inferior court?
+  - 6(b) Was Hare treated positively, negatively, or neutrally?
+  - 6(c) Which term best describes how Hare was treated by the Judge in Peterson
+  - Question 7 – Reasoning by Analogy
+  - Question 7 – Reasoning by Analogy
+  - Question 7 – Reasoning by Analogy
+  - Referencing material from a case in your answers
+  - "Case Analysis Practice – \v2020 Test & Final Q&A"
+content_blocks:
+- type: heading
+  level: 2
+  text: "Case Analysis Practice – \v2020 Test & Final Q&A"
+- type: paragraph
+  text: 'Case Analysis Practice – 2020 Test & Final Q&A
+
+    CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 6, Lecture 2
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Peterson v New Zealand Police
+- type: images
+  items:
+  - description: Picture 7
+    filename: image.png
+- type: heading
+  level: 2
+  text: Question 1
+- type: paragraph
+  text: "Is the case reported (and, if so, where is it reported)?  How do you know?\n(2 marks) \nThe case is not reported- no headnote, lack of any report series indicator (e.g. NZLR’s or CRNZ’s)"
+- type: heading
+  level: 2
+  text: Question 2
+- type: paragraph
+  text: "Who are the parties in the case?  How would you refer to them (eg prosecutor, defendant, appellant, applicant, respondent)? \n(2 marks)\nGary Peterson was the appellant; New Zealand Police were the respondent\nNote that the titles were not under the names- needed to actually read the judgment/remember the conventions around case names"
+- type: heading
+  level: 2
+  text: Question 3
+- type: paragraph
+  text: "Who is the Judge in the case?  In which Court is the Judge sitting? \n(1 mark)\nPanckhurst J, in the High Court (Christchurch Registry)"
+- type: heading
+  level: 2
+  text: Question 4
+- type: paragraph
+  text: "Is it a reserved judgment?  How do you know? \n(2 marks)\nNo, this is not a reserved judgment. We know this because the judgment was delivered orally, and on the same date as the date the case was heard"
+- type: heading
+  level: 2
+  text: Question 5
+- type: paragraph
+  text: 'Using the following headings, summarise the case:
+
+    What were the (important) facts?
+
+    What was the issue?
+
+    What “rule” does the Judge rely on to decide the issue?
+
+    How does the Judge apply the rule to the facts (ie how did the Judge answer the issue)?
+
+    What was the outcome?  What does this mean for Mr Peterson?
+
+    (14 marks)'
+- type: heading
+  level: 2
+  text: 5(a) What were the (important) facts?
+- type: paragraph
+  text: 'The complainant lost his phone, and he discovered it was in the possession of Mr Peterson when he rang the phone
+
+    Mr Peterson told the complainant, in effect, that a “reward” would be required for its return. Eventually a sum of $50 was accepted by Mr Peterson for the return of the phone to the complainant
+
+    Following the intervention of police, Mr Peterson was charged with a theft offence and (impliedly) convicted in the District Court. He then appealed to the High Court
+
+    Avoid giving too many or too few facts- it is about balancing relevancy and conciseness'
+- type: heading
+  level: 2
+  text: 5(b) What was the issue?
+- type: paragraph
+  text: "The essential issue on appeal was:\n “whether Mr Peterson had an intention to permanently deprive the complainant of the phone”, or\n“whether the appellant had an intention to permanently deprive the owner of the relevant property”\nSomething to do with “theft generally” might have got some credit, but does not accurately capture the specific issue"
+- type: heading
+  level: 2
+  text: 5(c) What “rule” does the Judge rely on to decide the issue?
+- type: paragraph
+  text: 'The “rule” that the Judge uses essentially comes from the decision of Williams J in the Hare case as set out in the District Court decision in Peterson:
+
+    “If a person takes property belonging to another and refuses to give it up unless the owner complies with a condition which manifestly the person imposing it has no right to impose…the person [intends to permanently deprive the owner of that property]”'
+- type: heading
+  level: 2
+  text: 5(d) How does the Judge apply the rule to the facts?
+- type: paragraph
+  text: 'The application of the “rule” to the facts of Peterson is mostly found in paragraph [9] of the judgment:
+
+    The only possible inference about the effect of the phone conversation was that the appellant would not return the phone unless the complainant complied with a demand for payment
+
+    That was a demand which the appellant was not entitled to make of the complainant
+
+    Therefore, the facts clearly supported the inference (beyond reasonable doubt), that the appellant intended to permanently deprive the complainant of the property'
+- type: heading
+  level: 2
+  text: 5(e) What was the outcome? What does this mean for Mr Peterson?
+- type: paragraph
+  text: 'The outcome of the case is that the appeal was dismissed (i.e. Mr Peterson was unsuccessful)
+
+    For Mr Peterson, this means that his (implicit) conviction in the District Court stands (along with whatever sentence might have been imposed)'
+- type: heading
+  level: 2
+  text: Question 6
+- type: paragraph
+  text: 'The Judge refers, at paragraph [10] of the judgment, to the case of Hare. Explain how the Judge treated Hare:
+
+    Identify whether Hare was from a superior court (i.e. binding if relevant) or whether it was from a co-ordinate court, an inferior court or a court in another jurisdiction (i.e. persuasive at best)
+
+    Identify whether Hare was treated positively, negatively, or neutrally
+
+    Choose the appropriate term from the available options (e.g. followed, approved, distinguished, not followed, overruled, considered, explained)'
+- type: heading
+  level: 2
+  text: 6(a) Was Hare from a superior, co-ordinate, or inferior court?
+- type: paragraph
+  text: 'The case we are looking at (see the cited part of the District Court’s judgment at [7]) is: R v Hare (1910) 29 NZLR 641 (CA)
+
+    Hare was decided in the Court of Appeal
+
+    Therefore, it is a decision from a superior court (see also Panckhurst J at [10])'
+- type: heading
+  level: 2
+  text: 6(b) Was Hare treated positively, negatively, or neutrally?
+- type: paragraph
+  text: "Panckhurst J appears to have treated the case positively \nSee [10], where Panckhurst J states “I see no reason to depart from it…it is a case which has withstood the test of time”"
+- type: heading
+  level: 2
+  text: 6(c) Which term best describes how Hare was treated by the Judge in Peterson
+- type: paragraph
+  text: 'The term that best describes how Panckhurst J dealt with the Hare case is: “Followed”
+
+    This is because Panckhurst was bound by the decision in Hare and did not treat it negatively (i.e. by distinguishing it)'
+- type: heading
+  level: 2
+  text: Question 7 – Reasoning by Analogy
+- type: paragraph
+  text: "Potential similarities: \nAn owner’s property is lost, which comes into the possession of Sarah (In Peterson we don’t know the facts of how the appellant came into possession, but does this matter?)\nWhen meeting with the owner of the property, Sarah queries about a reward, arguably suggesting that the return of the necklace was conditional on this\nSarah returns the phone only after the owner gives her $20\nIf Sarah’s comments amounted to a demand for money for return of the phone, that was not a demand she was entitled to make"
+- type: heading
+  level: 2
+  text: Question 7 – Reasoning by Analogy
+- type: paragraph
+  text: "Potential differences: \nSarah initially agrees to return the necklace when contacted, without any kind of demand put to the owner\nSarah does not request a specific amount of money from the owner, nor does she decline the exchange when the owner makes the first tentative offer of $20\nSarah seems to have a “good reason” for wanting the reward, i.e. to pay rent (but ask yourself- how relevant is this?)\nSarah expressly states (albeit after the exchange of the necklace for $20) that she would have returned the necklace regardless"
+- type: heading
+  level: 2
+  text: Question 7 – Reasoning by Analogy
+- type: paragraph
+  text: 'Conclusion?
+
+    This will depend on how you think the similarities and differences weigh together
+
+    Ultimately what you conclude is not nearly as important as why you conclude what you do- i.e. I am interested in your ability to reason by analogy, not the ultimate outcome of that reasoning process'
+- type: heading
+  level: 2
+  text: Referencing material from a case in your answers
+- type: paragraph
+  text: 'Some options for citing parts of the judgment in your answers:
+
+    As stated in paragraph [3], …
+
+    The Court held that … ([3])
+
+    The Judge considered (at [3]), that “…'
+- type: heading
+  level: 2
+  text: "Case Analysis Practice – \v2020 Test & Final Q&A"
+- type: paragraph
+  text: 'Case Analysis Practice – 2020 Test & Final Q&A
+
+    CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 6, Lecture 2
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

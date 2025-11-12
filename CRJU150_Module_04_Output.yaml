@@ -1,0 +1,349 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 4
+  title: "Introduction to case law"
+  material_for_lms:
+    introduction: >-
+      Part Two of the course begins here, with a deep dive into case law as a living
+      source of doctrine. We explore why decisions matter, how to read the anatomy of a
+      report, and how to cite authorities using New Zealand conventions. Everything in
+      this module gives you the scaffolding you need for the case-analysis tutorials and
+      the Assessment 3 brief.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Explain why case analysis is central to New Zealand’s common law tradition."
+      - "Identify the formal aspects of a case (parties, court, citation, report status)."
+      - "Break down a reported judgment into facts, issue, rule, application, and conclusion."
+      - "Distinguish between reserved/oral judgments and reported/unreported decisions."
+      - "Apply New Zealand Law Style Guide rules when citing authorities in reflections and assessments."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection – Module 4 prompt"
+        notes: "Summarise one case using FIRAC and cite correctly."
+      - name: "Tutorial worksheet – Case analysis (Week 4)"
+        notes: "Complete the worksheet before attending the first case-analysis tutorial."
+  module_content:
+    - topic_code: "4.1"
+      topic_title: "The importance of case law"
+      lessons:
+        - lesson_id: "4.1.1"
+          lesson_title: "Why study case analysis?"
+          minutes_for_learners: 22
+          notes:
+            - "Use the 'Why study case analysis?' slide verbatim."
+          content_blocks:
+            - type: subheading
+              text: "Common law context"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "We have what is known as a 'common law' system..." (Suggested ~150 words.) Explain that judicial and legislative
+                law-making coexist, adversarial argument produces reasoned decisions, and judges declare the law when settling disputes.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Decisions of the court are the law." (Suggested ~110 words.) Discuss the Scragg quotation and link to FIRAC.
+          reading:
+            citation: "Scragg, R. (2021). *Case analysis overview* (pp. 45–58)."
+            learner_instructions:
+              - "Underline the definition of precedent and bring it to tutorial."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Case law is optional in a common law system."
+                  correct_answer: "False"
+                - prompt: "Judges explain the law when resolving disputes."
+                  correct_answer: "True"
+            - type: quote_block
+              lines:
+                - "Decisions of the court are the law."
+            - type: reflection_block
+              prompt: "Describe a situation where relying only on statutes would leave you without an answer."
+        - lesson_id: "4.1.2"
+          lesson_title: "What counts as a case?"
+          minutes_for_learners: 20
+          notes:
+            - "Use the ‘What is a case?’ slide plus images of Pora v R, R v Bain, etc."
+          content_blocks:
+            - type: subheading
+              text: "Definitions and examples"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "In criminal law, the prosecutor files charges..." (Suggested ~150 words.) Explain the difference between pre-trial,
+                trial, and post-trial cases, and why appeals are often more instructive.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "How you will see it – Pora v R / R v Bain..." (Suggested ~110 words.) Encourage learners to look up case reports and observe formatting."
+          reading:
+            citation: "Pora v R [2015] UKPC 9 – case note (LEARN link)."
+            learner_instructions:
+              - "Identify the court, neutral citation, and primary issue."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Match each example to its stage."
+              pairs:
+                - left: "R v Bain"
+                  right: "Appeal on conviction"
+                - left: "BridgeCorp defendants"
+                  right: "Economic crime sentencing"
+                - left: "R v 'K'"
+                  right: "Suppression decision"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Only trial judgments count as case law."
+                  correct_answer: "False"
+            - type: timeline
+              title: "Lifecycle of a case"
+              steps:
+                - "Charge or civil claim filed"
+                - "Pre-trial applications heard"
+                - "Trial or hearing produces a decision"
+                - "Appeal court reviews the reasoning"
+                - "Reported version captures the ratio"
+    - topic_code: "4.2"
+      topic_title: "Understanding case citations and formal aspects"
+      lessons:
+        - lesson_id: "4.2.1"
+          lesson_title: "Terminology for parties and courts"
+          minutes_for_learners: 24
+          notes:
+            - "Use the 'Terminology regarding parties' slide."
+          content_blocks:
+            - type: subheading
+              text: "Parties and titles"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "R v Smith – R = Rex/Regina..." (Suggested ~150 words.) Define prosecutor, defendant, applicant, appellant,
+                respondent, and italicisation conventions.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Information/terminology re courts and Judges." (Suggested ~120 words.) Summarise abbreviations (SC, CA, HC, DC) and honorifics.
+          reading:
+            citation: "New Zealand Law Style Guide (3rd ed.), Part 3 – Cases."
+            learner_instructions:
+              - "Copy the abbreviations table into your notes."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Match abbreviations to courts."
+              pairs:
+                - left: "CA"
+                  right: "Court of Appeal"
+                - left: "HC"
+                  right: "High Court"
+                - left: "DC"
+                  right: "District Court"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "In writing, you should say 'Justice' but abbreviate to 'J'."
+                  correct_answer: "True"
+            - type: accordion
+              panels:
+                - title: "Party names"
+                  content: "Use R v Smith, Police v Jones, and italicise or underline accordingly."
+                - title: "Court abbreviations"
+                  content: "SC, CA, HC, DC – remember the highest court is listed last in citations."
+                - title: "Judge titles"
+                  content: "CJ for Chief Justice, P for President, and J/JJ for other judges."
+        - lesson_id: "4.2.2"
+          lesson_title: "Reporting and citing cases"
+          minutes_for_learners: 26
+          notes:
+            - "Use the reporting/citing slides."
+          content_blocks:
+            - type: subheading
+              text: "Reported vs unreported"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Important cases are 'reported'..." (Suggested ~140 words.) Explain official series (NZLR) and unofficial series (CRNZ), and how to find unreported decisions."
+            - type: subheading
+              text: "How to cite"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "To cite a case is to indicate where it can be located..." (Suggested ~150 words.) Walk through neutral citations, report citations, and pinpoints using sample cases.
+            - type: paragraph
+              text: >-
+                "Link to the NZ Law Style Guide and remind students to bookmark it." (~60 words.)
+          reading:
+            citation: "NZLSG (3rd ed.) Quick Reference PDF."
+            learner_instructions:
+              - "Practise citing an unreported District Court case from NZLII."
+              - "⏱ 18 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Assemble the correct citation order."
+              pairs:
+                - left: "Case name"
+                  right: "Smith v Barnes"
+                - left: "Year"
+                  right: "[2015]"
+                - left: "Court"
+                  right: "NZHC"
+                - left: "Report"
+                  right: "[2016] 1 NZLR 67"
+                - left: "Pinpoint"
+                  right: "at [14]"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Paragraph numbers should be included when available."
+                  correct_answer: "True"
+            - type: matching_activity
+              prompt: "Match the citation element to a common mistake to avoid."
+              pairs:
+                - term: "Neutral citation"
+                  phrase: "Do not omit the court abbreviation."
+                - term: "Report citation"
+                  phrase: "Ensure volume and page align with the series."
+                - term: "Pinpoint"
+                  phrase: "Use [paragraph] for numbered judgments."
+    - topic_code: "4.3"
+      topic_title: "The structure of reported cases"
+      lessons:
+        - lesson_id: "4.3.1"
+          lesson_title: "Anatomy of a case"
+          minutes_for_learners: 24
+          notes:
+            - "Use the 'Anatomy of a Case' slide with bullet points."
+          content_blocks:
+            - type: subheading
+              text: "Key elements"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Who it was between, court, judgment type, reporting status." (Suggested ~150 words.) Describe each element and how it fits into a case brief template.
+          reading:
+            citation: "Case analysis tutorial sheet (Week 4)."
+            learner_instructions:
+              - "Fill the blank template for a case of your choice."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Noting whether a case is reported is optional."
+                  correct_answer: "False"
+            - type: checklist
+              title: "Anatomy scan"
+              items:
+                - "Record whether the case is reported or unreported."
+                - "Note the parties and exact court abbreviation."
+                - "Highlight whether the judgment was reserved or oral."
+        - lesson_id: "4.3.2"
+          lesson_title: "Working with reported examples"
+          minutes_for_learners: 26
+          notes:
+            - "Use the R v Bain slides."
+          content_blocks:
+            - type: subheading
+              text: "R v Bain as a model"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "R v Bain [2009] NZSC 16..." (Suggested ~150 words.) Walk learners through extracting facts, issue, rule, application, and conclusion.
+            - type: paragraph
+              text: >-
+                Encourage students to compare their summary to an official report (~80 words)."
+          reading:
+            citation: "R v Bain [2009] NZSC 16 – judgment excerpt (LEARN)."
+            learner_instructions:
+              - "Highlight the fact section and identify the issue statement."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "Given a paragraph from Bain, decide if it belongs to facts, issue, rule, application, or conclusion."
+              feedback_correct: "Use paragraph numbers when you cite it."
+              feedback_incorrect: "Review the FIRAC definitions."
+            - type: flashcards
+              title: "FIRAC reminder"
+              cards:
+                - "Facts"
+                - "Issue"
+                - "Rule"
+                - "Application"
+                - "Conclusion"
+            - type: timeline
+              title: "Building a case summary"
+              steps:
+                - "Read the judgment once without notes."
+                - "Highlight material facts and issue statements."
+                - "Extract the ratio and note citations."
+                - "Draft the IRAC paragraph with pinpoints."
+        - lesson_id: "4.3.3"
+          lesson_title: "Case brief peer review (Moodle)"
+          minutes_for_learners: 40
+          notes:
+            - "Set up a Moodle workshop where students upload a 250-word FIRAC summary and provide feedback."
+          content_blocks:
+            - type: subheading
+              text: "Peer-review instructions"
+            - type: paragraph
+              text: >-
+                Students submit a short FIRAC summary with pinpoints. Moodle assigns two peers to review using a rubric that checks facts, issue, rule, application, and conclusion. Encourage constructive suggestions and require a self-reflection after revisions.
+    - topic_code: "4.4"
+      topic_title: "Types of judicial opinions"
+      lessons:
+        - lesson_id: "4.4.1"
+          lesson_title: "Reserved and oral judgments"
+          minutes_for_learners: 18
+          notes:
+            - "Use the 'Types of Judgment' slide."
+          content_blocks:
+            - type: subheading
+              text: "Reserved vs oral"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Reserved judgment vs delivered orally." (Suggested ~130 words.) Compare timelines, complexity, and implications for citing transcripts."
+          reading:
+            citation: "Courts of NZ – Reserved judgments explainer."
+            learner_instructions:
+              - "List two reasons a judge might reserve judgment."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "All appellate decisions are reserved."
+                  correct_answer: "False"
+                - prompt: "Oral judgments may later be transcribed."
+                  correct_answer: "True"
+            - type: reflection_block
+              prompt: "List one benefit and one risk of a reserved judgment for practitioners."
+        - lesson_id: "4.4.2"
+          lesson_title: "Opinion types and reporting choices"
+          minutes_for_learners: 22
+          notes:
+            - "Link back to reporting slides."
+          content_blocks:
+            - type: subheading
+              text: "Opinion types"
+            - type: paragraph
+              text: >-
+                Summarise how majority, concurring, and dissenting opinions operate and why many criminal cases remain unreported. (~140 words.)
+            - type: paragraph
+              text: >-
+                Encourage learners to note whether opinions are majority, concurring, or dissenting (~80 words)."
+          reading:
+            citation: "New Zealand Law Reports (publisher note)."
+            learner_instructions:
+              - "Find one dissent in the NZLR database and note how it is labelled."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Match opinion types to descriptions."
+              pairs:
+                - left: "Majority"
+                  right: "Binding ratio when joined by most judges"
+                - left: "Concurring"
+                  right: "Agrees with outcome but adds reasoning"
+                - left: "Dissenting"
+                  right: "Disagrees with outcome or reasoning"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Dissenting opinions are never useful."
+                  correct_answer: "False"
+            - type: flip_cards
+              title: "Opinion quick reference"
+              cards:
+                - front: "Majority"
+                  back: "Contains the binding ratio."
+                - front: "Concurring"
+                  back: "Agrees with result but offers different reasoning."
+                - front: "Dissent"
+                  back: "Offers persuasive value in developing areas."

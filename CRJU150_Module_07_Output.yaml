@@ -1,0 +1,956 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 7
+  title: "Tikanga Māori as a system of law"
+  material_for_lms:
+    introduction: >-
+      Welcome to this module on Te Tikanga Māori and the Law. This module
+      examines how indigenous legal systems operate within New Zealand's
+      criminal justice context, providing you with essential knowledge for
+      understanding how law functions in our bicultural society. We'll explore
+      case studies that highlight the operation of tikanga within our court
+      system, and you'll be able to critically think about the operation of
+      tikanga in our contemporary era.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Define tikanga Māori and explain how it operates as a system of law and as a normative framework for behaviour in Aotearoa New Zealand."
+      - "Describe and illustrate core tikanga principles introduced in this module, whakapapa, tapu/noa, mana, manaakitanga, kaitiakitanga, and utu, and explain how they interrelate in practice."
+      - "Explain tikanga-based justice processes (e.g., utu and muru) and how they aim to restore balance and mana when harm occurs."
+      - "Compare tikanga Māori approaches to justice with common law approaches (who is harmed, who participates, aims of restoration vs punishment, adversarial vs dialogic decision-making)."
+      - "Apply tikanga principles to a short scenario to identify obligations/relationships and propose an appropriate restorative response."
+      - "Recognise iwi variation and tikanga’s dynamism (how principles are interpreted differently across time and place while retaining core values)."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection, 150 words, forum post"
+        notes: "Counts toward the 10 percent course total, complete the prompt for this module."
+      - name: "Assessment 3, Case analysis brief and statutory interpretation"
+        notes: "30 percent, due in Module 7, Week 6. 1000 word case brief and statutory interpretation plus a 2 minute video summary, see assessment brief for the fact scenario, cases, and legislation set."
+  module_content:
+    - topic_code: "7.1"
+      topic_title: "Understanding tikanga Māori"
+      lessons:
+        - lesson_id: "7.1.1"
+          lesson_title: "Introduction - What is tikanga Māori?"
+          minutes_for_learners: 27
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+            - "Related lecture video"
+            - "Additional tikanga principles lecture video"
+          content_blocks:
+            - type: subheading
+              text: "What is tikanga?"
+            - type: paragraph
+              text: >-
+                So what exactly is Te Tikanga Māori? Different scholars offer us various
+                ways of understanding this concept. Hirini Moko Mead describes tikanga as
+                a set of values, beliefs and practices associated with procedures that
+                dictate how we operate as people, both as groups and as individuals.
+                Manuka Henare takes a slightly different approach, describing tikanga as
+                those principles that govern appropriate conduct and dictate correct
+                situational behaviour. The framework of Te Ao Māori is built with rules
+                and plans, customs and methods, these are aspects of tikanga that
+                determine what is correct.
+            - type: subheading
+              text: "Tikanga as a guiding principal"
+            - type: paragraph
+              text: >-
+                Te Tikanga Māori isn't simply a legal system in the way we might typically
+                think about law. Instead, it creates a comprehensive framework for
+                deciding what is correct in any given situation. Within tikanga and Te Ao
+                Māori, there are values that have developed over time, and these values
+                form the first principles or assumptions that guide reasoning and logic
+                when we're faced with particular facts.
+            - type: paragraph
+              text: >-
+                These facts might be legal in nature - they could relate to an offence, to
+                restoring balance between people, or to determining what's correct in
+                contractual obligations or relationships. But tikanga operates beyond just
+                these legal functions. It also governs how we interact with one another
+                socially. As a system, tikanga is normative, meaning it governs morals,
+                values, and behaviour, and all of these elements are integrated into one
+                comprehensive system.
+            - type: paragraph
+              text: >-
+                This integration is quite different from how we typically think about
+                legal systems in Western contexts. Usually, we think of law as separate -
+                we know what the law is, we know we have to follow it, but law happens in
+                court systems and gets created in parliament. In Te Tikanga Māori, these
+                systems are all integrated. There's no real separation between where
+                tikanga operates as law and where it functions as a normative behavioural
+                guide.
+          reading:
+            citation: "Mead, H. M. (2016). Tikanga Māori: Living by Māori values (Rev. ed.). Wellington: Huia Publishers. (pp. 11–16)."
+            learner_instructions:
+              - "📖 Reading: Understanding tikanga Māori"
+              - "Read the short extract from Mead (2016) where he explains how tikanga provides rules and principles for behaviour."
+              - "Focus on how Mead describes the link between values, reasoning, and social conduct."
+              - "⏱ Approximate time: 10minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "“Tikanga is a comprehensive framework for deciding what is correct in any situation.”"
+                  correct_answer: "True"
+                - prompt: "“Tikanga is uniform across all iwi.”"
+                  correct_answer: "False"
+              note: "Both statements draw directly from the surrounding text and the later paragraph noting iwi variation."
+            - type: quote_block
+              lines:
+                - "“Te Tikanga Māori is not simply a legal system.”"
+                - "“Values form first principles that guide reasoning and logic.”"
+            - type: flashcards
+              title: "Key ideas"
+              cards:
+                - "Tikanga creates a comprehensive framework for deciding what is correct in any given situation."
+                - "Tikanga operates beyond legal functions, it governs how we interact socially."
+                - "Values form first principles that guide reasoning and logic."
+            - type: sba_questions
+              note: "Use the exact wording where possible."
+        - lesson_id: "7.1.2"
+          lesson_title: "Tikanga as a legal system"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "Tikanga and the law"
+            - type: paragraph
+              text: >-
+                To understand how tikanga operates as a system of law, we need to consider
+                what any legal system aims to achieve. Legal systems create balance,
+                order, and fairness. They establish procedures and processes for resolving
+                disputes. They manage relationships, guide behaviour, and carry authority.
+            - type: paragraph
+              text: >-
+                The values that underpin Te Tikanga Māori provide a roadmap for deciding
+                how balance gets created, what constitutes fairness in any given
+                situation, and what processes might resolve disputes. Te Tikanga Māori is
+                community-based - there was no formal court system in traditional Māori
+                society. However, tikanga does describe social structures and hierarchies
+                within communities that have the authority to decide disputes based on
+                tikanga principles.
+            - type: paragraph
+              text: >-
+                It's important to understand that Māori are not homogeneous. Different iwi
+                have different ways of interpreting the broad general principles of Te
+                Tikanga Māori. Within tikanga and Te Ao Māori, there are principles that
+                have emerged which essentially identify the boundaries of a particular
+                worldview. When we think about Te Ao Māori, the principles of tikanga
+                guide the assumptions about the world that we make in order to reach
+                conclusions about particular situations.
+            - type: paragraph
+              text: >-
+                How these principles get interpreted by different iwi or hapū varies
+                considerably. While Te Tikanga Māori is similar across different iwi at a
+                meta level - meaning the principles themselves are similar - how those
+                principles operate in practice and how they interact depends very much on
+                where you're from and your particular iwi's history and context.
+          rise_activities:
+            - type: process_block
+              title: "What legal systems aim to achieve"
+              steps: ["Balance", "Order", "Fairness"]
+              instructions: "Use the first paragraph of this section to keep wording as written, short phrases only."
+            - type: scenario_block
+              prompt: >-
+                Tikanga is communitybased, there was no formal court system in traditional
+                Māori society. Which community structures have authority to decide
+                disputes, and on what basis?
+              model_reveal: >-
+                Communities with authority grounded in tikanga principles and social
+                hierarchies, decisions based on tikanga principles and precedent.
+        - lms_activity_id: "7.1.3"
+          lms_activity_title: "Forum"
+          minutes_for_learners: 10
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          instructions:
+            - "A non-assessed forum titled define tikanga, in your own words."
+            - "“In 60–80 words, define tikanga Māori using language from the Topic where possible, then give one example of tikanga operating beyond a court context.”"
+            - "Purpose note for SME: This reinforces that tikanga is both a legal system and a normative framework, it prepares learners for the comparative work later. (Place this item on the LMS page between Lesson 2 and Lesson 3.)"
+        - lesson_id: "7.1.4"
+          lesson_title: "Tikanga as a system of knowledge"
+          minutes_for_learners: 25
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "A system of knowledge"
+            - type: paragraph
+              text: >-
+                When I think about tikanga, I see it as a system of knowledge - a way of
+                understanding a particular way of knowing the world. When we go through
+                processes of reasoning or logic, we take for granted numerous assumptions
+                about the world. We don't necessarily identify what these assumptions are
+                when we're reasoning or acting, but they inform who we are and how we
+                operate. This forms a particular epistemology - a worldview.
+            - type: paragraph
+              text: >-
+                Tikanga is also a way of reasoning. It provides a shared logic for
+                deciding what is correct in a given situation, linking values to the
+                process of reaching a conclusion. In practice, it guides how people think
+                through facts and relationships so that decisions uphold balance and
+                collective wellbeing. Tikanga establishes not only what is correct, but
+                also how to decide what is correct through shared community processes and
+                collective reasoning.
+            - type: paragraph
+              text: >-
+                In contrast to Western legal reasoning, which tends to separate facts from
+                values and law from morality, tikanga brings these elements together.
+                Determining what happened and what is right are part of the same process,
+                guided by shared principles and relationships. This integrated approach
+                reflects the Māori view that knowledge and ethics cannot be separated.
+            - type: paragraph
+              text: >-
+                When you encounter new information or new technology, you have to
+                renegotiate what you knew about the world with what you're now facing. You
+                do this with reference to those assumptions, those fundamental principles
+                about the world that you take as fact, as truth, as universal within your
+                particular worldview. The principles I'm referring to form the basis of
+                that particular worldview.
+          rise_activities:
+            - type: accordion
+              panels:
+                - title: "Assumptions we take for granted"
+                  content_source: "Draw 2–3 short sentences from the paragraph above; keep wording as written."
+                - title: "Worldview and reasoning"
+                  content_source: "Draw 2–3 short sentences from the paragraph above; keep wording as written."
+            - type: reflection_block
+              prompt: >-
+                List two assumptions about ‘how law works’ that you recognise in your own
+                thinking. How might tikanga’s integrated approach challenge these
+                assumptions?
+              graded: false
+            - type: scenario_block
+              title: "Applying first principles"
+              prompt: >-
+                Name one ‘taken-for-granted’ assumption about law you hold. Using the
+                paragraph above, explain how a tikanga worldview might cause you to
+                renegotiate that assumption.
+              graded: false
+            - type: matching_activity
+              pairs:
+                - term: "Assumptions"
+                  phrase: "fundamental principles about the world that you take as fact"
+                - term: "Renegotiate"
+                  phrase: "you have to renegotiate what you knew about the world with what you are now facing"
+                - term: "Worldview"
+                  phrase: "forms the basis of that particular worldview"
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+        heading: "Summary"
+
+    - topic_code: "7.2"
+      topic_title: "Core principles and values of tikanga Māori"
+      lessons:
+        - lesson_id: "7.2.1"
+          lesson_title: "The Māori Cosmogony: Understanding Creation"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: paragraph
+              text: >-
+                When these children separated their parents, they brought light into the
+                world but also conflict. The story symbolises an essential tikanga
+                principle: creation and separation introduced both potential and
+                responsibility. Each domain and being carries obligations to maintain
+                harmony within their relationships.
+            - type: paragraph
+              text: >-
+                These foundational narratives are more than mythology; they express the
+                logic of whakapapa. They show that all things are related and
+                interdependent. From this worldview comes the recognition that human
+                actions affect the balance of the natural and spiritual worlds, and that
+                maintaining equilibrium is a key part of justice and right action.
+            - type: paragraph
+              text: >-
+                In some traditions, Tāne also creates humankind and journeys to the
+                heavens to bring back the baskets of knowledge. This story symbolises the
+                responsibility that comes with learning and wisdom, that knowledge must be
+                used to sustain balance and right relationships within the world.
+          rise_activities:
+            - type: image_block
+              description: >-
+                Diagram of Ranginui and Papatūānuku with arrows showing descent lines to
+                Tāne, Tangaroa, and Tāwhirimātea. Label each with their domain and one
+                word describing their role (e.g., “Tāne – forests and people, nurturer”).
+            - type: accordion
+              panels:
+                - title: "Te Kore"
+                  content: "The void, potential, the realm of nothingness from which all creation emerges."
+                - title: "Te Pō"
+                  content: "The long night, a stage of gestation and growth."
+                - title: "Te Ao Mārama"
+                  content: "The world of light, the stage of knowledge and understanding."
+            - type: reflection_block
+              prompt: >-
+                In what ways might the story of Ranginui and Papatūānuku represent
+                principles of order, balance, and responsibility that we still apply in
+                law and social practice today?
+              graded: false
+            - type: sba_question
+              prompt: "Which sequence correctly represents the stages of creation in the Māori cosmogony?"
+              options:
+                - "Te Ao Mārama → Te Kore → Te Pō"
+                - "Te Kore → Te Pō → Te Ao Mārama ✅"
+                - "Te Pō → Te Kore → Te Ao Mārama"
+          lesson_summary: >-
+            Summarise how the Māori cosmogony establishes the foundation for tikanga
+            principles: it introduces whakapapa (genealogical connection), responsibility
+            to maintain balance, and an understanding that justice and order stem from
+            relational harmony.
+        - lesson_id: "7.2.2"
+          lesson_title: "Whakapapa – More than genealogy (Activity)"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          activity:
+            description: >-
+              Learners interact with a Generative AI chatbot to deepen understanding of
+              how the Māori cosmogony informs key tikanga values such as whakapapa, mana,
+              and kaitiakitanga.
+            prompt_example: >-
+              Kia ora! Let’s explore how the Māori creation story influences the
+              principles you’ve just studied. Choose one concept — whakapapa, tapu and
+              noa, mana, manaakitanga, or kaitiakitanga — and ask how it connects back to
+              the story of Ranginui and Papatūānuku.
+            optional_followups:
+              - "How does the cosmogony illustrate relationships and responsibilities within Te Ao Māori?"
+              - "Can you think of a modern situation where balance and harmony between people and environment are important?"
+        - lesson_id: "7.2.3"
+          lesson_title: "Tapu and Noa – Maintaining Sacred Balance"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+            - "Related content video"
+          content_blocks:
+            - type: subheading
+              text: "Tapu and Noa: Maintaining Sacred Balance"
+            - type: paragraph
+              text: >-
+                Now we come to two closely connected concepts that sit at the heart of
+                tikanga Māori – tapu and noa. Tapu refers to a state of sacredness,
+                restriction, or spiritual power. It marks people, objects, places, or
+                situations as possessing particular significance, and therefore subject to
+                rules of protection or respect. Noa is the state of neutrality or balance
+                that follows when tapu has been appropriately observed or lifted. It
+                represents restoration and everyday normality.
+            - type: paragraph
+              text: >-
+                In Te Ao Māori, tapu and noa operate together as a regulatory system. They
+                guide how individuals behave toward one another and toward the natural and
+                spiritual worlds. For example, food is generally noa, while a freshly dug
+                burial site or a newly carved meeting house is tapu. Understanding when
+                something is tapu or noa informs appropriate conduct – when to approach,
+                when to withdraw, and how to maintain harmony.
+            - type: paragraph
+              text: >-
+                These concepts are dynamic rather than fixed. Tapu and noa can shift
+                depending on time, place, and purpose. Breaking the restrictions of tapu
+                without observing proper process can disturb the balance between people
+                and the spiritual realm, creating social and physical consequences that
+                must be resolved. Restoring noa through karakia, sharing food, or
+                specific ritual actions re-establishes that equilibrium.
+            - type: paragraph
+              text: >-
+                This continual balancing process demonstrates that tikanga is not only a
+                moral or social code but a lived system for maintaining right
+                relationships. By following tapu and noa, people sustain collective
+                wellbeing and the authority (mana) of both individuals and communities.
+          rise_activities:
+            - type: image_block
+              description: "Diagram showing tapu ↔ noa continuum with examples (e.g., tapu = burial ground, new meeting house; noa = shared meal)."
+            - type: accordion
+              panels:
+                - title: "Tapu"
+                  content: "Sacred state of restriction requiring respect and protection."
+                - title: "Noa"
+                  content: "Neutral or ordinary state restored after tapu has been observed or lifted."
+                - title: "Balance and Restoration"
+                  content: "Processes such as karakia and communal eating return people and places to balance."
+            - type: reflection_block
+              prompt: >-
+                Think of a situation in contemporary life where ideas of sacredness,
+                protection, or restoring balance apply — for example, entering a
+                courtroom, a hospital, or participating in a community ceremony. How does
+                this compare with the concepts of tapu and noa you’ve just explored?
+              graded: false
+            - type: scenario_block
+              prompt: "You are attending the opening of a new wharenui. What actions would demonstrate understanding of tapu and noa during this occasion?"
+              model_reveal: >-
+                Recognise the new building as tapu, follow protocols led by elders, and
+                participate in the communal hākari (feast) that lifts the tapu and
+                restores noa.
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Tapu and noa represent fixed, unchanging categories."
+                  correct_answer: "False"
+                - prompt: "Sharing food after a ceremony is an example of restoring noa."
+                  correct_answer: "True"
+          lesson_summary: >-
+            Summarise that tapu and noa work as a complementary system maintaining
+            spiritual and social balance within tikanga Māori. Recognising these states
+            helps people act appropriately, preserve mana, and uphold collective
+            wellbeing.
+        - lesson_id: "7.2.4"
+          lesson_title: "Interconnected principles – mana, whakatōhea, manaakitanga, and kaitiakitanga"
+          minutes_for_learners: 25
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "Understanding interconnected principles"
+            - type: paragraph
+              text: >-
+                The principles of tikanga Māori are deeply interconnected. Each expresses
+                a different aspect of how relationships, authority, and responsibility are
+                maintained, but none can be fully understood in isolation. Together, they
+                shape how Māori communities understand the exercise of power, the care of
+                others, and the protection of the natural world.
+            - type: subheading
+              text: "Mana – authority, influence, and balance"
+            - type: paragraph
+              text: >-
+                Mana refers to authority, prestige, and spiritual power derived from the
+                gods and maintained through right action. It can be enhanced through
+                generous or just behaviour, or diminished through wrongdoing. Mana
+                motivates people to act in ways that sustain harmony and uphold the
+                dignity of individuals, families, and communities. A person’s actions
+                affect not only their own mana but also that of their whānau and hapū.
+            - type: subheading
+              text: "Whakatōhea – relationships and mutual obligation"
+            - type: paragraph
+              text: >-
+                Whakatōhea emphasises maintaining relationships and meeting the
+                obligations that flow from them. It reminds us that individuals are
+                inseparable from their wider communities and that responsibility extends
+                outward to others. Acting in accordance with whakatōhea ensures that
+                obligations are met and that relationships remain in balance. This
+                contrasts with the individualism common in Western legal systems, where
+                responsibility often lies only with the single actor.
+            - type: subheading
+              text: "Manaakitanga – generosity and care"
+            - type: paragraph
+              text: >-
+                Manaakitanga means showing respect, kindness, and hospitality. It involves
+                uplifting the mana of others through words and actions. Acts of
+                manaakitanga build reciprocity and strengthen the social fabric, ensuring
+                that everyone’s wellbeing is supported. In practice, it might be
+                demonstrated through welcoming guests, offering food, or supporting others
+                in times of difficulty.
+            - type: subheading
+              text: "Kaitiakitanga – guardianship of the natural world"
+            - type: paragraph
+              text: >-
+                Kaitiakitanga is the obligation to care for and protect the natural world.
+                It arises from whakapapa, recognising that humans and the environment
+                share genealogical ties. To neglect care for land, water, or resources is
+                to diminish one’s mana. Practising kaitiakitanga restores balance between
+                people and their environment and honours the relationships that sustain
+                life.
+            - type: subheading
+              text: "Bringing the principles together"
+            - type: paragraph
+              text: >-
+                These principles are interwoven and dynamic. Mana provides the foundation
+                for authority and integrity; manaakitanga ensures that this authority is
+                exercised with care; whakatōhea sustains the relationships that connect
+                people; and kaitiakitanga extends those relationships to the environment.
+                Together they create a coherent ethical and legal system grounded in
+                reciprocity, balance, and respect.
+          reading:
+            citation: "Mead, H. M. (2016). Tikanga Māori: Living by Māori values (Rev. ed.). Wellington: Huia Publishers. (pp. 47–52)."
+            learner_instructions:
+              - "📖 Reading: Values that guide relationships"
+              - "Read Mead’s discussion of manaakitanga and kaitiakitanga."
+              - "As you read, think about how these concepts relate to the other principles introduced in this topic."
+              - "⏱ Approximate time: 8–10 minutes."
+          rise_activities:
+            - type: image_or_icon_set
+              description: "Four simple icons labelled mana, whakatōhea, manaakitanga, and kaitiakitanga with one-line definitions."
+            - type: accordion
+              panels:
+                - title: "Mana"
+                  content: "Authority, prestige, and integrity derived from right action."
+                - title: "Whakatōhea"
+                  content: "Maintaining relationships and fulfilling mutual obligations."
+                - title: "Manaakitanga"
+                  content: "Caring for others and uplifting their mana."
+                - title: "Kaitiakitanga"
+                  content: "Guardianship of the environment based on genealogical connection."
+            - type: sorting_activity
+              headings:
+                - "People"
+                - "Environment"
+              mapping:
+                People: ["mana", "whakatōhea", "manaakitanga"]
+                Environment: ["kaitiakitanga"]
+            - type: reflection_block
+              prompt: >-
+                Choose one principle from this lesson. How might it influence
+                decision-making in a justice context or in your own professional practice?
+              graded: false
+          lesson_summary: >-
+            These four principles express the interconnected moral and relational
+            framework of tikanga Māori. They show how authority, care, obligation, and
+            guardianship work together to sustain balance within communities and between
+            people and the environment.
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+        summary: >-
+          In this topic, you explored the core principles and values that form the
+          foundation of tikanga Māori. Beginning with the Māori creation story, you saw
+          how relationships, balance, and responsibility are woven through Te Ao Māori.
+          Each principle—whakapapa, tapu and noa, mana, whakatōhea, manaakitanga, and
+          kaitiakitanga—expresses a different way of maintaining harmony within and
+          between people, communities, and the natural world. Together they create a
+          relational system that guides behaviour, restores balance when harm occurs, and
+          sustains collective wellbeing.
+
+    - topic_code: "7.3"
+      topic_title: "The impact of colonisation on tikanga Māori"
+      lessons:
+        - lesson_id: "7.3.1"
+          lesson_title: "Continuity, adaptation, and the influence of colonisation"
+          minutes_for_learners: 25
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "Continuity and adaptation"
+            - type: paragraph
+              text: >-
+                Understanding this history helps explain why discussions about law and
+                justice in New Zealand must consider both systems: the inherited common
+                law and the enduring Māori legal order.
+          rise_activities:
+            - type: timeline_block
+              stages:
+                - "Pre-colonial adaptation"
+                - "Early colonisation"
+                - "Legal displacement"
+                - "Modern revitalisation"
+            - type: image_block
+              description: "Overlay map of Aotearoa showing Māori land loss (optional interactive map if available)."
+            - type: accordion
+              panels:
+                - title: "Continuity"
+                  content: "Tikanga adapts to change while maintaining core values."
+                - title: "Disruption"
+                  content: "Colonial law displaced collective authority and ignored Māori legal systems."
+                - title: "Revitalisation"
+                  content: "Contemporary recognition of tikanga reasserts Māori legal concepts within Aotearoa’s justice system."
+            - type: reflection_block
+              prompt: >-
+                What factors allowed tikanga to survive despite colonisation? Write one
+                or two sentences explaining how adaptation contributed to its continuity.
+              graded: false
+          lesson_summary: >-
+            Tikanga Māori has endured through colonisation by adapting to new
+            circumstances while maintaining its core principles. Although colonial law
+            attempted to replace tikanga, Māori communities continued to practise and
+            transmit it through relationships, ceremony, and collective life. The modern
+            recognition of tikanga marks a return to balance between two legal traditions
+            in Aotearoa.
+        - lesson_id: "7.3.2"
+          lesson_title: "Iwi variation and the dynamic interpretation of tikanga"
+          minutes_for_learners: 18
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "Variation across iwi"
+            - type: paragraph
+              text: >-
+                While tikanga Māori shares core principles across Aotearoa, its
+                application varies between iwi, hapū, and whānau. Each community has
+                developed its own interpretations shaped by local environment, history,
+                and experience. These differences reflect the strength of tikanga rather
+                than its weakness. Variation allows tikanga to remain relevant and
+                responsive to the needs of each group while maintaining the same
+                underlying values.
+            - type: paragraph
+              text: >-
+                For example, approaches to resolving disputes or restoring balance may
+                differ between iwi. One community may emphasise collective compensation
+                through muru, while another may focus on ritual reconciliation or extended
+                dialogue. Both uphold the same goal, to restore harmony and protect mana,
+                but they do so through methods grounded in their own traditions and
+                context.
+            - type: paragraph
+              text: >-
+                For example, Ngāi Tahu often emphasise whakapapa as the key to
+                understanding land and resource relationships, while Ngāpuhi express tapu
+                and mana more in terms of personal integrity and status. These variations
+                reflect how each iwi’s environment, history, and social structure shape
+                the way tikanga principles are lived and interpreted.
+            - type: subheading
+              text: "Dynamic interpretation over time"
+            - type: paragraph
+              text: >-
+                Tikanga has continued to evolve as communities encounter new challenges.
+                From early settlement to modern society, tikanga has adapted to new
+                technologies, changing social structures, and the reintroduction of Māori
+                concepts into state institutions. The ability to reinterpret principles
+                such as mana and kaitiakitanga in light of new realities demonstrates that
+                tikanga is a living legal order.
+            - type: paragraph
+              text: >-
+                This dynamic quality ensures that tikanga remains both culturally
+                authentic and practically relevant. It can respond to modern legal and
+                social issues — for instance, environmental management, restorative
+                justice, and resource governance — while maintaining its foundation in
+                Māori worldviews.
+          rise_activities:
+            - type: map_image_block
+              description: "Annotated map of iwi regions with short captions describing distinctive approaches to tikanga or justice."
+            - type: accordion
+              panels:
+                - title: "Local variation"
+                  content: "Iwi adapt tikanga to reflect local environment, relationships, and traditions."
+                - title: "Common foundations"
+                  content: "Underlying principles such as mana and balance remain constant."
+                - title: "Adaptation over time"
+                  content: "Tikanga continues to evolve in response to new contexts and challenges."
+        - lms_activity_id: "7.3.3"
+          lms_activity_title: "Reflecting on continuity and change"
+          minutes_for_learners: 10
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          instructions:
+            - "Learners reflect on how tikanga Māori has adapted and persisted despite colonisation. The activity can be set up either as a short forum discussion or as an interactive chatbot conversation to maintain consistency with earlier design patterns."
+            - "If implemented as a forum:"
+            - "Prompt: “Choose one example from this topic that shows how tikanga Māori has adapted or survived through colonisation. In about 100 words, describe the example and explain why adaptability is an important strength of tikanga.” (Optional: read one other post and briefly note a similarity or difference in perspective.)"
+            - "This activity helps learners synthesise the historical and adaptive dimensions of tikanga before moving to the next lesson on justice processes. It supports both CLO 3 and CLO 4."
+    - topic_code: "7.4"
+      topic_title: "Tikanga Māori and justice processes"
+      lessons:
+        - lesson_id: "7.4.1"
+          lesson_title: "Tikanga and the purpose of justice"
+          minutes_for_learners: 17
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "Tikanga and the purpose of justice"
+            - type: paragraph
+              text: >-
+                Tikanga-based justice focuses on restoring harmony rather than punishing
+                wrongdoing. It aims to repair the relationships between people, whānau,
+                hapū, and the wider environment that have been disrupted by harmful
+                behaviour. When balance is restored, the mana of all parties is upheld,
+                and the community can move forward together.
+            - type: paragraph
+              text: >-
+                Justice in tikanga is guided by the same principles explored in earlier
+                topics—whakapapa, mana, tapu and noa, manaakitanga, and kaitiakitanga.
+                Together, these principles shape responses that are relational, inclusive,
+                and oriented toward restoration. Rather than defining a person by their
+                offence, tikanga considers how to re-establish balance and maintain the
+                collective wellbeing of everyone involved.
+            - type: subheading
+              text: "Restoration and responsibility"
+            - type: paragraph
+              text: >-
+                In a tikanga framework, responsibility is shared. The person who caused
+                harm, their whānau, and the affected parties all have roles in
+                acknowledging the harm and finding ways to restore balance. This might
+                involve muru (reparation), utu (reciprocity), or whakawā (a process of
+                collective deliberation).
+            - type: paragraph
+              text: >-
+                The key outcome is not punishment but reconciliation. Healing
+                relationships through open acknowledgment and redress returns the
+                community to a state of noa (balance). Such processes reinforce social
+                cohesion and ensure that justice strengthens rather than divides.
+            - type: subheading
+              text: "Comparison with state justice systems"
+            - type: paragraph
+              text: >-
+                The colonial legal system introduced an adversarial approach to justice
+                that focuses on guilt, innocence, and punishment. Tikanga-based justice,
+                by contrast, is relational and dialogic. It requires active participation
+                from everyone affected and places moral emphasis on restoring the
+                wellbeing of the collective.
+            - type: paragraph
+              text: >-
+                Recognising these differences helps us see that the two systems are not
+                mutually exclusive. Contemporary restorative justice programmes and court
+                initiatives in Aotearoa have begun to incorporate tikanga principles to
+                create more inclusive and culturally grounded approaches to justice.
+          rise_activities:
+            - type: process_block
+              title: "The pathway of tikanga-based justice"
+              steps:
+                - "Harm occurs"
+                - "acknowledgment"
+                - "community deliberation"
+                - "restoration"
+                - "balance (noa)"
+            - type: accordion
+              panels:
+                - title: "Shared responsibility"
+                  content: "All parties contribute to restoring balance."
+                - title: "Restorative focus"
+                  content: "The goal is reconciliation, not punishment."
+                - title: "Integration with state justice"
+                  content: "Contemporary practice draws on both tikanga and common law traditions."
+            - type: scenario_block
+              prompt: >-
+                A young person has caused harm within their community. How might a tikanga
+                process address this situation differently from a youth court hearing?
+              model_reveal: >-
+                The community would come together to discuss the harm, involve whānau, and
+                agree on actions that restore balance, rather than imposing a formal
+                sentence.
+            - type: reflection_block
+              prompt: >-
+                What does it mean to ‘restore balance’ rather than ‘administer
+                punishment’? Write one or two sentences that describe how these goals
+                differ.
+              graded: false
+          lesson_summary: >-
+            Tikanga-based justice focuses on restoration, responsibility, and collective
+            wellbeing. By recognising the relational nature of harm and the importance of
+            balance, it offers an alternative to punitive models of justice and
+            contributes to a more holistic understanding of law in Aotearoa.
+        - lesson_id: "7.4.2"
+          lesson_title: "Comparing tikanga and common law justice processes"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "Different foundations of justice"
+            - type: paragraph
+              text: >-
+                Tikanga Māori and common law justice systems are founded on different
+                worldviews. Common law focuses on individual responsibility, state
+                authority, and rule enforcement. It seeks to identify guilt, determine
+                legal liability, and apply proportionate punishment. Tikanga Māori, by
+                contrast, is collective and relational. It focuses on restoring balance
+                through acknowledgment, reparation, and reconciliation among all those
+                affected by harm.
+            - type: paragraph
+              text: >-
+                The difference lies not only in the outcome but also in the purpose. In
+                tikanga, justice is a process of healing that strengthens relationships
+                and maintains social harmony. In common law, justice ensures consistency
+                and protection of rights through formal, rule-based procedures.
+            - type: subheading
+              text: "Who participates and who decides"
+            - type: paragraph
+              text: >-
+                In a court, the state prosecutes on behalf of society, and decisions are
+                made by judges applying precedent. The people most directly affected by
+                the harm—the victim and community—have limited roles in decision-making.
+            - type: paragraph
+              text: >-
+                In tikanga-based processes, participation is broader. Whānau, hapū, and
+                community representatives contribute to deliberation and resolution.
+                Authority rests within the collective, guided by elders and principles of
+                mana and balance. This approach fosters understanding, empathy, and
+                accountability that extend beyond the individual offender.
+            - type: subheading
+              text: "Integration and contemporary relevance"
+            - type: paragraph
+              text: >-
+                Although the two systems differ, they increasingly intersect in Aotearoa.
+                Courts and restorative justice programmes have begun incorporating tikanga
+                values such as acknowledgment, dialogue, and collective responsibility.
+                Judges sometimes refer to tikanga principles when interpreting legislation
+                or determining culturally appropriate sentencing.
+            - type: paragraph
+              text: >-
+                This integration recognises that justice is not one-size-fits-all. A
+                system that draws on both legal traditions can better reflect Aotearoa’s
+                bicultural foundations and promote outcomes that are both fair and
+                culturally meaningful.
+            - type: paragraph
+              text: >-
+                Recent cases such as Takamore v Clarke (2012) and Ellis v R (2022) show
+                that tikanga principles are increasingly recognised within New Zealand
+                courts. In these decisions, judges acknowledged tikanga as part of the
+                values and legal context that inform Aotearoa’s common law.
+          rise_activities:
+            - type: table_block
+              title: "Two approaches to justice"
+              columns: ["Tikanga-based justice", "Common law justice"]
+              rows:
+                - ["Purpose → Restoration of balance", "Enforcement of law"]
+                - ["Authority → Collective, guided by elders", "State and judiciary"]
+                - ["Process → Dialogue and consensus", "Adversarial trial"]
+                - ["Outcome → Reconciliation and restored relationships", "Punishment or deterrence"]
+            - type: accordion
+              panels:
+                - title: "Participation"
+                  content: "Tikanga includes whānau and community; common law centres on the court and lawyers."
+                - title: "Decision-making"
+                  content: "Tikanga seeks consensus; common law applies precedent and statute."
+                - title: "Integration"
+                  content: "Contemporary justice increasingly draws from both systems."
+            - type: scenario_block
+              prompt: >-
+                In a case involving harm to a community member, how might outcomes differ
+                under tikanga and common law?
+              model_reveal: >-
+                Common law would focus on establishing guilt and imposing a sentence;
+                tikanga would aim to restore balance through community-led reconciliation
+                and reparation.
+            - type: knowledge_check
+              items:
+                - prompt: "Which system emphasises collective responsibility and restoration?"
+                  correct_answer: "Tikanga Māori"
+                - prompt: "Which system is based on precedent and formal procedure?"
+                  correct_answer: "Common law"
+          lesson_summary: >-
+            Tikanga Māori and common law offer distinct approaches to justice. One
+            restores relationships through community and reciprocity; the other enforces
+            laws through state authority. Recognising where these systems align and differ
+            helps us understand how Aotearoa’s justice system can reflect both traditions
+            and move toward more inclusive forms of justice.
+        - lesson_id: "7.4.3"
+          lesson_title: "Applying tikanga principles in modern justice settings"
+          minutes_for_learners: 28
+          notes:
+            - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+          content_blocks:
+            - type: subheading
+              text: "Tikanga in contemporary justice practice"
+            - type: paragraph
+              text: >-
+                Today, tikanga Māori principles are increasingly visible within
+                Aotearoa’s justice system. Restorative justice programmes, community
+                courts, and youth justice initiatives have all drawn from tikanga values
+                such as whakapapa, mana, manaakitanga, and kaitiakitanga. These
+                principles shape how justice processes can focus on healing relationships
+                and strengthening community ties rather than imposing punishment.
+            - type: paragraph
+              text: >-
+                In settings like the Rangatahi and Matariki Courts, tikanga provides
+                structure and meaning. Proceedings often begin and end with karakia
+                (prayer) and are held on or near marae, bringing justice closer to Māori
+                communities. Elders and whānau play an active role in guiding young
+                offenders and supporting victims. The goal is to restore mana to everyone
+                involved.
+            - type: subheading
+              text: "Restorative justice and tikanga principles"
+            - type: paragraph
+              text: >-
+                Restorative justice aligns closely with tikanga by centring dialogue,
+                acknowledgment, and restoration. When participants meet to discuss harm,
+                they draw on principles such as whakawhanaungatanga (building
+                relationships) and utu (reciprocity) to reach understanding and
+                agreement.
+            - type: paragraph
+              text: >-
+                In many restorative justice conferences, tikanga is explicitly
+                acknowledged. Karakia may open the process, kai may be shared to restore
+                balance, and all voices—including those of whānau—are invited into the
+                conversation. These practices reflect how tikanga operates as a living
+                guide to fairness and responsibility.
+            - type: subheading
+              text: "Challenges and opportunities"
+            - type: paragraph
+              text: >-
+                While there has been growing recognition of tikanga, its integration into
+                formal systems also raises questions. How can tikanga maintain integrity
+                and cultural authority within state-led processes? How can non-Māori
+                participants engage respectfully? These challenges require collaboration
+                between iwi, community leaders, and justice professionals to ensure
+                tikanga remains authentic and effective.
+            - type: paragraph
+              text: >-
+                Understanding these dynamics highlights how tikanga continues to evolve as
+                part of Aotearoa’s broader search for just, balanced, and inclusive legal
+                practices.
+          reading:
+            citation: "New Zealand Law Commission. (2001). Māori customs and values in New Zealand law (SP9). Wellington: NZ Law Commission. (pp. 1–6)."
+            learner_instructions:
+              - "📖 Reading: Recognising tikanga in New Zealand law"
+              - "Read this short section from the Law Commission’s 2001 report, which examines how Māori customs and values can be integrated into New Zealand law."
+              - "As you read, note one example of how the state system could reflect tikanga more effectively."
+              - "⏱ Approximate time: 10 minutes."
+          rise_activities:
+            - type: image_block
+              description: "Photos or illustrations of Rangatahi Court or marae-based justice proceedings."
+            - type: accordion
+              panels:
+                - title: "Restorative justice"
+                  content: "Processes that aim to restore balance and relationships."
+                - title: "Rangatahi and Matariki Courts"
+                  content: "Māori-led court models that embed tikanga and community participation."
+                - title: "Challenges and opportunities"
+                  content: "Balancing cultural authenticity with formal legal structures."
+            - type: scenario_block
+              prompt: >-
+                A Rangatahi Court judge invites kaumātua and whānau to speak during
+                sentencing. Which tikanga principles are at work here, and why are they
+                important?
+              model_reveal: "Manaakitanga and whakapapa — showing care, respect, and acknowledging relationships that influence behaviour and healing."
+            - type: reflection_block
+              prompt: >-
+                What does it mean for justice to occur ‘in community’ rather than only ‘in
+                court’? How might this change outcomes for those involved?
+              graded: false
+          lesson_summary: >-
+            Tikanga Māori continues to shape justice in modern Aotearoa through
+            restorative processes, marae-based courts, and community initiatives. These
+            approaches demonstrate how traditional principles can coexist with formal
+            legal systems, creating space for justice that is relational, culturally
+            grounded, and focused on restoring balance rather than imposing punishment.
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+        summary: >-
+          In this topic, you explored how tikanga Māori provides alternative pathways for
+          achieving justice. Tikanga-based processes such as utu and muru focus on
+          restoring relationships and balance rather than enforcing punishment. You
+          examined how these principles differ from the adversarial structure of common
+          law and how they are applied in contemporary settings, including restorative
+          justice programmes and marae-based courts. Together, these examples show how
+          tikanga continues to guide fair, inclusive, and relationship-centred approaches
+          to justice in Aotearoa.
+  module_summary_and_key_takeaways:
+    minutes_for_learners: 5
+    notes:
+      - "[Include additional information require for this topic eg, Links to appropriate references, images required etc]"
+    summary: >-
+      In this module, you examined tikanga Māori as a legal order and explored how its
+      principles guide justice in Aotearoa. You began by understanding what tikanga is
+      and how it functions as both a system of law and a system of knowledge. You then
+      explored the core principles—whakapapa, tapu and noa, mana, whakatōhea,
+      manaakitanga, and kaitiakitanga—and how they shape relationships and obligations.
+      From there, you considered the impact of colonisation on tikanga, recognising both
+      the disruption it caused and the resilience of Māori legal traditions. Finally,
+      you explored how tikanga-based justice processes such as utu and muru differ from
+      common-law approaches, and how they are increasingly recognised in modern courts
+      and restorative justice practices. Together, these lessons show that tikanga Māori
+      is a living legal system—grounded in relationships, balance, and reciprocity—that
+      continues to shape how justice is understood and practised in Aotearoa.
+    key_takeaways:
+      - "Tikanga Māori is a dynamic system of law and ethics based on balance, reciprocity, and relational responsibility."
+      - "Core principles such as whakapapa, mana, and manaakitanga underpin Māori approaches to justice and collective wellbeing."
+      - "Colonisation disrupted the authority of tikanga but did not erase it; communities adapted and maintained it through practice."
+      - "Processes like utu and muru demonstrate restorative approaches that prioritise reconciliation over punishment."
+      - "Contemporary justice initiatives increasingly integrate tikanga, reflecting Aotearoa’s bicultural legal landscape."
+  references:
+    - "Durie, M. (1998). Te mana, te kāwanatanga: The politics of Māori self-determination. Oxford University Press."
+    - "Henare, M. (1988). The economy of mana. In Vision and reality: Social justice and the Church in New Zealand (pp. 65–72). Social Justice Commission."
+    - "Jackson, M. (1988). The Māori and the criminal justice system: He whaipaanga hou (A new perspective). Department of Justice."
+    - "Mead, H. M. (2016). Tikanga Māori: Living by Māori values (Rev. ed.). Huia Publishers."
+    - "New Zealand Law Commission. (2001). Māori customs and values in New Zealand law (SP9). New Zealand Law Commission."
+    - "Williams, J. (2013). Lex Aotearoa: An heroic attempt to map the Māori dimension in modern New Zealand law. Waikato Law Review, 21(2), 1–34."
+readings:
+  required:
+    - "Mead, H. M. (2016). Tikanga Māori: Living by Māori values (Rev. ed.). Huia Publishers."
+    - "Williams, J. (2013). Lex Aotearoa: An heroic attempt to map the Māori dimension in modern New Zealand law. Waikato Law Review, 21(2), 1–34."
+    - "New Zealand Law Commission. (2001). Māori customs and values in New Zealand law (SP9). NZ Law Commission."
+  optional:
+    - "Jackson, M. (1988). The Māori and the criminal justice system: He whaipaanga hou (A new perspective). Department of Justice."
+    - "Ministry of Justice. (2016). Restorative justice in Aotearoa New Zealand: Best practice framework. Ministry of Justice."

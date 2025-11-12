@@ -1,0 +1,281 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L8 Slides.pptx
+extracted_title: Analysing a case
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - Analysing a case
+  - Previous Lecture Recap
+  - Conclusion
+  - Some Final Comments
+  - How to Improve
+  - From Structure of a Case to Analysing a Case
+  - From Structure of a Case to Analysing a Case cont.
+  - 'Analysing a Case: Goodhart’s approach'
+  - What is a “material” fact?
+  - General Points about Material Facts
+  - General Points about Material Facts cont.
+  - Tips to Identify Material Facts
+  - Tips to Identify Material Facts cont.
+  - A return to Kinney v Police
+  - Kinney v Police – Finding the material facts
+  - Material Facts in Kinney v Police
+  - 'Analysing a Case: Goodhart’s approach'
+  - The Principle of Law in Kinney v Police
+  - Some Comments on the Principle of Law
+  - A Final Concept – “Obiter Dictum”
+  - Example of Obiter Dictum
+  - A Final Comment on Obiter
+  - Summary
+  - Next Lecture
+  - Analysing a case
+content_blocks:
+- type: heading
+  level: 2
+  text: Analysing a case
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 4, Lecture 2
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Previous Lecture Recap
+- type: paragraph
+  text: "Five typical “aspects” of a case – what were they? \nFacts\nIssue\nRule \nApplication"
+- type: heading
+  level: 2
+  text: Conclusion
+- type: paragraph
+  text: "Simply the outcome of the case and what this means for the parties\nWhat was the Woodhouse J’s conclusion in Kinney v Police? \nEssentially the appeal was allowed and Kinney’s conviction was quashed (because not all elements of the offence had been proven)"
+- type: heading
+  level: 2
+  text: Some Final Comments
+- type: paragraph
+  text: 'There are variations in what you can include in each of the “facts”, “issue”, “rule” and “application”
+
+    What is important is that your overall conception accurately summarises what happened
+
+    Be sure to, wherever possible, include the paragraph number or page/line with your answer (i.e. cite authority for your propositions)'
+- type: heading
+  level: 2
+  text: How to Improve
+- type: paragraph
+  text: 'Reading legal cases is a skill: you will only improve with practice
+
+    You can test yourself by downloading a reported case, reading the judgment and summarising it (facts, issue, rule, application and conclusion) and comparing it to the report.  I will make some examples available on LEARN
+
+    Bear in mind that the report is also just one person’s opinion (i.e. not authoritative) and may not be written in exactly the method we have gone through today (facts, issue, rule, application, conclusion)
+
+    As such, you may instead like to undertake this exercise and then compare your answers with a friend'
+- type: heading
+  level: 2
+  text: From Structure of a Case to Analysing a Case
+- type: paragraph
+  text: 'From the point we reached last time, lawyers/judges go one step further and analyse cases to find the principle of law it stands for (which is different from the rule used to decide the issue in the case)
+
+    Lawyers call this the “ratio decidendi” – the reason for the decision'
+- type: heading
+  level: 2
+  text: From Structure of a Case to Analysing a Case cont.
+- type: paragraph
+  text: "One approach to doing this is that proposed by Goodhart:\n\t“The principle of the case is found by taking account (a) of the facts treated by the judge as material, and (b) his decision as based on them.”\nGoodhart “Determining the Ratio Decidendi of a Case” (1930) 40(2) The Yale Law Journal 161 at 182"
+- type: heading
+  level: 2
+  text: 'Analysing a Case: Goodhart’s approach'
+- type: paragraph
+  text: 'Three aspects:
+
+    Material facts
+
+    Decision
+
+    Principle of law (ratio decidendi)'
+- type: heading
+  level: 2
+  text: What is a “material” fact?
+- type: paragraph
+  text: 'Material facts are facts that are relevant to the decision
+
+    Importantly, they are “class” facts instead of “real” facts – “…the actual facts of a case taken to an appropriate level of abstraction” (Scragg at page 46):
+
+    Example 1: “Steve” could be abstracted to “a person”, or further abstracted to “a living being”
+
+    Example 2: “Cat” could be abstracted to “a four legged-pet”, or further abstracted to “an animal”
+
+    The extent of abstraction is a matter of judgment:
+
+    Too narrow – principle of law will not be of much use
+
+    Too broad – principle of law will be stated inaccurately'
+- type: heading
+  level: 2
+  text: General Points about Material Facts
+- type: paragraph
+  text: 'All facts the judge specifically states, or treats as, immaterial must be considered immaterial, and vice versa
+
+    The absence of something can be material
+
+    E.g. the offence of possessing a firearm without a licence
+
+    Precise details about names, dates, places, kind, gender, age, numbers, dollar amounts, colours, will usually be immaterial
+
+    However, sometimes details matter!'
+- type: heading
+  level: 2
+  text: General Points about Material Facts cont.
+- type: paragraph
+  text: "Crimes Act 1961, section 194 – Assault on a child, or by a male on a female\nEvery one is liable to imprisonment for a term not exceeding 2 years who—\n\t\t(a) assaults any child under the age of 14 years; or\n\t\t(b) being a male, assaults any female.\nCompared to:\nCrimes Act 1961, section 189(1) Injuring with intent\nEvery one is liable to imprisonment for a term not exceeding 10 years who, with intent to cause grievous bodily harm to any one, injures any person."
+- type: heading
+  level: 2
+  text: Tips to Identify Material Facts
+- type: paragraph
+  text: 'Pose questions:
+
+    E.g. “Was it important to the Judge that ... the collision took place on a public road rather than a private race-track?”
+
+    E.g. “Does it matter that ... A punched B in the ring in a Hamilton boxing gym and not in Christchurch’s Cathedral Square?”'
+- type: heading
+  level: 2
+  text: Tips to Identify Material Facts cont.
+- type: paragraph
+  text: 'E.g. “Is it legally important that ... the “thing” stolen was a laptop as opposed to a gold watch, an oil painting, a lawn mower, a pedigree bichon frise, a peacock or $50k worth of heroin?”
+
+    E.g. (a more abstract question) “Is the result only what it is because fact x is present; what if x wasn’t present?  Would the result be the same?”'
+- type: heading
+  level: 2
+  text: A return to Kinney v Police
+- type: images
+  items:
+  - description: Content Placeholder 3
+    filename: image.jpg
+  - description: Picture 6
+    filename: image.png
+- type: heading
+  level: 2
+  text: Kinney v Police – Finding the material facts
+- type: paragraph
+  text: 'The charge required the prosecution to prove that Kinney was in a public place AND behaving in a disorderly manner – two elements of the offence
+
+    Remember from last time:
+
+    Not in dispute – that Kinney was “in or within view of any public place”
+
+    In dispute – whether Kinney was behaving in a disorderly manner
+
+    The material facts only relate to what is in dispute'
+- type: heading
+  level: 2
+  text: Material Facts in Kinney v Police
+- type: paragraph
+  text: 'Facts:
+
+    Kinney
+
+    In the Botanical Gardens at Napier
+
+    Waded into an ornamental duck pond
+
+    Was charged with behaving in a disorderly manner, contrary to section 3D of the Police Offences Act 1927
+
+    Convicted in DC and appealed
+
+    Material facts:
+
+    A person
+
+    [Not in issue that it was in a public place]
+
+    Engaged in a mild exhibitionist prank'
+- type: heading
+  level: 2
+  text: 'Analysing a Case: Goodhart’s approach'
+- type: paragraph
+  text: 'Three aspects:
+
+    Material facts
+
+    Decision
+
+    Principle of law (ratio decidendi)'
+- type: heading
+  level: 2
+  text: The Principle of Law in Kinney v Police
+- type: paragraph
+  text: "Material Facts – A person engaged in a mild exhibitionist prank\n\t\t\t\t+\nDecision – Kinney had not behaved in a disorderly manner, contrary to section 3D of the Police Offences Act 1927\n\t\t\t\t=\nPrinciple of law – A person who engages in a mild exhibitionist prank is not behaving in a disorderly manner, contrary to section 3D of the Police Offences Act 1927"
+- type: heading
+  level: 2
+  text: Some Comments on the Principle of Law
+- type: paragraph
+  text: 'Note the similarity in wording to the material facts – the two are linked on Goodhart’s approach
+
+    Accordingly, it is an iterative process, working your way from the material facts to the principle of law and back again
+
+    The principle of law must be applied by lower courts and may be persuasive to equal and higher courts
+
+    More on binding and persuasive and the doctrine of precedent next time'
+- type: heading
+  level: 2
+  text: A Final Concept – “Obiter Dictum”
+- type: paragraph
+  text: 'This translates as something that is said “by the way”
+
+    “Any statement on a point of law (in a judgment) which is not, or not part of, the ratio decidendi of the decision” (Walker at 897, cited in Scragg at 64)
+
+    An obiter statement is one that is not strictly necessary to decide the case
+
+    It is important to identify if something said is simply “obiter”, as opposed to the principle of law a case stands for, as such statements will not be binding on lower courts (but may be persuasive)'
+- type: heading
+  level: 2
+  text: Example of Obiter Dictum
+- type: paragraph
+  text: 'If Woodhouse J in Kinney v Police had said “It would be disorderly behaviour if Mr Kinney had made physical contact with the ducks”, this would have been an obiter dictum, as Kinney v Police itself did not involve any physical contact with the ducks
+
+    Why? “It would be disorderly behaviour” is a statement of a principle of law, but it is a statement concerning facts which have not been established before the court
+
+    In a subsequent case where a defendant waded into a pond and made physical contact with ducks, the judge would not be bound by the obiter dictum, but it would be of persuasive value'
+- type: heading
+  level: 2
+  text: A Final Comment on Obiter
+- type: paragraph
+  text: 'From RSW at 400 quoting Lord Asquith Journal of the Society of Public Teachers of Law (NS) Vol 1 (1950) at 359 who said (in jest!):
+
+    “The rule is quite simple, if you agree with the other bloke you say it is part of the ratio; if you don’t, you say it is part of the obiter with the implication that he is a congenital idiot.”'
+- type: heading
+  level: 2
+  text: Summary
+- type: paragraph
+  text: 'Lawyers and judges analyse cases to find what principle(s) of law that a case stands for, as this is what is binding/persuasive in subsequent cases
+
+    On Goodhart’s approach, critical to finding the principle of law is the material facts – these are facts relevant to the decision and “class facts” (rather than “actual facts”)
+
+    The principle of law that a case stands for can be contrasted with any obiter dictum in a case, which are still points of law but which are said “by the way”, and are not really affected by the doctrine of precedent'
+- type: heading
+  level: 2
+  text: Next Lecture
+- type: paragraph
+  text: 'Looking at the doctrine of precedent
+
+    Required reading: Penk & Russell Chapter 17.1-17.7 and 18.3'
+- type: heading
+  level: 2
+  text: Analysing a case
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 4, Lecture 2
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

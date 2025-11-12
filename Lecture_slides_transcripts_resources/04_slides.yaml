@@ -1,0 +1,249 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L4 Slides.pptx
+extracted_title: The legal profession, and the criminal law
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - The legal profession, and the criminal law
+  - Recap on last lecture
+  - Today’s lecture
+  - Court of Appeal | Te Kōti Pīra
+  - High Court | Te Kōti Matua
+  - District Courts
+  - Specialist divisions within the District Court
+  - Court Martial & Court Martial Appeal Court
+  - Coroner’s Court
+  - The legal profession
+  - Lawyers and Conveyancers Act 2006, s 4
+  - Lawyers and the criminal justice system
+  - The criminal law
+  - It is a form of public law
+  - Micro classifications of criminal law
+  - Other matters related to criminal law
+  - 'Next time:'
+  - The legal profession, and the criminal law
+content_blocks:
+- type: heading
+  level: 2
+  text: The legal profession, and the criminal law
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 2, Lecture 2
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Recap on last lecture
+- type: paragraph
+  text: 'Institutions of government: Executive and Judiciary
+
+    Key legal principles: Parliamentary Supremacy, Judicial Independence, Separation of Powers
+
+    Court System in Aotearoa New Zealand'
+- type: heading
+  level: 2
+  text: Today’s lecture
+- type: paragraph
+  text: 'Courts of Aotearoa (cont.)
+
+    The legal profession
+
+    The criminal law'
+- type: heading
+  level: 2
+  text: Court of Appeal | Te Kōti Pīra
+- type: paragraph
+  text: "In Wellington with a hearing centre in Auckland\nHears appeals from High Court and some specialist courts including:\nMāori Appellate Court\nEmployment Court\nCourts Martial Appeals Court\n10 Justices and 2 Acting Justices\nPresident of Court of Appeal: \nJustice Mark Cooper"
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: High Court | Te Kōti Matua
+- type: paragraph
+  text: 'Multiple centres
+
+    Auckland, Christchurch, Wellington
+
+    47 Judges (40 Judges and 7 Associate Judges)
+
+    Hears serious “first instance” cases
+
+    Hears appeals from District Court and other courts/tribunals including:
+
+    Environment Court
+
+    Human Rights Review Tribunal
+
+    Taxation Review Authority
+
+    Also - judicial review
+
+    Not an appeal
+
+    Any public decision
+
+    Chief HC Judge – Sally Fitzgerald
+
+    High Court | Te Kōti Matua'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: District Courts
+- type: paragraph
+  text: "Biggest Court in Australasia\nMaximum of 160 District Court Judges\nCovers Civil and Criminal Law\nCivil – up to $350,000\nCriminal \nJudge only trials\nSome jury trials\nSpecialist divisions\nFamily Court\nYouth Court\nDisputes Tribunal"
+- type: heading
+  level: 2
+  text: Specialist divisions within the District Court
+- type: paragraph
+  text: 'Rangatahi Courts
+
+    Pasifika Courts
+
+    Matariki Court
+
+    Adult Alcohol, Drug and Other Addictions Court
+
+    Special Circumstances Court
+
+    Family Violence Court
+
+    Sexual Violence Court
+
+    Penk & Russell, pp 73-76.'
+- type: heading
+  level: 2
+  text: Court Martial & Court Martial Appeal Court
+- type: paragraph
+  text: 'Military Justice
+
+    Military judges
+
+    Serious offending by members of the Armed Forces
+
+    Appeals to the Court of Appeal'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.png
+- type: heading
+  level: 2
+  text: Coroner’s Court
+- type: paragraph
+  text: 'Investigates ‘unnatural’ deaths
+
+    Not a court
+
+    Has ‘inquests’ not trials
+
+    Is not supposed to be adversarial
+
+    No avenue of appeal
+
+    Can judicially review the decisions of a coroner
+
+    Chief Coroner and 20 coroners'
+- type: heading
+  level: 2
+  text: The legal profession
+- type: heading
+  level: 2
+  text: Lawyers and Conveyancers Act 2006, s 4
+- type: paragraph
+  text: 'Fundamental obligations of lawyers
+
+    Every lawyer who provides regulated services must, in the course of his or her practice, comply with the following fundamental obligations:
+
+    (a) the obligation to uphold the rule of law and to facilitate the administration of justice in New Zealand:
+
+    (b) the obligation to be independent in providing regulated services to his or her clients:
+
+    (c) the obligation to act in accordance with all fiduciary duties and duties of care owed by lawyers to their clients:
+
+    (d) the obligation to protect, subject to his or her overriding duties as an officer of the High Court and to his or her duties under any enactment, the interests of his or her clients.'
+- type: heading
+  level: 2
+  text: Lawyers and the criminal justice system
+- type: paragraph
+  text: 'Judges
+
+    Prosecution and defendant
+
+    The Attorney-General
+
+    Solicitor-General
+
+    Crown Solicitors
+
+    Duty lawyers
+
+    Public defence service
+
+    King’s Counsel'
+- type: heading
+  level: 2
+  text: The criminal law
+- type: heading
+  level: 2
+  text: It is a form of public law
+- type: paragraph
+  text: 'Constitutional Law
+
+    Administrative Law
+
+    Criminal Law
+
+    Revenue Law
+
+    Local Government Law
+
+    Public law can be contrasted with private law (eg the law of contract)'
+- type: heading
+  level: 2
+  text: Micro classifications of criminal law
+- type: images
+  items:
+  - description: Picture 6
+    filename: image.png
+- type: heading
+  level: 2
+  text: Other matters related to criminal law
+- type: paragraph
+  text: 'Criminal procedure (eg Criminal Procedure Act 2011)
+
+    Rights and powers
+
+    Evidence (eg Evidence Act 2006)
+
+    Sentencing (eg Sentencing Act 2002)'
+- type: heading
+  level: 2
+  text: 'Next time:'
+- type: paragraph
+  text: "Start case analysis\nReading: \nPenk & Russell, Chapter 2"
+- type: heading
+  level: 2
+  text: The legal profession, and the criminal law
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 2, Lecture 2
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

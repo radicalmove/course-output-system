@@ -1,0 +1,431 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecA
+recorded_date: 2024-05-23
+source_file: "May 23 - CRJU150-24S1-LecA-Le-s1-full (1)_course_content.docx"
+extracted_title: "Applying the New Zealand Bill of Rights Act to Statutory Interpretation"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes:
+    - "Verbatim import from the May 23 Word file; includes case summaries and exercises."
+render_hints:
+  exporter_target: "word"
+  paragraph_split: "blank_line"
+  subheading_detection: "match-exact-paragraph-start"
+  word_roundtrip:
+    heading_detection:
+      description: "Blocks with type=heading at level 2–3 map to Word Heading 2–3."
+      map:
+        level_2: "Heading 2"
+        level_3: "Heading 3"
+structure:
+  section_outline:
+    - Applying the New Zealand Bill of Rights Act to Statutory Interpretation
+    - The Key Operative Sections
+    - The Moonen Case: A Practical Application
+    - The Court's Analytical Approach
+    - The Two-Stage Analytical Method
+    - Stage One: Interpretation Analysis
+    - Stage Two: Justification Analysis
+    - Quilter v Attorney-General (1996): The Boundaries of Judicial Interpretation
+    - The Internal Context Argument
+    - The Social Context Override
+    - Judicial Restraint and the Separation of Powers
+    - A Changing Judicial Landscape
+    - Hansen: Presumptions and the Burden of Proof
+    - The Reversal of the Burden of Proof
+    - The Five-Step Hansen Methodology
+    - When Courts Must Apply Unjustified Limitations
+    - Remedies Under NZBORA: Declarations of Inconsistency
+    - The Historical Position
+    - The Declaration of Inconsistency
+    - International Law Implications
+    - Recent Legislative Changes
+    - The Parliamentary Notification Process
+    - Government Response Options
+    - Student Exercise: Applying the Hansen Test
+    - In-Confidence markers
+content_blocks:
+  - type: heading
+    level: 2
+    text: "Applying the New Zealand Bill of Rights Act to Statutory Interpretation"
+    slug: "applying-nzbora-to-statutory-interpretation"
+  - type: heading
+    level: 2
+    text: "The Key Operative Sections"
+    slug: "key-operative-sections"
+  - type: heading
+    level: 2
+    text: "The Moonen Case: A Practical Application"
+    slug: "moonen-practical-application"
+  - type: heading
+    level: 2
+    text: "The Court's Analytical Approach"
+    slug: "courts-analytical-approach"
+  - type: heading
+    level: 2
+    text: "The Two-Stage Analytical Method"
+    slug: "two-stage-analytical-method"
+  - type: heading
+    level: 3
+    text: "Stage One: Interpretation Analysis"
+    slug: "stage-one-interpretation"
+  - type: heading
+    level: 3
+    text: "Stage Two: Justification Analysis"
+    slug: "stage-two-justification"
+  - type: heading
+    level: 2
+    text: "Quilter v Attorney-General (1996): The Boundaries of Judicial Interpretation"
+    slug: "quilter-v-attorney-general"
+  - type: heading
+    level: 3
+    text: "The Internal Context Argument"
+    slug: "internal-context-argument"
+  - type: heading
+    level: 3
+    text: "The Social Context Override"
+    slug: "social-context-override"
+  - type: heading
+    level: 3
+    text: "Judicial Restraint and the Separation of Powers"
+    slug: "judicial-restraint-separation-of-powers"
+  - type: heading
+    level: 3
+    text: "A Changing Judicial Landscape"
+    slug: "changing-judicial-landscape"
+  - type: heading
+    level: 2
+    text: "Hansen: Presumptions and the Burden of Proof"
+    slug: "hansen-burden-of-proof"
+  - type: heading
+    level: 3
+    text: "The Reversal of the Burden of Proof"
+    slug: "reversal-of-burden"
+  - type: heading
+    level: 3
+    text: "The Five-Step Hansen Methodology"
+    slug: "five-step-hansen-methodology"
+  - type: heading
+    level: 2
+    text: "When Courts Must Apply Unjustified Limitations"
+    slug: "apply-unjustified-limitations"
+  - type: heading
+    level: 2
+    text: "Remedies Under NZBORA: Declarations of Inconsistency"
+    slug: "remedies-declarations-of-inconsistency"
+  - type: heading
+    level: 3
+    text: "The Historical Position"
+    slug: "historical-position"
+  - type: heading
+    level: 3
+    text: "The Declaration of Inconsistency"
+    slug: "declaration-of-inconsistency"
+  - type: heading
+    level: 3
+    text: "International Law Implications"
+    slug: "international-law-implications"
+  - type: heading
+    level: 3
+    text: "Recent Legislative Changes"
+    slug: "recent-legislative-changes"
+  - type: heading
+    level: 3
+    text: "The Parliamentary Notification Process"
+    slug: "parliamentary-notification-process"
+  - type: heading
+    level: 3
+    text: "Government Response Options"
+    slug: "government-response-options"
+  - type: heading
+    level: 2
+    text: "Student Exercise: Applying the Hansen Test"
+    slug: "exercise-hansen-test"
+transcript:
+  format: raw_text
+  content: |-
+    Generated Course Content
+
+    Applying the New Zealand Bill of Rights Act to Statutory Interpretation
+
+    In our previous module, we explored the historical development of the New Zealand Bill of Rights Act 1990 (NZBORA), its aims, and its structure. We examined what NZBORA aims to achieve and how it accomplishes this, looking at the structure of NZBORA and how that will be relevant to you when you work through statutory interpretation. In this module, we're going to examine how to actually apply NZBORA to statutory interpretation in practice.
+
+    There's a step-by-step method that's been developed for applying NZBORA to statutory interpretation, much like the IRAC method you're familiar with. This particular method isn't the only available approach, but it provides a structured framework that you can use in your analysis. We'll examine how the courts have actually applied and interpreted NZBORA through case law, and consider whether remedies are available under NZBORA for inconsistency or where there's an unjustified inconsistency with rights and freedoms.
+
+    The Key Operative Sections
+
+    Before we examine the application method, let's refresh our understanding of NZBORA's most important operative sections - the ones you'll encounter most frequently in practice.
+
+    Section 4 deals with other enactments not being affected. This section essentially subordinates NZBORA to every other piece of legislation. It states that courts cannot apply NZBORA over and above any other legislation where there's a clear inconsistency. Parliament's intention in other statutes must ultimately prevail.
+
+    Section 5 addresses justified limitations. This section recognises that there are circumstances where Parliament can legitimately limit a fundamental right or freedom, but that limitation must be demonstrably justified in a free and democratic society. This brings us back to that balancing approach we discussed in our previous module. The limitation needs to be proportionate to the objective, and the way the legislation limits the fundamental freedom must be proportionate to what is being limited and how it's being limited.
+
+    Section 6 states that interpretation consistent with the Bill of Rights is to be preferred. Parliament has given this direction to the courts, saying that if there are multiple tenable interpretations of any provision, they should use the one that's most consistent with the rights or freedoms contained within NZBORA.
+
+    However, this creates a potential tension. Section 4 states that if there's a very clear inconsistency, Parliament's intention must be given effect to. The interplay between sections 4, 5, and 6 can be quite complex to navigate. Recognising this challenge, the courts have developed different approaches to applying these sections together.
+
+    The Moonen Case: A Practical Application
+
+    Let's examine how these principles work in practice through the case of Moonen v Film and Literature Board of Review. This case demonstrates the step-by-step approach courts have developed for applying NZBORA.
+
+    The Film and Literature Board of Review is a statutory body - it's a creature of legislation, created by statute and having delegated authority from Parliament. You'll recall from our earlier discussions that legislation can delegate authority and create statutory bodies with specific rights and powers conferred by statute. This particular board is responsible for reviewing every piece of film and literature that is to be sold, premiered, or viewed in New Zealand, based on factors set out in the Films, Videos, and Publications Classification Act 1993.
+
+    The board essentially provides the ratings you see - whether it's for general audience, restricted 16, R18, and so on. If material doesn't meet the requirements or contravenes the legislation's provisions, the board can ban it from release in New Zealand. Everything centres on whether material is deemed "objectionable" under the Act - this is the main purpose and central concept of the legislation.
+
+    Moonen was the author of a book that, when moves were made to have it sold in New Zealand, came to the board's attention. The book was a piece of fiction, but the content dealt with relationships between older men and underage boys - it depicted sexual relationships or activity between young men who were underage and also cross-generational relationships between older men and underage boys. The board had to consider this under section 3(2)(a) of the Act, which states that publications shall be deemed objectionable for the purposes of this Act if the publication "promotes or supports or tends to promote or support... the exploitation of children or young persons or both for sexual purposes."
+
+    Your initial reaction might well be that this material is objectionable. However, the situation becomes more complex because the Board of Review is a public body with statutory authority. As it uses authority derived from the Crown, it's subject to NZBORA under section 3 - remember that we discussed in our previous module how any decision or act made by the Crown or an organ of the Crown or Parliament is subject to NZBORA. The Human Rights Act is separate and relates to private individuals and private organisations. Because this is a statutory board using authority derived from the Crown, it is subject to NZBORA. This means that if any decision by this board fundamentally limits a right or freedom, that decision can be taken to court for judicial review.
+
+    Moonen pursued this path because there was a clear limitation on freedom of expression. Despite what might be our original gut reaction to the book's content, there's a clear right within NZBORA that allows us to express ourselves how we wish. This meant the case required an assessment of whether the limitation was justifiable under section 5.
+
+    The Court's Analytical Approach
+
+    The first two courts found that the Board of Review was correct in determining the book was objectionable and should not be publicly available in New Zealand. However, when the case reached the higher court, the justices took a different approach, focusing more carefully on the fundamental right being limited and examining the purpose of NZBORA and its three operative sections.
+
+    Tipping J explained the court's reasoning: "Everyone has the right to freedom of expression, including the freedom to seek, receive and impart information. This right is as wide as human thought and imagination. Censorship of publication to any extent acts as a pro-tanto abrogation of the right to freedom of expression. The rationale for such abrogation is that other values are seen as predominating over freedom of expression. Nevertheless, the extent of the pro-tanto abrogation brought about by censorship legislation must in terms of section 5 Bill of Rights constitute only such reasonable limitation on freedom of expression as can be demonstrably justified in a free and democratic society."
+
+    The court recognised that there's a fundamental freedom of expression that they're reluctant to limit unless there are competing societal values that demonstrate a need for limitation in a free and democratic society. This reflects that balancing test approach.
+
+    The court's analysis focused particularly on the interpretation of the words "promote" and "support" which are required by section 3 of the Films and Publications Classification Act. Looking at the internal context - the immediate words that surround the term "objectionable" - the court needed to determine how this concept should be applied through the lens of "promotes or supports or tends to promote or support."
+
+    Whilst the court acknowledged that the work was fiction with characters that weren't real, they made it clear that the fictional nature of a work doesn't immunise it from potentially being found objectionable. However, the legislation requires that material must actually "promote and support" sexual exploitation, or "tend to support or promote" such exploitation. The crucial question becomes whether a work of fiction can actually promote, support, or tend to promote or support exploitation for sexual purposes.
+
+    The court found that "description and depiction of a prohibited activity do not of themselves necessarily amount to promotion or support for that activity. There must be something about the way the prohibited act is described, depicted or otherwise dealt with" that crosses this threshold.
+
+    Importantly, the court didn't make a recommendation as to whether the material was objectionable. Instead, they stated that the review board had an obligation to consider NZBORA and how they were fundamentally limiting freedom of expression, guided by a NZBORA-consistent interpretation of the legislation. The case was referred back to the review board with instructions that they must engage in proper analysis of whether the work of fiction actually promotes or tends to promote or support the prohibited acts in the legislation.
+
+    The court found that the board hadn't engaged in this discussion - their decision contained no analysis of whether or how the work was objectionable by way of promoting or tending to promote or support the exploitation of young persons for sexual purposes. On re-evaluation with a more NZBORA-consistent approach, the work was ultimately still found to be objectionable and to promote or tend to support the exploitation of young persons. So you won't be finding this book on the shelves anytime soon.
+
+    The Two-Stage Analytical Method
+
+    The interesting thing about this particular case isn't just the content, but how the courts approached the legislation - specifically, how they approached what Parliament had intended by those three operative sections 4, 5, and 6, given that there's no clear instruction within the legislation about the order of analysis.
+
+    The approach this court developed provides us with a systematic method for applying NZBORA. Significantly, the court started with section 6 - they said essentially that Parliament has told us that a rights-consistent interpretation is preferred, so that becomes the starting point. Only then do they move through the other two provisions. So they approached it in the order: section 6, then section 4, then section 5. They took a very rights-focused approach to those three sections.
+
+    The court started with section 6, first determining whether there are multiple tenable meanings to the relevant provision. They had to decide by looking at section 3(2)(a) of the Classification Act whether there was another meaning that was potentially more rights-consistent - essentially one that limits the right less than other possible interpretations.
+
+    Stage One: Interpretation Analysis
+
+    If only one tenable meaning is available, then that must be adopted by virtue of section 4. Remember, section 4 subordinates NZBORA and requires that other legislation must prevail if there's an inconsistency. The court decided to look first whether there are two meanings and then move on to the analysis provided for section 5. If there are multiple tenable meanings, the court applies the less limiting definition under section 6.
+
+    Stage Two: Justification Analysis
+
+    Only after completing the interpretation analysis - and only then - does the court move to section 5 analysis. This examines whether any limitation is demonstrably justified in a free and democratic society. The court recognised that even a more rights-consistent interpretation may still potentially limit a fundamental right or freedom more than is necessary.
+
+    If there was only one tenable meaning, the court conducts a justification analysis under section 5 of that interpretation. If there are multiple meanings and one is more rights-consistent, the court still conducts a section 5 analysis of that more rights-consistent interpretation to determine whether the degree of limitation it imposes on the fundamental right or freedom is demonstrably justified.
+
+    This systematic approach ensures that courts give proper consideration to both Parliament's intention in specific legislation and the fundamental rights and freedoms protected by NZBORA. The method recognises that interpretation and justification are separate analytical stages, each requiring careful consideration of different factors and principles.
+
+    The Moonen case demonstrates how this analytical framework operates in practice, showing how courts balance competing values while maintaining respect for both parliamentary sovereignty and fundamental rights protection.
+
+    Quilter v Attorney-General (1996): The Boundaries of Judicial Interpretation
+
+    The Quilter case provides an excellent contrast to Moonen, demonstrating a more conservative judicial approach to NZBORA interpretation. This case was decided before the legislation had been changed to allow same-sex couples to get formally married.
+
+    The case involved three lesbian couples who had been declined marriage licences by the registrar. Now, the registrar has delegated authority from the Crown to make decisions on behalf of the Crown - specifically, to issue marriage licences. Because this is a public function, any potential limitation on a fundamental right or freedom can be judicially reviewed under NZBORA. Since NZBORA applies to any decision that a public official makes, and a registrar is a public official, this was squarely within NZBORA's scope.
+
+    The three lesbian couples argued that there had been discrimination under section 19 of NZBORA by the Marriage Act, and therefore by the registrar's decision. However, the Court of Appeal unanimously found that the words of the Marriage Act were unable to be interpreted in any other way than meaning a marriage is between a man and a woman.
+
+    The Internal Context Argument
+
+    What's particularly interesting about this case is the interpretive argument that was available but ultimately unsuccessful. Throughout the Marriage Act, the legislation uses gender-neutral terms. One analysis using internal aids of interpretation could have been - and I think this was indeed argued - that a more rights-consistent interpretation should recognise that because gender-neutral pronouns are used throughout the Marriage Act, the definition of marriage should be coloured by these gender-neutral concepts.
+
+    Crucially, the Marriage Act didn't actually state that marriage is between a man and a woman. In fact, marriage wasn't defined anywhere in the legislation itself. Unfortunately, this fact worked against the three couples because the courts looked beyond the immediate context of the legislation to its external context.
+
+    The Social Context Override
+
+    Tipping J, with whom most justices agreed, found that the Marriage Act 1955 recognised the traditional definition of marriage. Therefore, marriage needed no definition at the time it was drafted and passed by Parliament, and it must be interpreted in the way Parliament had intended when that legislation was passed. Based on the social context of the time the legislation was drafted and passed, there was only one available meaning or definition for the concept of marriage.
+
+    Tipping J stated that because the legislation was passed within a very strong social context - against a strong common law background and strong social tradition that marriage was exclusively heterosexual, purely between a male and a female - the presence of gender-neutral words could not outweigh this context to support a rights-consistent interpretation such as the appellants were requesting.
+
+    Essentially, the courts decided that the strength of the traditional definition of marriage and the social context within which it was placed into the legislation in 1955 meant that the internal context of the legislation could not be used to find a more rights-consistent interpretation.
+
+    Judicial Restraint and the Separation of Powers
+
+    The courts in this case were quite conservative in their approach, showing considerable concern about not wanting to appear to cross the boundaries of comity - those boundaries that dictate that the judiciary interprets Parliament's intentions whilst Parliament passes laws, and that these roles ought not be performed by the other organ of government.
+
+    Tipping J stated regarding NZBORA section 6: "The Bill of Rights must be given its full effect in the necessary process of interpretation, but may not be used as a concealed legislative tool." Essentially, he was saying that because of the force of the traditional meaning of "marriage," should the judiciary interpret marriage as including all genders rather than just being between a male and a female, they would in actual fact be surpassing their role in interpretation and would be legislating from the bench - which violates the proper role of the judiciary.
+
+    A Changing Judicial Landscape
+
+    The courts today are much more willing to find rights-consistent interpretations. We've moved on from this very conservative era, and this represents an important response to shifts in social values. Should this case be argued today, the courts would likely take a completely different approach in finding a more rights-consistent interpretation of the definition of marriage.
+
+    The important thing to remember here is this concept of the role of the courts versus the role of the legislature. The courts cannot, in their interpretation of a word, concept, or phrase within legislation, interpret it in a way that is so fundamentally divorced from Parliament's intention as to change its fundamental meaning to the point where they are legislating anew. Sometimes there's quite a fine line between creating a completely new interpretation of a provision within legislation and interpreting it within the confines - the tenable flex - of the words provided by Parliament. This essentially comes down to your arguments when you approach these types of issues.
+
+    Hansen: Presumptions and the Burden of Proof
+
+    Hansen represents a fundamental case in the development of approaches to applying NZBORA's operative mechanisms. Hansen was found in possession of more than 28 grams of cannabis and was charged not just with possession, but with possession with intent to supply.
+
+    Under section 6(6) of the Misuse of Drugs Act 1975, any person found in possession of more than 28 grams of cannabis is presumed to be in possession of the drug for the purposes of sale and supply. Sale and supply carries a much greater penalty than simple possession of cannabis.
+
+    This statutory presumption creates a significant legal challenge because it essentially flips the evidentiary burden that a defendant has to prove. Normally - and this is one of the fundamentals of the rule of law that has also been incorporated into NZBORA - a defendant is innocent until proven guilty. This presumption changes that fundamental principle.
+
+    The Reversal of the Burden of Proof
+
+    The presumption essentially limits that presumption of innocence until proven guilty in a court of law by saying that if you are found in possession of more than a certain amount of a particular drug, then we already assume that you had intention to supply that. Now it is up to you as the defendant to prove otherwise, whereas normally, it is up to the Crown to prove the offence that they are trying to charge you with.
+
+    To illustrate this: normally, if this wasn't limiting a fundamental right or freedom, it would require the prosecution - if I was in possession of more than 28 grams of cannabis - to argue and make a case that I also had that intention to supply it. So it wasn't just the act of me possessing more than 28 grams; they also have to prove that I had intention. This presumption flips that, and it essentially states that you are guilty purely by way of the act of having more than 28 grams, and that I then have to prove that I didn't have intention.
+
+    Obviously, this is a fundamental limit on the right to be presumed innocent until found guilty in a court of law, which is enshrined within NZBORA section 25(c) - the right to be presumed innocent until proven guilty.
+
+    The Hansen case had to deal with that fundamental conundrum of how we approach the three provisions within NZBORA. Do we start with section 6, or do we start with Parliament's intention? Remember how the Moonen case started with section 6, and it didn't enter into that analysis of whether or not it's justifiable until the very last step. The court had already decided, under section 6, that there was a more rights-consistent tenable meaning, and only then did they move to a discussion as to whether or not that was justifiable.
+
+    The Hansen case put up by Tipping J approaches it in a completely different way. They started with section 5 - the analysis of whether or not it is demonstrably justified. If it is demonstrably justified, then we refer to section 4 and that justified limitation stands. Should it be found to be unjustified, then we move to section 6, and we see if we can find a more rights-tenable interpretation.
+
+    Ever since this case, a lot of NZBORA cases are argued using what's now called the Hansen Test, and it has become one of the more dominant methodologies for approaching the conundrum of how to approach sections 4, 5, and 6. The point is that the legislation doesn't tell us how to approach it - it's up to the courts and the arguments to ascertain how to approach those three provisions. Since this case, since the Hansen Test, most arguments have followed the approach of section 5, section 6, and then section 4.
+
+    The Five-Step Hansen Methodology
+
+    Essentially, what Hansen does - or what Tipping J does - is set out a step-by-step methodology for approaching any inconsistency with NZBORA:
+
+    Step 1: Ascertain Parliament's Intended Meaning
+
+    Looking at the text, looking at all that context. Looking back at Moonen, we are trying to ascertain what Parliament is trying to do with this piece of legislation. In Moonen, it was based on this concept of "objectionable" - they're trying to protect society and reflect the values of society against any adverse sort of depiction. In Hansen, it's about creating a presumption to assist prosecution of drug supply offences.
+
+    Step 2: Ascertain Whether That Meaning is Apparently Inconsistent
+
+    Asking ourselves whether or not that reading conflicts or raises any issue with any fundamental right or freedom within NZBORA. If it does touch upon a fundamental right or freedom - obviously in Moonen, it touched upon freedom of expression; in Hansen, it touches upon the presumption of innocence and the right to be found guilty only after proper proof - then there is a clear inconsistency with NZBORA.
+
+    Step 3: Assess Whether the Inconsistency is Nevertheless Justified
+
+    If that apparent inconsistency is found at step 2, ascertain whether that inconsistency is nevertheless justified in terms of section 5. This is when the court will enter into that analysis as to whether it has been demonstrably justified in a free and democratic society. Whether the approach to limiting that right, or the extent of that limit, is proportionate to the stated policy objective of the legislation - that is, Parliament's intention in limiting that particular fundamental right or freedom. You need to balance up whether the limit is justified or unjustified in a free and democratic society.
+
+    Step 4: If the Inconsistency is Justified
+
+    If the inconsistency is a justified limit and you have made that argument successfully, the apparent inconsistency at step 2 is legitimised and Parliament's intended meaning prevails. Quite often that is where we stop. However, I would suggest that if you are confronted with this particular issue and you get to step 4 and you have justified that limit, I wouldn't stop there. You can still find that it is justified, but I would also continue through the other steps to argue - should the courts find it to be unjustified, then we would move on to step 5.
+
+    Step 5: If Parliament's Intended Meaning Represents an Unjustified Limit
+
+    If Parliament's intended meaning represents an unjustified limit under section 5, the court must examine the words under section 6. Only now, after that section 5 analysis, do we move to Parliament's directive to the courts to try and find a rights-consistent interpretation - a possible meaning that is consistent or less inconsistent with the relevant right or freedom.
+
+    If we can find a more rights-consistent interpretation, that meaning must be adopted. However, there may be the case that the words just are unable to provide a more rights-consistent meaning. The words themselves and the internal context are insufficient - they are unable to provide any tenable flex in order to allow us to find an appropriate more rights-consistent definition.
+
+    Then we need to move back to section 4, which mandates essentially that Parliament's intention prevails and that inconsistent interpretation must also prevail. So even if we have found that it is unjustified at step 3, if we are still unable to find another interpretation - if there is only one tenable interpretation of the provision - then that unjustified inconsistency will still prevail.
+
+    When Courts Must Apply Unjustified Limitations
+
+    We have this situation where the courts are saying that a limitation is not a fair limit on a fundamental freedom - it is not justified in a free and democratic society. However, Parliament is supreme, they are sovereign, they can legislate for whatever they want, and we have to give effect to that meaning. We are unable to find another interpretation of this provision, but we will also state that it is an unjustified application.
+
+    Then unfortunately, traditionally, it was up to the individual or society to take that to Parliament and say, "Hey look, this legislation - you may not have realised it when you passed this legislation, but it actually affects this fundamental right or freedom in this way. It is unjustifiable, what will you do about it?" It would then be up to Parliament to pass another piece of legislation that essentially amends and fixes or rectifies that unjustified limit. But before that happens, the court must apply legislation as Parliament intended.
+
+    Remedies Under NZBORA: Declarations of Inconsistency
+
+    This brings us to the big question: are there any remedies under NZBORA? And if there are no remedies under NZBORA, what is the point of NZBORA if the courts are required to give effect to an unjustified limit?
+
+    The Historical Position
+
+    Originally, up until 2022, NZBORA was silent on the question of remedies. Simpson v Attorney-General (the Baigent case) stated that the fact that the legislation is silent on the notion of remedies is probably not of much consequence. Attorney General v Taylor - a New Zealand Supreme Court case - developed upon that. They essentially said that the higher courts (the High Court and above, or the Court of Appeal and above) have an inherent jurisdiction to declare legislation and make what is called a "declaration of inconsistency," which is in effect a form of remedy.
+
+    The Declaration of Inconsistency
+
+    Regardless of the fact that the legislation in NZBORA doesn't expressly state that a court has every remedy, the inherent jurisdiction of the court - what is available in common law to the higher courts - is a declaration, and a declaration of inconsistency. This essentially says to Parliament that whilst we are maintaining our role in interpreting, we have this inherent right to tell you - not to demand that you change the law, and not to legislate for you - but to tell you that there is an unjustified limitation and make a declaration to that effect.
+
+    Now that declaration doesn't have any practical effect by way of forcing Parliament to make a change - it doesn't automatically change legislation - but it does declare to Parliament that the courts have found it to be wanting.
+
+    International Law Implications
+
+    There would be implications of a declaration under the Optional Protocol to the ICCPR. Optional protocols essentially are sub-agreements that nations enter into in international law that develop upon an original treaty or a convention. This optional protocol creates further remedies at international law for those countries that ratify it - that state themselves to be bound by that extra agreement.
+
+    Under the Optional Protocol, a declaration would be of value, because what the Optional Protocol does is create an avenue for remedies at international law for any unjustified limit on an individual human right. Any right that is limited under the ICCPR and therefore under NZBORA - should we not find an effective remedy within our domestic courts and there is still a gross and unjustified limitation on our right - we can then take that to international arbitration. We can say that because we have, as a country, agreed that our state, if taken to these particular courts of international law, we are bound by those decisions.
+
+    The declaration of inconsistency would show that we have exhausted the avenues - our internal courts have found it to be inconsistent with these fundamental rights and freedoms, it has not been justified, and therefore that adds to our evidence in international law. It would also be of assistance to Parliament when lobbied to make change for that particular legislation.
+
+    Recent Legislative Changes
+
+    In 2022, NZBORA was amended to include sections 7A and 7B, which provide a comprehensive framework for handling declarations of inconsistency. These sections establish clear procedural requirements that create accountability mechanisms between the judiciary and Parliament.
+
+    The Parliamentary Notification Process
+
+    Under this new framework, when a court makes a declaration of inconsistency, that declaration must be taken to Parliament. The Attorney-General has a statutory obligation to notify Parliament within a specified timeframe of that decision - essentially informing Parliament that there has been a declaration of inconsistency regarding particular legislation.
+
+    But the process doesn't stop there. The responsible minister for that piece of legislation - the minister whose portfolio includes responsibility for the Act in question - must then respond to Parliament. They are required to report to Parliament on the government's response to that declaration of inconsistency.
+
+    Government Response Options
+
+    This creates an interesting dynamic because it doesn't necessarily mean that Parliament is required to make a change to that legislation. The government has essentially two paths available to them:
+
+    First, they can justify the limitation and make an argument that it is justified in a free and democratic society. Though I have to say, this would be quite difficult to do convincingly if the courts have just found that it is not justified. It would require the government to present compelling arguments that weren't considered by the court, or to argue that different policy considerations should prevail.
+
+    Second, they must respond as to how they are going to make the legislation more rights-consistent. This might involve proposing amendments to reduce the limitation on fundamental rights, or developing alternative approaches that achieve the same policy objectives with less impact on protected freedoms.
+
+    This represents a significant development in the remedial framework available under NZBORA, moving beyond the previous silence on remedies to create a structured dialogue between the judiciary and Parliament about rights-inconsistent legislation.
+
+    That brings us to the end of our examination of the New Zealand Bill of Rights Act and its application to statutory interpretation. We've covered the historical development, the key operative sections, the various analytical approaches developed by the courts, and the remedial mechanisms available when rights-inconsistent legislation is identified.
+
+    The evolution from the original silence on remedies to the current framework with declarations of inconsistency and mandatory parliamentary responses shows how NZBORA continues to develop as a living instrument for protecting fundamental rights and freedoms. The interplay between sections 4, 5, and 6 - whether approached through the Moonen methodology starting with section 6, or the Hansen five-step test beginning with section 5 - demonstrates the complexity and sophistication of rights-based statutory interpretation.
+
+    Student Exercise: Applying the Hansen Test
+
+    Now that you've learned about the different approaches to applying NZBORA, let's put your understanding to the test with a practical scenario.
+
+    Scenario:
+
+    The Serious Crime Prevention Act (fictional) contains section 15, which states: "Any person found in possession of more than $10,000 in cash without reasonable explanation shall be presumed to have obtained such money through proceeds of crime." This creates a reverse onus - the defendant must prove the money was obtained legally, rather than the prosecution proving it was obtained illegally.
+
+    Sarah is found with $12,000 in cash during a routine traffic stop. She claims it's her life savings that she keeps at home because she doesn't trust banks. Under section 15, she's presumed to have obtained the money through criminal activity and must prove otherwise.
+
+    Your Task:
+
+    Apply the five-step Hansen methodology to analyse whether this provision is consistent with NZBORA. Consider particularly section 25(c) of NZBORA (the right to be presumed innocent until proven guilty).
+
+    Work through each step:
+
+    What is Parliament's intended meaning of section 15?
+
+    Is this apparently inconsistent with NZBORA?
+
+    If inconsistent, is it nevertheless justified under section 5?
+
+    What happens if you find it's justified?
+
+    What happens if you find it's unjustified?
+
+    Answer and Explanation:
+
+    Step 1: Parliament's Intended Meaning
+
+    Parliament intends to create a presumption that large amounts of unexplained cash are proceeds of crime. This shifts the burden of proof to defendants to explain the legitimate source of their money, making it easier for prosecution to secure convictions in serious crime cases.
+
+    Step 2: Apparent Inconsistency
+
+    Yes, this is apparently inconsistent with section 25(c) of NZBORA - the right to be presumed innocent until proven guilty. The provision reverses the usual burden of proof, requiring Sarah to prove her innocence rather than the Crown proving her guilt.
+
+    Step 3: Justified Under Section 5?
+
+    This requires balancing analysis. Arguments for justification might include: serious crime is difficult to prosecute without such provisions; large unexplained cash holdings are inherently suspicious; the defendant is better placed to explain the source. Arguments against might include: this fundamentally undermines the presumption of innocence; people may legitimately distrust banks; the threshold of $10,000 may be too low.
+
+    Step 4: If Justified
+
+    If the court finds the limitation is demonstrably justified in a free and democratic society, then Parliament's intended meaning prevails despite the rights limitation. The provision would be applied as written.
+
+    Step 5: If Unjustified
+
+    If the limitation is found unjustified, the court must examine whether section 15 can be interpreted in a more rights-consistent way under section 6. Perhaps "reasonable explanation" could be interpreted more generously, or the presumption could be treated as rebuttable with a lower standard of proof. If no more rights-consistent interpretation is available, section 4 requires the court to apply Parliament's intention despite finding it unjustified - though they could make a declaration of inconsistency.
+
+    This exercise demonstrates how the Hansen test provides a structured approach to complex rights-balancing issues, requiring careful analysis at each step rather than intuitive responses.
+
+    As we move forward in our studies, we'll be examining international law in a criminal justice context. Understanding these principles will serve you well as you encounter rights-based arguments throughout your legal studies and practice.
+
+    Remember that NZBORA represents a practical tool that shapes how legislation is interpreted and applied every day in New Zealand courts. The cases we've examined show how courts balance respect for parliamentary sovereignty with protection of fundamental rights, and how this balance continues to evolve as our understanding of rights protection develops.
+
+
+
+    In-Confidence
+
+    In-Confidence
+
+
+
+    In-Confidence
+
+    In-Confidence
+
+
+
+    In-Confidence
+
+    In-Confidence

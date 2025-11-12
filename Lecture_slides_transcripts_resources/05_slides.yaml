@@ -1,0 +1,233 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L5 Slides.pptx
+extracted_title: Introduction to Case Analysis
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - Introduction to Case Analysis
+  - Quiz No. 1 (6-7 March)
+  - 'Overview of Part 2: Case Analysis'
+  - 'Part 2: Case Analysis Tutorials'
+  - 'Part 2: Case Analysis Assessment'
+  - 'Learning Outcomes for Part 2: Case Analysis'
+  - Today’s lecture
+  - What is a case?
+  - How you will see it – the “case” of Pora v R
+  - 'Another example: R v Bain'
+  - 'Another example: BridgeCorp defendants'
+  - 'Another example: R v “K”'
+  - Why study case analysis?
+  - The Doctrine of Precedent
+  - Case law and legal reasoning
+  - Two primary sources of criminal law
+  - What do statutes cover in criminal law?
+  - Next Class
+  - Introduction to Case Analysis
+content_blocks:
+- type: heading
+  level: 2
+  text: Introduction to Case Analysis
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 3, Lecture 1
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Quiz No. 1 (6-7 March)
+- type: paragraph
+  text: 'All material (lectures plus readings) from “Part 1” of the course are assessable in the quiz
+
+    Academic Dishonesty
+
+    Quiz Timeframes:
+
+    Opens Wednesday 06 March at 0900 hours
+
+    Close Thursday 07 March at 1700 hours.
+
+    Once you start the quiz you will have 30 minutes to finish it
+
+    Won’t be answering substantive questions during quiz window
+
+    Contact IT if experiencing technical difficulties, not me/Liam'
+- type: heading
+  level: 2
+  text: 'Overview of Part 2: Case Analysis'
+- type: paragraph
+  text: "Week 3 – Intro to case analysis and the “anatomy” of a case\t        \nWeek 4 – the structure of a case and analysing a case\nWeek 5 – the doctrine of precedent and legal reasoning\nWeek 6 – legal reasoning (cont’d), run through previous test and recap"
+- type: heading
+  level: 2
+  text: 'Part 2: Case Analysis Tutorials'
+- type: paragraph
+  text: '2 tutorials on case analysis:
+
+    Week 4 – introduction, anatomy of a case and structure of a case
+
+    Week 6 – as above, plus the doctrine of precedent and legal reasoning'
+- type: heading
+  level: 2
+  text: 'Part 2: Case Analysis Assessment'
+- type: paragraph
+  text: 'Evening Test (1h 45 min) on Case Analysis
+
+    On Tuesday 23 April (week 7) from 1900-2045
+
+    40% of total course grade
+
+    In-person
+
+    Restricted book (1 x double-sided A4 page)
+
+    Covers the 4 weeks of case analysis lectures /readings (weeks 2-6) and the two tutorials
+
+    Further details/instructions closer to the time'
+- type: heading
+  level: 2
+  text: 'Learning Outcomes for Part 2: Case Analysis'
+- type: paragraph
+  text: 'Understand the importance of cases in Aotearoa New Zealand’s legal system
+
+    Identify the formal aspects of a case (who it was between, what Court it was in, etc)
+
+    Read a case and identify its substantive aspects (facts, issue, rule, application and conclusion)
+
+    Understand how lawyers and judges analyse cases
+
+    Identify how earlier authorities have been treated in a case, by reference to the doctrine of precedent and using the appropriate terminology (followed, distinguished, etc)
+
+    Be able to reason by analogy to apply a case to another fact scenario'
+- type: heading
+  level: 2
+  text: Today’s lecture
+- type: paragraph
+  text: 'Introduction to what a case looks like
+
+    Role of case law (and statute) in Criminal Law generally'
+- type: heading
+  level: 2
+  text: What is a case?
+- type: paragraph
+  text: "In criminal law, the prosecutor (eg the Police) files charges in Court against a defendant\nA “case” is a decision of one or more judges (often called “the Court”) to determine a matter related to the charges\nPre-trial – eg whether evidence should be admitted (heard) at the trial?\nTrial – eg is the defendant guilty or not guilty?\nPost-trial – eg (if guilty) what sentence should be imposed? \nA case can be at “first instance” or on appeal\nLawyers/judges/students usually focus on appeals as generally more reasoned, a higher court in the hierarchy"
+- type: heading
+  level: 2
+  text: How you will see it – the “case” of Pora v R
+- type: images
+  items:
+  - description: Content Placeholder 24
+    filename: image.emf
+  - description: Picture 5
+    filename: image.emf
+- type: heading
+  level: 2
+  text: 'Another example: R v Bain'
+- type: paragraph
+  text: 'Source: https://www.noted.co.nz/archive/archive-listener-nz-2007/meltdown-death-of-a-family'
+- type: images
+  items:
+  - description: Content Placeholder 5
+    filename: image.emf
+  - description: Picture 6
+    filename: image.jpg
+- type: heading
+  level: 2
+  text: 'Another example: BridgeCorp defendants'
+- type: paragraph
+  text: 'Source: https://www.nbr.co.nz/article/judgment-day-bridgecorp-directors-gb-115897'
+- type: images
+  items:
+  - description: Content Placeholder 3
+    filename: image.emf
+  - description: Picture 5
+    filename: image.jpg
+- type: heading
+  level: 2
+  text: 'Another example: R v “K”'
+- type: images
+  items:
+  - description: Content Placeholder 5
+    filename: image.emf
+- type: heading
+  level: 2
+  text: Why study case analysis?
+- type: paragraph
+  text: 'We have what is known as a “common law” system
+
+    An important feature of common law systems is that there is both judicial (cases) and legislative (statute) law-making (plus other sources of law)
+
+    In terms of judicial law-making:
+
+    parties bring disputes to court and argue them in an adversarial manner
+
+    Judges decide cases specifically between the parties, and in doing so declare more generally what the law is
+
+    Quote from Scragg at 2.1: Decisions of the court “are not illustrations of the law, they are the law.”'
+- type: heading
+  level: 2
+  text: The Doctrine of Precedent
+- type: paragraph
+  text: 'The doctrine of precedent dictates that, where a lower court is faced with a similar situation (ie similar facts, similar issues) to one previously encountered by a higher court, the lower court is bound to follow what the higher court has said about the law and decide the case in the same way
+
+    Other courts (at the same level or higher) are not bound, but they may find the principle of law persuasive (ie helpful)'
+- type: heading
+  level: 2
+  text: Case law and legal reasoning
+- type: paragraph
+  text: 'Lawyers/judges/students reason by analogy to determine whether a subsequent case is similar (or different) to the precedent case and so should have the same (or different) outcome
+
+    More on both the doctrine of precedent and legal reasoning in later lectures in Part 2'
+- type: heading
+  level: 2
+  text: Two primary sources of criminal law
+- type: paragraph
+  text: 'Statute
+
+    Case Law'
+- type: images
+  items:
+  - description: Content Placeholder 5
+    filename: image.emf
+  - description: Picture 5
+    filename: image.emf
+- type: heading
+  level: 2
+  text: What do statutes cover in criminal law?
+- type: paragraph
+  text: 'Offences and penalties – Crimes Act 1961, Summary Offences Act 1981, Misuse of Drugs Act 1975, regulatory statutes
+
+    How prosecutions (and appeals) are run – Criminal Procedure Act 2011, Criminal Disclosure Act 2008, Evidence Act 2006
+
+    Sentencing and parole – Sentencing Act 2002, Parole Act 2002
+
+    Rights – New Zealand Bill of Rights Act 1990
+
+     In short – a lot!'
+- type: heading
+  level: 2
+  text: Next Class
+- type: paragraph
+  text: 'We will begin considering the “anatomy” of a case
+
+    Read the remainder of chapter 19 of Penk & Russell'
+- type: heading
+  level: 2
+  text: Introduction to Case Analysis
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 3, Lecture 1
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

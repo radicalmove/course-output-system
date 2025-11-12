@@ -1,0 +1,1055 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 10
+  title: "Methods of Statutory Interpretation in Criminal Law"
+  material_for_lms:
+    introduction: >-
+      Today we're building on our previous exploration of how courts interpret
+      legislation. We've traced the historical development from the narrow literal rule
+      through to broader approaches that consider Parliament's underlying purpose. The
+      purposive approach recognises that words don't exist in isolation. They're shaped
+      by their context and the broader purpose they're meant to serve - essentially
+      looking not only at the words themselves, but how those words are coloured by the
+      context and purpose around them.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Explain how the principle of legality and NZBoRA sections 4–6 constrain and direct statutory interpretation."
+      - "Differentiate literal, golden, mischief, and purposive approaches with concrete examples of when courts deploy each."
+      - "Apply section 10 of the Legislation Act 2019 using both intrinsic and extrinsic aids to interpret complex provisions."
+      - "Use NZBoRA methodologies (Moonen and Hansen) to structure rights-based statutory arguments."
+      - "Evaluate when declarations of inconsistency and other remedies become necessary, linking domestic interpretation to international instruments."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection, 150 words"
+        notes: "Post a forum summary comparing literal vs purposive outcomes in one statute you are analysing for Assessment 4."
+  module_content:
+    - topic_code: "10.1"
+      topic_title: "The Bill of Rights Act (BORA)"
+      lessons:
+        - lesson_id: "10.1.1"
+          lesson_title: "Principle of legality and clear language"
+          minutes_for_learners: 22
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: paragraph
+              text: >-
+                Before we get technical, remember where Module 9 left us: you built a
+                disciplined text–purpose–context toolkit. This lesson slows down and
+                reintroduces the principle of legality so the rest of this topic (sections
+                4–6, Moonen, Hansen) feels grounded before we dive into proportionality
+                analysis.
+            - type: subheading
+              text: "Legality and clear wording"
+            - type: paragraph
+              text: >-
+                The principle of legality also establishes that fundamental rights cannot
+                be overridden by general or ambiguous words. Because these rights are so
+                fundamental to our constitution and society's values, if parliament chooses
+                to limit a fundamental right, it cannot do so indirectly or ambiguously.
+            - type: paragraph
+              text: >-
+                Parliament must clearly state exactly what it's doing. It cannot
+                ambiguously suggest one intention while actually limiting a fundamental
+                right. This transparency is essential because society has the right to know
+                when their fundamental rights are being limited and to respond accordingly.
+            - type: paragraph
+              text: >-
+                In the absence of express language or necessary implication to the
+                contrary, courts presume that even general words were intended to be
+                subject to basic individual rights. This means when courts interpret
+                legislation that potentially limits fundamental rights and freedoms,
+                they'll interpret it in a way that gives effect to parliament's intention.
+            - type: paragraph
+              text: >-
+                Prior to 1990, New Zealand didn't have comprehensive legislative
+                recognition of human rights protections. Human rights protections within
+                our statutory framework were relatively limited. Instead, our legal system
+                relied on a common law principle called the principle of legality to
+                protect fundamental human rights.
+            - type: paragraph
+              text: >-
+                The principle of legality recognises that certain human rights are so
+                fundamental they don't need to be expressly written into legislation to
+                deserve protection. Courts used this principle to interpret statutes in
+                ways that minimised limitations on individual human rights.
+            - type: paragraph
+              text: >-
+                The principle of legality is a common law doctrine that has developed over
+                centuries within our legal system, tracing back to the development of
+                common law in Britain. The principle recognises that certain fundamental
+                rights are so essential they hold constitutional importance. Therefore,
+                parliament must meet a high threshold before it can limit these
+                fundamental freedoms.
+            - type: paragraph
+              text: >-
+                However, the principle of legality places important constraints on this
+                power. These constraints are ultimately political rather than legal.
+                There's no legislation that directly prohibits parliament from limiting
+                fundamental freedoms. Instead, the principle of legality operates
+                normatively - it's politically rather than legally driven.
+            - type: paragraph
+              text: >-
+                This principle of legality was how New Zealand protected fundamental
+                rights and freedoms until 1990, when NZBORA was enacted. Prior to this, we
+                had the principle of legality. Now we had positive law that states that we
+                need to protect these fundamental rights. The question of how we would do
+                that became relevant.
+            - type: paragraph
+              text: >-
+                Fundamental right affected: Sarah's right to freedom of expression and
+                freedom of peaceful assembly would be engaged. These are fundamental
+                rights recognised at common law and protected under the principle of
+                legality.
+            - type: paragraph
+              text: >-
+                Court interpretation: Under the principle of legality, courts would be
+                reluctant to interpret "disrupts public order" in a way that captures
+                peaceful protest. The phrase is general and ambiguous - it doesn't clearly
+                indicate Parliament intended to limit fundamental rights. Courts would
+                likely interpret this provision narrowly, perhaps applying it only to
+                conduct that involves violence, property damage, or genuine threats to
+                public safety. Simply drawing a crowd during peaceful protest would not
+                satisfy this threshold.
+            - type: paragraph
+              text: >-
+                This exercise demonstrates how the principle of legality operates as a
+                constitutional safeguard, requiring Parliament to be explicit when
+                limiting fundamental rights rather than doing so through vague or general
+                language.
+          rise_activities:
+            - type: reflection_block
+              prompt: >-
+                Note one recent statute and identify whether Parliament expressly stated a
+                rights limitation or relied on implication.
+              graded: false
+            - type: accordion
+              panels:
+                - title: "Clear wording"
+                  content_source: "Use the sentence beginning 'Parliament must clearly state exactly what it's doing.'"
+                - title: "Presumption"
+                  content_source: "Use the paragraph describing courts presuming rights-consistent meanings."
+          reading:
+            label: "Optional reading"
+            citation: "Geiringer, C. (2019). 'The Principle of Legality and the Bill of Rights.' Victoria University Law Review, 50, 613–642."
+            learner_instructions:
+              - "📖 Optional reading: Legality and clear statements"
+              - "Skim for discussion of clear-statement rules and implications."
+              - "⏱ Approximate time: 10 minutes."
+        - lesson_id: "10.1.2"
+          lesson_title: "Sections 4–6 and proportionality"
+          minutes_for_learners: 24
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Sections 4–6 essentials"
+            - type: paragraph
+              text: >-
+                Section 4 is titled "other enactments are not affected" and it essentially
+                subordinates NZBoRA to every other piece of legislation. This section
+                states that no court shall hold any provision of any enactment to be
+                "impliedly repealed or revoked or to be in any way invalid or ineffective"
+                purely because it's inconsistent with NZBoRA.
+            - type: paragraph
+              text: >-
+                Section 5 provides the key to NZBoRA's practical operation. It states that
+                "subject to section 4" (remember, that's the subordination provision), the
+                rights and freedoms in NZBoRA "may be subject only to such reasonable
+                limits prescribed by law as can be demonstrably justified in a free and
+                democratic society."
+            - type: paragraph
+              text: >-
+                Section 6 creates what might seem like a contradiction with section 4.
+                While section 4 says courts must give effect to all other legislation even
+                when inconsistent with NZBoRA, section 6 states that "where an enactment
+                can be given a meaning that is consistent with the rights and freedoms
+                contained in this Bill of Rights, that meaning shall be preferred to any
+                other meaning."
+            - type: paragraph
+              text: |-
+                The key requirement is that any limitation must be proportionate to the objective being pursued. Let's work through a practical example:
+
+                Imagine there's a health and safety objective for limiting assembly in Hagley Park (a public space where we have freedom of assembly rights). If there are legitimate structural safety concerns - perhaps the area isn't structurally sound or emergency services can't access it safely - the government might be justified in limiting our freedom of assembly there.
+
+                However, the limitation must be proportionate:
+
+                A disproportionate limitation might be legislation saying you can't congregate in groups of more than three in Hagley Park
+
+                A proportionate limitation might restrict assembly to groups of no more than 40 people during nighttime hours when ensuring safety becomes more difficult
+
+                The proportionality approach involves three steps:
+
+                Identify the acts - how has parliament limited a fundamental freedom or right?
+
+                Demonstrate the infringement - how do these acts infringe upon the protected right?
+
+                Consider justification - are any limits justified under section 5 as "demonstrably justified in a free and democratic society"?
+          rise_activities:
+            - type: knowledge_check
+              items:
+                - prompt: "Which section subordinates NZBoRA to other enactments?"
+                  correct_answer: "Section 4"
+                - prompt: "Which section tells courts to prefer rights-consistent meanings?"
+                  correct_answer: "Section 6"
+            - type: process_block
+              title: "Section 5 proportionality"
+              steps:
+                - "Identify act limiting the right"
+                - "Show how the right is infringed"
+                - "Assess justification"
+          reading:
+            label: "Required reading"
+            citation: "Butler, A. & Butler, P. (2015). The New Zealand Bill of Rights Act: A Commentary (2nd ed.). LexisNexis."
+            learner_instructions:
+              - "📖 Required reading: Sections 4–6 and proportionality"
+              - "Skim sections outlining 4–6 and proportionality."
+              - "⏱ Approximate time: 15 minutes."
+        - lesson_id: "10.1.5"
+          lesson_title: "NZBoRA proportionality padlet (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Deliverable: Post a Padlet tile applying sections 4–6 to a current news story; cite at least one section explicitly."
+            - "Peer interaction: Reply once suggesting one piece of evidence or context that would strengthen a classmate’s section 5 analysis."
+            - "Completion rule: Tile + one reply (Padlet auto-completion; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Select a recent news item where a statute limits a right. Using sections 4,
+                5, and 6, write a short paragraph (80–120 words) explaining:
+                • The statutory limit (section reference). • Why the limit raises a rights
+                issue. • Whether it is demonstrably justified (section 5) and how section 6
+                could deliver a rights-consistent interpretation. Post to the Padlet board.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Example tile: “Search powers – Misuse of Drugs Act s 18: Section 4 keeps the
+                warrantless power in force. Section 5 justification turns on proportionality
+                (drug harm vs privacy). Section 6 requires the narrowest reading of ‘suspect’
+                consistent with Parliament’s intent.”
+          rise_activities:
+            - type: process_block
+              title: "Padlet steps"
+              steps:
+                - "Choose news item + statute; identify section 4/5/6 angles."
+                - "Draft 80–120 word tile citing at least one section."
+                - "Post tile and add one constructive reply (suggest evidence/context)."
+        - lesson_id: "10.1.3"
+          lesson_title: "Moonen and freedom of expression"
+          minutes_for_learners: 23
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Moonen methodology"
+            - type: paragraph
+              text: >-
+                Let's examine how these principles work in practice through the case of
+                Moonen v Film and Literature Board of Review. This case demonstrates the
+                step-by-step approach courts have developed for applying NZBORA.
+            - type: paragraph
+              text: >-
+                The Film and Literature Board of Review is a statutory body - it's a
+                creature of legislation, created by statute and having delegated authority
+                from Parliament. As it uses authority derived from the Crown, it's subject
+                to NZBORA under section 3 - remember that we discussed in our previous
+                module how any decision or act made by the Crown or an organ of the Crown
+                or Parliament is subject to NZBORA. The Human Rights Act is separate and
+                relates to private individuals and private organisations. Because this is a
+                statutory board using authority derived from the Crown, it is subject to
+                NZBORA.
+            - type: paragraph
+              text: >-
+                Moonen pursued this path because there was a clear limitation on freedom of
+                expression. Despite what might be our original gut reaction to the book's
+                content, there's a clear right within NZBORA that allows us to express
+                ourselves how we wish. This meant the case required an assessment of
+                whether the limitation was justifiable under section 5.
+            - type: paragraph
+              text: >-
+                Tipping J explained the court's reasoning: "Everyone has the right to
+                freedom of expression, including the freedom to seek, receive and impart
+                information. This right is as wide as human thought and imagination.
+                Censorship of publication to any extent acts as a pro-tanto abrogation of
+                the right to freedom of expression. The rationale for such abrogation is
+                that other values are seen as predominating over freedom of expression.
+                Nevertheless, the extent of the pro-tanto abrogation brought about by
+                censorship legislation must in terms of section 5 Bill of Rights constitute
+                only such reasonable limitation on freedom of expression as can be
+                demonstrably justified in a free and democratic society."
+          rise_activities:
+            - type: reflection_block
+              prompt: "Summarise how Moonen applies sections 5 and 6 to the term 'objectionable'."
+              graded: false
+            - type: matching_activity
+              pairs:
+                - term: "Freedom of expression"
+                  phrase: "Right as wide as human thought and imagination"
+                - term: "Objectionable"
+                  phrase: "Promotes or supports exploitation"
+        - lesson_id: "10.1.4"
+          lesson_title: "Quilter v Attorney‑General: boundaries of interpretation"
+          minutes_for_learners: 18
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Quilter and section 6"
+            - type: paragraph
+              text: >-
+                What's particularly interesting about this case is the interpretive argument that was available but ultimately unsuccessful. Throughout the Marriage Act, the legislation uses gender-neutral terms. One analysis using internal aids of interpretation could have been - and I think this was indeed argued - that a more rights-consistent interpretation should recognise that because gender-neutral pronouns are used throughout the Marriage Act, the definition of marriage should be coloured by these gender-neutral concepts.
+            - type: paragraph
+              text: >-
+                Crucially, the Marriage Act didn't actually state that marriage is between a man and a woman. In fact, marriage wasn't defined anywhere in the legislation itself. Unfortunately, this fact worked against the three couples because the courts looked beyond the immediate context of the legislation to its external context.
+            - type: paragraph
+              text: >-
+                Tipping J, with whom most justices agreed, found that the Marriage Act 1955 recognised the traditional definition of marriage. Therefore, marriage needed no definition at the time it was drafted and passed by Parliament, and it must be interpreted in the way Parliament had intended when that legislation was passed. Based on the social context of the time the legislation was drafted and passed, there was only one available meaning or definition for the concept of marriage.
+            - type: paragraph
+              text: >-
+                Tipping J stated that because the legislation was passed within a very strong social context - against a strong common law background and strong social tradition that marriage was exclusively heterosexual, purely between a male and a female - the presence of gender-neutral words could not outweigh this context to support a rights-consistent interpretation such as the appellants were requesting.
+            - type: paragraph
+              text: >-
+                Essentially, the courts decided that the strength of the traditional definition of marriage and the social context within which it was placed into the legislation in 1955 meant that the internal context of the legislation could not be used to find a more rights-consistent interpretation.
+            - type: paragraph
+              text: >-
+                The courts in this case were quite conservative in their approach, showing considerable concern about not wanting to appear to cross the boundaries of comity - those boundaries that dictate that the judiciary interprets Parliament's intentions whilst Parliament passes laws, and that these roles ought not be performed by the other organ of government.
+            - type: paragraph
+              text: >-
+                Tipping J stated regarding NZBORA section 6: "The Bill of Rights must be given its full effect in the necessary process of interpretation, but may not be used as a concealed legislative tool." Essentially, he was saying that because of the force of the traditional meaning of "marriage," should the judiciary interpret marriage as including all genders rather than just being between a male and a female, they would in actual fact be surpassing their role in interpretation and would be legislating from the bench - which violates the proper role of the judiciary.
+            - type: paragraph
+              text: >-
+                The courts today are much more willing to find rights-consistent interpretations. We've moved on from this very conservative era, and this represents an important response to shifts in social values. Should this case be argued today, the courts would likely take a completely different approach in finding a more rights-consistent interpretation of the definition of marriage.
+          rise_activities:
+            - type: reflection_block
+              prompt: >-
+                Where is the line between interpretation and legislation from the bench? Using the paragraphs above, write two sentences on how internal context and social context can pull in different directions.
+              graded: false
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Encourage storing Moonen quote for exam revision"
+        heading: "Summary"
+      key_takeaways:
+        - "Legality requires clear words to limit rights."
+        - "Sections 4–6 set subordination, justification, and preference."
+        - "Moonen frames freedom of expression within section 5."
+      summary_text: >-
+        This topic positioned NZBoRA as an interpretive compass. Learners reviewed the
+        principle of legality, worked through sections 4–6, and used Moonen and Quilter
+        to see both the potential and the limits of rights‑consistent readings while
+        preserving comity and Parliament’s role.
+
+    - topic_code: "10.2"
+      topic_title: "Historical approaches to statutory interpretation"
+      lessons:
+        - lesson_id: "10.2.1"
+          lesson_title: "Literal, golden, and mischief rules"
+          minutes_for_learners: 28
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Historical rules"
+            - type: paragraph
+              text: >-
+                The literal approach rose to prominence in the 19th and early 20th
+                centuries, and its logic was appealingly straightforward: start with the
+                literal meaning of words based on their plain, ordinary, everyday meaning.
+                If Parliament chose specific words, those words should be given their
+                natural meaning.
+            - type: paragraph
+              text: >-
+                Despite its theoretical appeal, the literal approach created significant
+                practical problems that became increasingly obvious as courts tried to
+                apply it in real-world situations. The fundamental issue was that words
+                genuinely do have multiple meanings, and perfect drafting proved
+                impossible to achieve. There's often vagueness in the wording of
+                legislation, and this vagueness is actually necessary for a piece of
+                legislation to cover a broad range of situations. This necessary ambiguity
+                inevitably creates interpretive difficulties. Moreover, meanings of words
+                change over time through what linguists call semantic drift.
+            - type: paragraph
+              text: >-
+                These problems became starkly apparent in cases like Saunders v Liquidator
+                of Westport Products Limited (1982). This case involved section 199 of the
+                Companies Act 1955, which stated that "it shall be the duty of a director
+                of a company who is in any way, whether directly or indirectly interested
+                in a contract or proposed contract with the company to declare the nature
+                of his interest at a meeting of the directors of the company." The company
+                in question had only one director. Following the literal approach would
+                have required this sole director to call a formal meeting of directors -
+                essentially a meeting with himself - in order to disclose to himself
+                conflicts of interest that he already knew about. The court found that it
+                would be absurd to require a sole director to call a meeting with himself
+                to declare what he already knew.
+            - type: paragraph
+              text: >-
+                The golden rule allowed courts to depart from literal meaning, but only in
+                very specific and limited circumstances. There had to be a clear and gross
+                anomaly, absurdity, or injustice that would result from applying the
+                literal meaning of the words.
+            - type: paragraph
+              text: >-
+                Courts started realising the impact of the absurdity that could result
+                from rigid literal interpretation, and they began developing ways to
+                address the most egregious problems. Importantly, they didn't do away with
+                the literal approach entirely - in fact, the literal approach remained the
+                first step in any statutory interpretive journey. However, they developed
+                what became known as the golden rule to build upon that foundation. The
+                golden rule allowed courts to depart from literal meaning, but only where
+                a clear and gross anomaly, absurdity, or injustice would result from
+                applying the words literally, and only in a way that preserved
+                Parliament's overall intent.
+            - type: paragraph
+              text: >-
+                The mischief rule takes a different starting point - it begins with the
+                assumption that Parliament's purpose can be divined from the scheme of
+                legislation as a whole by looking at the purpose of the legislation.
+                Rather than necessarily looking at the words exactly, it asks: what was the
+                intention that can be derived from the purpose of the legislation?
+            - type: paragraph
+              text: >-
+                The mischief rule developed from the famous Heydon's Case in 1584. The
+                fundamental idea was that every piece of legislation is trying to fix or
+                obviate a known "mischief" - and mischief here is an old word for an
+                offence or wrongdoing.
+          rise_activities:
+            - type: scenario_block
+              prompt: >-
+                Provide one statutory example where the golden rule would prevent absurdity
+                without undermining Parliament's goal.
+              graded: false
+            - type: accordion
+              panels:
+                - title: "Literal"
+                  content_source: "Use the first paragraph above."
+                - title: "Golden"
+                  content_source: "Use the second paragraph above."
+                - title: "Mischief"
+                  content_source: "Use the third paragraph above."
+          reading:
+            label: "Reading"
+            citation: "Cooke, E. (2020). Statutory Interpretation: Problems and Materials. LexisNexis."
+            learner_instructions:
+              - "📖 Reading: Literal, golden, mischief rule examples"
+              - "Focus on the three historical rules and example problems."
+              - "⏱ Approximate time: 12–15 minutes."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Link to revision cards (literal/golden/mischief)"
+        heading: "Summary"
+      key_takeaways:
+        - "Literal prioritises ordinary meaning; risks absurdity."
+        - "Golden cures absurdity while preserving intent."
+        - "Mischief elevates purpose as policy thrust."
+      summary_text: >-
+        Here the class traced the historical shift from literal to golden to mischief
+        approaches. Using Saunders and similar illustrations, they saw why literalism
+        can generate absurdity and how purpose‑oriented reasoning emerged to sustain
+        Parliament’s objectives.
+
+    - topic_code: "10.3"
+      topic_title: "The contemporary purposive approach"
+      lessons:
+        - lesson_id: "10.3.1"
+          lesson_title: "Legislation Act 2019 requirements"
+          minutes_for_learners: 24
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Section 10(1)"
+            - type: paragraph
+              text: >-
+                Section 10 of this Act establishes the general principles of interpretation
+                that all courts must follow. This provision is fundamental to any
+                statutory interpretation exercise you'll encounter, so you'll need to
+                reference it whenever you're analysing how legislation should be
+                understood.
+            - type: paragraph
+              text: >-
+                Section 10(1) of the Legislation Act 2019 states that "the meaning of
+                legislation must be ascertained from its text in light of its purpose and
+                context." This statement contains a sophisticated interpretive framework
+                that guides all statutory interpretation in New Zealand.
+            - type: paragraph
+              text: >-
+                This requirement is fundamental to proper legal analysis - you can't just
+                say "this is the ordinary meaning of this piece of legislation, therefore
+                my advice is that the court would find them guilty of this offence." The
+                legislation explicitly tells us that text needs to be read in light of
+                purpose and context.
+            - type: paragraph
+              text: >-
+                The legislation doesn't restrict you to looking only at the words within
+                the statute itself. You're able to look beyond the legislation to examine
+                external context - what are sometimes called external aids. These might
+                include parliamentary debates (Hansard), legislative history, ministerial
+                press releases, related statutes, and international instruments.
+            - type: paragraph
+              text: >-
+                When you're reading a piece of legislation and looking at the broader
+                picture, you're cross-referencing both internal context (the words and
+                structure of the Act itself) and external context with purpose and text.
+                You're examining what was happening in society when this piece of
+                legislation was passed, how that aligns with parliamentary debates, and
+                whether there are any other documents that might indicate purpose.
+            - type: paragraph
+              text: >-
+                In exam scenarios you can only rely on the material provided. If you're
+                not given Hansard or social context, focus on the internal aids the
+                question gives you. State every assumption you make about purpose so the
+                marker can see your text–purpose–context reasoning at work.
+          rise_activities:
+            - type: reflection_block
+              prompt: "Explain how section 10(1) changes the order of your statutory analysis notes."
+              graded: false
+            - type: scenario_block
+              prompt: >-
+                Draft a two-sentence answer describing how you would cite section 10 in a
+                written submission.
+              graded: false
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Encourage citing section 10 in Assessment 4 scripts"
+        heading: "Summary"
+      key_takeaways:
+        - "Section 10(1) anchors modern purposive analysis."
+        - "Cross-check plain text against purpose and context."
+        - "Always document aids and structure in notes."
+      summary_text: >-
+        This topic formalised the modern method: section 10 requires meaning to be
+        drawn from text in light of purpose and context. Learners practised citing
+        10(1) explicitly and reorganising notes to reflect that structure.
+
+    - topic_code: "10.4"
+      topic_title: "Intrinsic aids to interpretation"
+      lessons:
+        - lesson_id: "10.4.1"
+          lesson_title: "Internal context"
+          minutes_for_learners: 20
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Internal aids"
+            - type: paragraph
+              text: >-
+                Internal context can be used to establish the appropriate definition of a
+                particular phrase by looking at the immediate words that surround the words
+                you're trying to interpret. This immediate context might be the specific
+                section or provision you're working with.
+            - type: paragraph
+              text: >-
+                This process of using context to understand meaning is something you
+                already do naturally in everyday conversation. Because of the broad nature
+                of the English language and the multiple meanings that any number of words
+                can have, you're constantly making assumptions about what particular words
+                mean based on the context in which they're used.
+            - type: paragraph
+              text: >-
+                When you translate that instinct into legal method, start with headings,
+                definitions, long titles, and penalty provisions. Ask what each of those
+                signals about Parliament’s focus. That is the disciplined way to show
+                that your interpretation is anchored in the statute itself before you move
+                outward to broader context.
+            - type: paragraph
+              text: >-
+                In practice, note the order you follow: heading → definition → operative
+                verbs → exceptions. Writing those steps down in your notes (and in exam
+                answers) demonstrates that you're applying the internal framework
+                systematically rather than relying on intuition.
+            - type: paragraph
+              text: >-
+                Internal context can be used to establish the appropriate definition of a
+                particular phrase by looking at the immediate words that surround the
+                words you're trying to interpret. This immediate context might be the
+                specific section or provision you're working with. Ask yourself: what is
+                this provision trying to achieve? Look at any subheadings, examine the
+                surrounding words - do they give you clues about what your target words
+                ought to mean?
+            - type: paragraph
+              text: >-
+                Start with the everyday ordinary meaning or natural meaning of the term.
+                Does this work? Does this align with the immediate statutory context? Look
+                at those internal aids - the immediate words that surround that particular
+                provision, the structure of the section itself, the subsection, then go
+                broader than that.
+            - type: paragraph
+              text: >-
+                The court's analysis focused particularly on the interpretation of the
+                words "promote" and "support" which are required by section 3 of the Films
+                and Publications Classification Act. Looking at the internal context - the
+                immediate words that surround the term "objectionable" - the court needed
+                to determine how this concept should be applied through the lens of
+                "promotes or supports or tends to promote or support."
+            - type: paragraph
+              text: >-
+                Essentially, the courts decided that the strength of the traditional
+                definition of marriage and the social context within which it was placed
+                into the legislation in 1955 meant that the internal context of the
+                legislation could not be used to find a more rights-consistent
+                interpretation. The words themselves and the internal context are
+                insufficient - they are unable to provide any tenable flex in order to
+                allow us to find an appropriate more rights-consistent definition.
+          rise_activities:
+            - type: matching_activity
+              pairs:
+                - term: "Headings"
+                  phrase: "Provide immediate clues to Parliament's focus."
+                - term: "Neighbouring clauses"
+                  phrase: "Shape the definition of disputed words."
+        - lesson_id: "10.4.2"
+          lesson_title: "Merchant Shipping Act example"
+          minutes_for_learners: 26
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Merchant Shipping Act"
+            - type: paragraph
+              text: >-
+                When we start looking at statutory interpretation, what's always our
+                starting point? That's right - we begin with the text itself, looking for
+                internal clues within the legislation that might colour our interpretation
+                of the key terms.
+            - type: paragraph
+              text: >-
+                One of the first clues is the title itself - the "Merchant Shipping Act".
+                This immediately suggests something quite specific. "Merchant" refers to
+                commerce, to ships that are transporting goods or engaged in commercial
+                activities.
+            - type: paragraph
+              text: >-
+                The interpretation section tells us that "ship includes every description
+                of vessel used in navigation". This potentially broadens the definition
+                beyond what we might traditionally think of as ships. However, we need to
+                examine how "navigation" is defined.
+            - type: paragraph
+              text: >-
+                The Act defines "navigation" as "the use of water and navigable waters as a
+                means of transportation".
+            - type: paragraph
+              text: >-
+                All of these definitions point towards something quite specific - they
+                suggest vessels where people are employed, where there are commercial
+                relationships, where registration is required for merchant shipping
+                purposes.
+            - type: paragraph
+              text: >-
+                Bringing it all together, we can argue that the purpose of this
+                legislation is to ensure safety and create criminal liability where death
+                or serious injury occurs through the operation of vessels used in
+                commercial maritime activities. The legislation appears designed to
+                regulate the commercial shipping industry and the professional
+                relationships within it, not recreational watercraft use.
+            - type: paragraph
+              text: >-
+                Conclusion: Advising Ronald — on balance, a recreational jet ski used for
+                enjoyment in a harbour is unlikely to be captured by a statute focused on
+                merchant shipping and navigation as transportation. The internal clues,
+                definitions, and commercial context point away from including a jet ski as
+                a "ship" for these purposes.
+            - type: paragraph
+              text: >-
+                The Alternative Argument — if one wished to argue the opposite, the broad
+                wording "every description of vessel used in navigation" could be pressed.
+                One could claim that any craft capable of movement on water is a "vessel"
+                and that moving from one point to another, however short, is
+                "transportation". But against the internal definitions and pervasive
+                commercial context, this reading likely fails.
+          rise_activities:
+            - type: scenario_block
+              prompt: >-
+                Write two lines explaining why a recreational jet ski falls outside the
+                Act's commercial focus.
+              graded: true
+            - type: reflection_block
+              prompt: "List the intrinsic aids you would cite first when advising Ronald."
+              graded: false
+        - lesson_id: "10.4.3"
+          lesson_title: "Interactive flowchart build (Major activity)"
+          minutes_for_learners: 30
+          notes:
+            - "Deliverable: Upload a Lucidchart/digital flowchart showing how you would deploy intrinsic aids for a statute of your choice."
+            - "Completion rule: Flowchart + 100-word explanation uploaded to Moodle (no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Pick any statute you have used in practice or study. Build a flowchart
+                that maps the order in which you would consult intrinsic aids: titles,
+                purpose clauses, definition sections, headings, neighbouring clauses, and
+                penalty provisions. Annotate each node with a one-line explanation of what
+                you would look for.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Flowchart must include at least six nodes. Label each node (e.g., “Long
+                title → signals purpose”). Conclude with a short text box explaining how
+                you would synthesise the clues into advice.
+            - type: paragraph
+              text: >-
+                Upload the flowchart (PDF/image) plus a 100-word explanation highlighting
+                one insight you gained from mapping the intrinsic aids.
+          rise_activities:
+            - type: process_block
+              title: "Submission steps"
+              steps:
+                - "Select statute + create flowchart template."
+                - "Add at least six intrinsic-aid nodes with one-line notes."
+                - "Export PDF/image and write 100-word explanation."
+                - "Upload both files to Moodle."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Encourage screenshot submissions for future revision"
+        heading: "Summary"
+      key_takeaways:
+        - "Internal clues (titles/definitions) focus meaning."
+        - "Commercial context can narrow broad terms."
+        - "Build arguments from intrinsic aids outward."
+      summary_text: >-
+        Learners applied intrinsic aids, from headings and definitions to scheme and
+        context, then argued the Merchant Shipping example to test how commercial focus
+        can narrow broad wording.
+
+    - topic_code: "10.5"
+      topic_title: "Extrinsic aids to interpretation"
+      lessons:
+        - lesson_id: "10.5.1"
+          lesson_title: "Treaties, declarations, and context"
+          minutes_for_learners: 21
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "International instruments"
+            - type: paragraph
+              text: >-
+                International instruments deserve particular attention here. Not every
+                international instrument that might influence New Zealand law has formal
+                legal force domestically. International treaties need to be translated into
+                domestic legislation before they have legal effect in New Zealand.
+            - type: paragraph
+              text: >-
+                We also have declarations, such as the UN Declaration on the Rights of
+                Indigenous Peoples. We can approve a declaration, but we don't ratify it in
+                the same way as a treaty. A declaration isn't a binding treaty - it's
+                highly influential rather than legally binding.
+            - type: paragraph
+              text: >-
+                Because declarations are persuasive rather than binding, they sit in the
+                "context" part of section 10 analysis. When a declaration aligns with the
+                values Parliament was trying to advance, it becomes a powerful reference
+                point for explaining why text should be read purposively rather than
+                literally.
+            - type: paragraph
+              text: >-
+                Remember that in exam problems you may or may not be given these external
+                aids. If you are given a declaration or treaty excerpt, cite it expressly
+                and say how it colours purpose. If you are not given one, stick to the
+                intrinsic materials and make it clear that you are working only with the
+                information provided.
+            - type: paragraph
+              text: >-
+                Examples of external context include societal values at the time the
+                legislation was passed, parliamentary debates (though these aren't always
+                readily available, particularly for older historical legislation),
+                ministerial press releases, legislative history, related statutes, and
+                international instruments. When you're reading a piece of legislation and
+                looking at the broader picture, you're cross-referencing both internal
+                context (the words and structure of the Act itself) and external context
+                with purpose and text.
+            - type: paragraph
+              text: >-
+                You're examining what was happening in society when this piece of
+                legislation was passed, how that aligns with parliamentary debates, and
+                whether there are any other documents that might indicate the purpose of
+                this particular piece of legislation. That habit makes it easier to argue
+                why a treaty or declaration lines up with the statutory purpose rather than
+                feeling like an add-on.
+            - type: paragraph
+              text: >-
+                Declarations generally don't create new law or new rights - they codify
+                and highlight existing rights. Unlike treaties, declarations aren't "hard
+                law." When states approve or adopt declarations, they're not legally
+                obligated to take further action. They're simply indicating support for the
+                principles and acknowledging that the declaration reflects their
+                understanding of international law.
+            - type: paragraph
+              text: >-
+                A treaty, by contrast, becomes binding hard law once it is translated into
+                domestic legislation. Once that treaty is ratified, there is a process
+                whereby domestic legal systems need to turn that into hard law. For us,
+                that is through legislation. A declaration isn't a treaty - it is
+                persuasive. We approve it, we adopt it, we express support for its
+                principles, but it is not hard law.
+          rise_activities:
+            - type: accordion
+              panels:
+                - title: "Treaties"
+                  content_source: "Use the first paragraph above."
+                - title: "Declarations"
+                  content_source: "Use the second paragraph above."
+            - type: reflection_block
+              prompt: >-
+                Describe when you would cite a declaration in addition to a treaty when
+                briefing counsel.
+              graded: false
+      topic_summary:
+        minutes_for_learners: 3
+        notes:
+          - "Tie to upcoming international law modules"
+        heading: "Summary"
+      key_takeaways:
+        - "Treaties bind once domestically translated."
+        - "Declarations guide; not hard law."
+        - "External aids can resolve ambiguity."
+      summary_text: >-
+        This topic contrasted binding treaties with persuasive declarations and showed
+        how international materials operate as extrinsic aids that can clarify purpose
+        when text alone is uncertain.
+
+    - topic_code: "10.6"
+      topic_title: "The Interpretation Act 1999 and general principles"
+      lessons:
+        - lesson_id: "10.6.1"
+          lesson_title: "The five-step Hansen methodology"
+          minutes_for_learners: 25
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Hansen steps"
+            - type: paragraph
+              text: >-
+                The Hansen case put up by Tipping J approaches it in a completely different
+                way. They started with section 5 - the analysis of whether or not it is
+                demonstrably justified. If it is demonstrably justified, then we refer to
+                section 4 and that justified limitation stands. Should it be found to be
+                unjustified, then we move to section 6, and we see if we can find a more
+                rights-tenable interpretation.
+            - type: paragraph
+              text: |-
+                Step 1: Ascertain Parliament's Intended Meaning
+
+                Looking at the text, looking at all that context. Looking back at Moonen, we are trying to ascertain what Parliament is trying to do with this piece of legislation. In Moonen, it was based on this concept of "objectionable" - they're trying to protect society and reflect the values of society against any adverse sort of depiction. In Hansen, it's about creating a presumption to assist prosecution of drug supply offences.
+            - type: paragraph
+              text: |-
+                Step 2: Ascertain Whether That Meaning is Apparently Inconsistent
+
+                Asking ourselves whether or not that reading conflicts or raises any issue with any fundamental right or freedom within NZBORA. If it does touch upon a fundamental right or freedom - obviously in Moonen, it touched upon freedom of expression; in Hansen, it touches upon the presumption of innocence and the right to be found guilty only after proper proof - then there is a clear inconsistency with NZBORA.
+            - type: paragraph
+              text: |-
+                Step 3: Assess Whether the Inconsistency is Nevertheless Justified
+
+                If that apparent inconsistency is found at step 2, ascertain whether that inconsistency is nevertheless justified in terms of section 5. This is when the court will enter into that analysis as to whether it has been demonstrably justified in a free and democratic society. Whether the approach to limiting that right, or the extent of that limit, is proportionate to the stated policy objective of the legislation - that is, Parliament's intention in limiting that particular fundamental right or freedom. You need to balance up whether the limit is justified or unjustified in a free and democratic society.
+            - type: paragraph
+              text: |-
+                Step 4: If the Inconsistency is Justified
+
+                If the inconsistency is a justified limit and you have made that argument successfully, the apparent inconsistency at step 2 is legitimised and Parliament's intended meaning prevails. Quite often that is where we stop. However, I would suggest that if you are confronted with this particular issue and you get to step 4 and you have justified that limit, I wouldn't stop there. You can still find that it is justified, but I would also continue through the other steps to argue - should the courts find it to be unjustified, then we would move on to step 5.
+            - type: paragraph
+              text: |-
+                Step 5: If Parliament's Intended Meaning Represents an Unjustified Limit
+
+                If Parliament's intended meaning represents an unjustified limit under section 5, the court must examine the words under section 6. Only now, after that section 5 analysis, do we move to Parliament's directive to the courts to try and find a rights-consistent interpretation.
+          rise_activities:
+            - type: process_block
+              title: "Run the Hansen test"
+              steps:
+                - "Step 1: Intended meaning"
+                - "Step 2: Apparent inconsistency"
+                - "Step 3: Section 5 justification"
+                - "Step 4: If justified"
+                - "Step 5: If unjustified"
+            - type: scenario_block
+              prompt: >-
+                Apply the Hansen steps to a reversed burden-of-proof example chosen by your
+                tutor; submit bullet answers.
+              graded: true
+        - lesson_id: "10.6.2"
+          lesson_title: "Declarations of inconsistency"
+          minutes_for_learners: 24
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Declarations framework"
+            - type: paragraph
+              text: >-
+                Originally, up until 2022, NZBORA was silent on the question of remedies.
+                Simpson v Attorney-General (the Baigent case) stated that the fact that the
+                legislation is silent on the notion of remedies is probably not of much
+                consequence.
+            - type: paragraph
+              text: >-
+                Regardless of the fact that the legislation in NZBORA doesn't expressly
+                state that a court has every remedy, the inherent jurisdiction of the court
+                - what is available in common law to the higher courts - is a declaration,
+                and a declaration of inconsistency.
+            - type: paragraph
+              text: >-
+                In 2022, NZBORA was amended to include sections 7A and 7B, which provide a
+                comprehensive framework for handling declarations of inconsistency. These
+                sections establish clear procedural requirements that create accountability
+                mechanisms between the judiciary and Parliament.
+            - type: paragraph
+              text: >-
+                Under this new framework, when a court makes a declaration of inconsistency,
+                that declaration must be taken to Parliament. The Attorney-General has a
+                statutory obligation to notify Parliament within a specified timeframe of
+                that decision.
+            - type: paragraph
+              text: >-
+                Sections 7A and 7B also require a ministerial response. The responsible
+                Minister must bring the declaration to the attention of the House and
+                indicate whether the Government intends to amend the legislation, leave it
+                unchanged, or undertake further review. That feedback loop is the key
+                accountability mechanism linking the courts and Parliament.
+            - type: paragraph
+              text: >-
+                When advising clients, emphasise that a declaration does not strike down a
+                statute. It signals that Parliament owes an answer. Your job is to explain
+                what that answer might be and how long the process could take, referencing
+                the new statutory timeframes.
+          rise_activities:
+            - type: reflection_block
+              prompt: "How would you explain the effect of a declaration to a client whose statute was upheld?"
+              graded: false
+            - type: accordion
+              panels:
+                - title: "Baigent"
+                  content_source: "Use the first paragraph above."
+                - title: "Sections 7A–7B"
+                  content_source: "Use the third paragraph above."
+        - lesson_id: "10.6.3"
+          lesson_title: "Reading strategy and exam approach"
+          minutes_for_learners: 20
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Exam approach strategy"
+            - type: paragraph
+              text: >-
+                Quite often in an exam, you'll be given additional information - you might be given Hansard debates or excerpts from Hansard debates. You might not. If you don't get more information, then the only aids you can look at, the only clues you can use, are internal ones. Work with what you've got to make your argument.
+            - type: subheading
+              text: "Reading strategy"
+            - type: paragraph
+              text: >-
+                The approach I would take in an exam:
+            - type: paragraph
+              text: >-
+                First read-through: Read through all the information available once, quickly, to get a good gist of what all the information is.
+            - type: paragraph
+              text: >-
+                Second read-through: Read through a second time, maybe get a highlighter out, and start thinking about what points or what clues you think might be relevant when it comes to articulating your answer.
+            - type: paragraph
+              text: >-
+                Issue identification: As you're reading through that second time, you'll start to get a feel for what you think the issue is.
+            - type: paragraph
+              text: >-
+                Remember that statutory interpretation carries the heaviest weighting in
+                this course. Markers want to see that you can show your working: cite the
+                section, identify the purpose clause or heading you relied on, and explain
+                any assumptions. That discipline is what lifts answers from descriptive to
+                analytical.
+        - lesson_id: "10.6.4"
+          lesson_title: "AISLA: Hansen + declaration coach (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Interactive coach: AISLA quizzes the five Hansen steps and then prompts a short justification for the section 5/6 pivot."
+            - "Completion rule: Finish all coach checkpoints (auto‑completion recorded in Moodle; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Launch AISLA and work through the five Hansen steps. For each step you’ll
+                confirm the key question, pick the correct outcome from multiple scenarios,
+                and type a one‑sentence justification. End with a short declaration prompt
+                explaining when you would seek a formal declaration.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                AISLA generates a transcript. Optional: download the summary for your notes.
+          rise_activities:
+            - type: process_block
+              title: "Coach checkpoints"
+              steps:
+                - "Review Hansen steps with AISLA."
+                - "Answer the interactive questions for each step."
+                - "Complete the declaration prompt (2–3 sentences)."
+                - "Finish session; optionally download transcript."
+        - lesson_id: "10.6.5"
+          lesson_title: "Declaration case tracker (Major activity)"
+          minutes_for_learners: 20
+          notes:
+            - "Deliverable: Upload a short reflection (120–150 words) summarising one insight from the AISLA coach plus a screenshot confirming completion."
+            - "Completion rule: Reflection + screenshot uploaded (auto‑completion; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                After finishing the AISLA coach, write 120–150 words covering: (1) a key
+                Hansen/declaration insight you gained; (2) how you would use that insight in
+                a client memo; and (3) one outstanding question. Attach a screenshot of the
+                AISLA completion screen.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Heading: “Hansen + declaration reflection”. Body: 3 sentences addressing the
+                points above. Conclude with one question for future study. Upload as a single
+                PDF/image with the screenshot appended.
+          rise_activities:
+            - type: process_block
+              title: "Submission steps"
+              steps:
+                - "Capture AISLA completion screenshot."
+                - "Draft 120–150 word reflection covering the three prompts."
+                - "Combine reflection + screenshot and upload to Moodle."
+      topic_summary:
+        minutes_for_learners: 5
+        notes:
+          - "Encourage storing chatbot transcript for revision"
+        heading: "Summary"
+      key_takeaways:
+        - "Hansen sequences section 5 → 6 → 4 analysis."
+        - "Declarations create accountability; not automatic change."
+        - "AISLA provides safe practice on complex steps."
+      summary_text: >-
+        The class integrated rights analysis using Hansen’s sequence and connected it
+        to declarations of inconsistency and legislative response. AISLA supported
+        step‑by‑step practice before written application.
+
+  module_summary: >-
+    Module 10 pushed learners beyond introductory statutory interpretation by weaving
+    NZBoRA's operative sections, historical methodologies, section 10 obligations, and
+    practical aids (intrinsic and extrinsic) into a single toolkit supported by Hansen and
+    declaration processes.
+  key_takeaways:
+    - "Clear language and proportionality sit at the heart of NZBoRA-guided statutory interpretation."
+    - "Historical approaches (literal, golden, mischief) explain why the purposive approach dominates today."
+    - "Section 10 of the Legislation Act 2019 demands text–purpose–context reasoning supported by intrinsic aids."
+    - "Extrinsic aids, including treaties and declarations, influence meaning even when not binding."
+    - "The Hansen methodology and declaration framework ensure rights issues are analysed systematically with accountability back to Parliament."
+references:
+  - "Legislation Act 2019 (NZ)."
+  - "New Zealand Bill of Rights Act 1990."
+  - "Moonen v Film and Literature Board of Review [2000] 2 NZLR 9."
+  - "Hansen v R [2007] NZSC 7."
+  - "Attorney-General v Taylor [2018] NZSC 104."

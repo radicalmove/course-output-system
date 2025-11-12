@@ -1,0 +1,336 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 5
+  title: "The doctrine of precedent and legal reasoning"
+  material_for_lms:
+    introduction: >-
+      With the structure of a case now familiar, we turn to the doctrine of precedent
+      and the language courts use to talk to each other. This module shows you how to
+      locate the binding ratio, spot obiter dicta, describe how later courts treat an
+      earlier authority, and reason by analogy when applying those principles to new
+      facts. It is the toolkit that powers your Assessment 3 case brief.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Explain the doctrine of precedent in Aotearoa New Zealand and distinguish binding from persuasive authority."
+      - "Apply Goodhart’s approach to derive a ratio decidendi from material facts and decisions."
+      - "Identify obiter dicta and describe how courts treat earlier authorities (followed, distinguished, applied, limited)."
+      - "Demonstrate legal reasoning by analogy using real cases."
+      - "Integrate precedent analysis into weekly reflections and tutorials."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection – Module 5 prompt"
+        notes: "Select a case, state the ratio, and explain whether it is binding for a hypothetical scenario."
+      - name: "Case analysis tutorial (Week 6)"
+        notes: "Bring a drafted ratio and obiter summary for the tutorial peer review."
+  module_content:
+    - topic_code: "5.1"
+      topic_title: "The doctrine of precedent"
+      lessons:
+        - lesson_id: "5.1.1"
+          lesson_title: "Precedent fundamentals"
+          minutes_for_learners: 22
+          notes:
+            - "Use the 'Doctrine of precedent' slide."
+          content_blocks:
+            - type: subheading
+              text: "Definition and hierarchy"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "The doctrine of precedent dictates..." (Suggested ~150 words.) Restate the rule, mention binding vs persuasive authority, and give a District Court example following a Court of Appeal theft decision."
+            - type: paragraph
+              text: >-
+                Add a short reminder (~90 words.) that accurate hierarchies will be expected in the Week 6 tutorial and Assessment 3, so practise naming which level binds your analysis each time you cite a case.
+          reading:
+            citation: "Penk & Russell (2020), Chapter 17."
+            learner_instructions:
+              - "List each court level and note what authorities bind it."
+              - "⏱ 18 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "High Court judges must follow Supreme Court precedent."
+                  correct_answer: "True"
+                - prompt: "District Court decisions bind the Court of Appeal."
+                  correct_answer: "False"
+            - type: flashcards
+              title: "Binding vs persuasive"
+              cards:
+                - "Binding: higher court in same hierarchy."
+                - "Persuasive: equivalent or foreign courts, obiter dicta."
+            - type: timeline
+              title: "Using hierarchy in Assessment 3"
+              steps:
+                - "Identify the originating court for your precedent."
+                - "Confirm whether your scenario sits higher, equal, or lower."
+                - "State if the precedent is binding or persuasive."
+                - "Explain what that means for your analysis."
+        - lesson_id: "5.1.2"
+          lesson_title: "Precedent language in judgments"
+          minutes_for_learners: 18
+          notes:
+            - "Use the 'Case law and legal reasoning' slide."
+          content_blocks:
+            - type: subheading
+              text: "Common verbs"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Other courts at the same level or higher are not bound, but may find principles persuasive." (Suggested ~130 words.) Explain verbs like “followed,” “distinguished,” “applied,” “limited,” “overruled.”"
+            - type: paragraph
+              text: >-
+                Provide an applied example (~90 words.) Model two sentences showing “The High Court distinguished...” and “The District Court followed...” using Kinney or Gracie.
+          reading:
+            citation: "Scragg (2021), pp. 60–65."
+            learner_instructions:
+              - "Create a glossary of precedent verbs."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Match the verb to its meaning."
+              pairs:
+                - left: "Distinguished"
+                  right: "Explains why facts differ so precedent doesn’t apply"
+                - left: "Followed"
+                  right: "Applies same reasoning"
+                - left: "Overruled"
+                  right: "Higher court rejects earlier precedent"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Persuasive authority can influence outcomes even if not binding."
+                  correct_answer: "True"
+            - type: reflection_block
+              prompt: "Write two sentences using one precedent verb to describe a case you know."
+    - topic_code: "5.2"
+      topic_title: "Ratio decidendi and obiter dicta"
+      lessons:
+        - lesson_id: "5.2.1"
+          lesson_title: "Goodhart’s approach to ratio"
+          minutes_for_learners: 26
+          notes:
+            - "Use the Goodhart slide set."
+          content_blocks:
+            - type: subheading
+              text: "Material facts + decision = ratio"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Lawyers call this the 'ratio decidendi'..." (Suggested ~140 words.) Summarise Goodhart’s formula.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Material facts are facts that are relevant..." (Suggested ~150 words.) Explain abstraction and warn against overly narrow/broad framing.
+          reading:
+            citation: "Goodhart, A. L. (1930). 'Determining the Ratio Decidendi of a Case.'"
+            learner_instructions:
+              - "Write a two-sentence summary of Goodhart for your notes."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "Given a short fact pattern, identify which details are material on Goodhart’s approach."
+              feedback_correct: "Great—remember to generalise to class facts."
+              feedback_incorrect: "Check the slide’s examples of abstraction."
+            - type: flashcards
+              title: "Material vs immaterial"
+              cards:
+                - "Names usually immaterial."
+                - "Elements of offences usually material."
+            - type: accordion
+              panels:
+                - title: "Class facts"
+                  content: "Abstract names into roles (offender, victim, property)."
+                - title: "Decision"
+                  content: "Record precisely what the court decided."
+                - title: "Ratio"
+                  content: "Combine class facts and decision to state the rule."
+        - lesson_id: "5.2.2"
+          lesson_title: "Obiter dictum and persuasive reasoning"
+          minutes_for_learners: 20
+          notes:
+            - "Use the obiter slide."
+          content_blocks:
+            - type: subheading
+              text: "Spotting obiter"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Any statement on a point of law… not part of the ratio." (Suggested ~140 words.) Define obiter, explain why it is persuasive but not binding, and include Woodhouse J’s duck example."
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Final comment on obiter – Lord Asquith quote." (Suggested ~110 words.) Use the humorous quote to emphasise critical reading."
+          reading:
+            citation: "Scragg (2021), pp. 63–66."
+            learner_instructions:
+              - "Annotate one case and mark sentences you suspect are obiter."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Separate ratio statements from obiter statements."
+              pairs:
+                - left: "It would be disorderly if Mr Kinney touched the ducks."
+                  right: "Obiter"
+                - left: "A mild exhibitionist prank is not disorderly under s 3D."
+                  right: "Ratio"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Obiter dicta can never be cited."
+                  correct_answer: "False"
+            - type: checklist
+              title: "Obiter test"
+              items:
+                - "Is the statement necessary for the decision?"
+                - "Does it address facts not before the court?"
+                - "Could it still be persuasive in another scenario?"
+    - topic_code: "5.3"
+      topic_title: "How courts treat earlier authorities"
+      lessons:
+        - lesson_id: "5.3.1"
+          lesson_title: "Binding and persuasive pathways"
+          minutes_for_learners: 24
+          notes:
+            - "Link back to the hierarchy diagram from Module 3."
+          content_blocks:
+            - type: subheading
+              text: "Iterative process"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Notice the similarity between material facts and the principle of law." (Suggested ~140 words.) Explain how judges move between facts, ratio, and decisions when deciding whether to follow or distinguish earlier cases."
+          reading:
+            citation: "Penk & Russell (2020), pp. 220–228."
+            learner_instructions:
+              - "Identify one example where the Court of Appeal distinguished a High Court case."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Lower courts may depart from higher-court precedent when facts differ materially."
+                  correct_answer: "True"
+            - type: flashcards
+              title: "Precedent signals"
+              cards:
+                - "Applied – used as authority on similar facts."
+                - "Distinguished – limited to its unique facts."
+                - "Overruled – replaced by higher authority."
+            - type: process_block
+              title: "Decision tree"
+              steps:
+                - "Identify the precedent case and its ratio."
+                - "Compare material facts with the new scenario."
+                - "State whether the court should follow, distinguish, or apply the precedent."
+        - lesson_id: "5.3.2"
+          lesson_title: "Worked example – Peterson v Police"
+          minutes_for_learners: 28
+          notes:
+            - "Use the case PDF summary."
+          content_blocks:
+            - type: subheading
+              text: "Case snapshot"
+            - type: paragraph
+              text: >-
+                Peterson v Police [2007] HC Christchurch – theft intent (Suggested ~150 words). Summarise facts, issue, and holding referencing R v Hare."
+            - type: paragraph
+              text: >-
+                Explain how the High Court followed Hare’s principle (~120 words)."
+            - type: paragraph
+              text: >-
+                Provide guidance (~100 words) for linking the case to the weekly reflection."
+          reading:
+            citation: "Peterson v Police [2007] HC CHCH CRI-2007-409-000072."
+            learner_instructions:
+              - "Identify the ratio and note any obiter statements."
+              - "⏱ 20 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "If Peterson had offered to return the phone immediately, would Hare still bind the outcome?"
+              feedback_correct: "Intent to permanently deprive would be harder to infer, so the precedent might be distinguished."
+              feedback_incorrect: "Consider how the material facts support the ratio."
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "R v Hare is binding on the High Court."
+                  correct_answer: "True"
+            - type: flip_cards
+              title: "Peterson takeaways"
+              cards:
+                - front: "Material facts"
+                  back: "Retention of property until payment demanded."
+                - front: "Issue"
+                  back: "Was there intent to permanently deprive?"
+                - front: "Rule"
+                  back: "Condition with no right to impose amounts to theft."
+    - topic_code: "5.4"
+      topic_title: "Legal reasoning and analogy"
+      lessons:
+        - lesson_id: "5.4.1"
+          lesson_title: "Reasoning by analogy"
+          minutes_for_learners: 24
+          notes:
+            - "Use the legal reasoning slide."
+          content_blocks:
+            - type: subheading
+              text: "Comparative method"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Lawyers reason by analogy..." (Suggested ~140 words.) Outline steps: state precedent facts, compare to new facts, argue similarity/difference, conclude on binding force."
+          reading:
+            citation: "Scragg (2021), Chapter 4 exercises."
+            learner_instructions:
+              - "Complete one analogy exercise and bring your answer to tutorial."
+              - "⏱ 18 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Arrange the analogy steps."
+              pairs:
+                - left: "Identify precedent facts"
+                  right: "Step 1"
+                - left: "Compare to new facts"
+                  right: "Step 2"
+                - left: "Argue similarity/difference"
+                  right: "Step 3"
+                - left: "Apply or distinguish precedent"
+                  right: "Step 4"
+            - type: reflection_block
+              prompt: "Write one analogy sentence linking a precedent to a new scenario."
+        - lesson_id: "5.4.2"
+          lesson_title: "Applying analogy to weekly assessments"
+          minutes_for_learners: 18
+          notes:
+            - "Tie to weekly reflections and Assessment 3."
+          content_blocks:
+            - type: subheading
+              text: "Constructive use"
+            - type: paragraph
+              text: >-
+                Provide guidance (~130 words) on integrating analogy reasoning into weekly reflections: cite a case, identify the ratio, compare facts, explain binding force."
+          reading:
+            citation: "Assessment 3 briefing (draft)."
+            learner_instructions:
+              - "Underline where the brief asks for precedent reasoning."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Reasoning by analogy is optional for Assessment 3."
+                  correct_answer: "False"
+            - type: flashcards
+              title: "Reflection checklist"
+              cards:
+                - "Name the case."
+                - "State the ratio."
+                - "Compare facts."
+                - "Explain binding force."
+            - type: matching_activity
+              prompt: "Link each reflection step to a question you should answer."
+              pairs:
+                - term: "Case name"
+                  phrase: "Which court decided it and when?"
+                - term: "Ratio"
+                  phrase: "What principle did the judge articulate?"
+                - term: "Binding force"
+                  phrase: "Is the precedent mandatory or persuasive?"
+        - lesson_id: "5.4.3"
+          lesson_title: "Precedent lab (Moodle)"
+          minutes_for_learners: 40
+          notes:
+            - "Host a Moodle database where learners upload a short precedent analysis."
+          content_blocks:
+            - type: subheading
+              text: "Instructions"
+            - type: paragraph
+              text: >-
+                Learners enter case details (court, year, material facts, ratio, obiter notes) and tag whether it is binding or persuasive for a hypothetical scenario. They then comment on two peers’ entries, either confirming the classification or suggesting how the case might be distinguished.

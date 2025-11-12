@@ -1,0 +1,435 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 2
+  title: "Institutions of government and key features of the legal system"
+  material_for_lms:
+    introduction: >-
+      Module 2 expands the constitutional mosaic you met last week. We look closely at
+      Parliament, the Executive, and the Judiciary, unpack the principles that keep
+      them in balance, and show how Treaty obligations and parliamentary sovereignty
+      shape everyday criminal justice decision-making.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Differentiate the roles of the Legislature, Executive, and Judiciary and illustrate how each touches criminal justice work."
+      - "Explain parliamentary sovereignty and outline the stages a bill follows before becoming law."
+      - "Describe key constitutional principles (rule of law, separation of powers, judicial independence) and relate them to criminal procedure protections."
+      - "Discuss how Treaty of Waitangi obligations intersect with superior courts and public administration."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection – Module 2 prompt"
+        notes: "Analyse how one constitutional principle shapes a criminal justice actor’s discretion."
+      - name: "Foundation Knowledge Quiz (Assessment 2)"
+        notes: "Opens Week 3; covers material from Modules 1–3. Allocate study blocks using Module 2 readings."
+  module_content:
+    - topic_code: "2.1"
+      topic_title: "The three branches of government"
+      lessons:
+        - lesson_id: "2.1.1"
+          lesson_title: "Legislature and Parliament"
+          minutes_for_learners: 24
+          notes:
+            - "Include the slide graphic showing Parliament’s two parts."
+          content_blocks:
+            - type: subheading
+              text: "Parliament | Paremata"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Legislature (Parliament | Paremata)." (Suggested ~140 words.) Describe how
+                the Constitution Act 1986, s 14(1) defines Parliament as the Sovereign plus the House of
+                Representatives, then explain why this matters for criminal justice (e.g., Crimes Act 1961)."
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "House of Representatives – 120 MPs..." (Suggested ~120 words.) Explain MMP,
+                electorate vs party votes, and how representation influences criminal law debates.
+          reading:
+            citation: "New Zealand Parliament. (n.d.). *How Parliament works* (House of Representatives fact sheet)."
+            learner_instructions:
+              - "Skim the fact sheet and write two sentences on how MMP affects law reform speed."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Parliament consists only of elected MPs."
+                  correct_answer: "False"
+                - prompt: "Royal Assent is part of the legislative process."
+                  correct_answer: "True"
+            - type: drag_and_drop
+              prompt: "Pair each parliamentary component with its function."
+              pairs:
+                - left: "Sovereign / Governor-General"
+                  right: "Provides Royal Assent"
+                - left: "House of Representatives"
+                  right: "Debates and passes bills"
+                - left: "Select committees"
+                  right: "Scrutinise draft legislation"
+            - type: timeline
+              title: "From idea to Act"
+              steps:
+                - "Policy group defines the problem and consults stakeholders."
+                - "Cabinet signs off drafting instructions; Parliamentary Counsel drafts the bill."
+                - "Bill is introduced and completes three readings."
+                - "Select committee and committee of the whole House refine clauses."
+                - "Royal Assent brings the Act into force."
+        - lesson_id: "2.1.2"
+          lesson_title: "Executive leadership"
+          minutes_for_learners: 20
+          notes:
+            - "Provide a short screencast explaining Cabinet’s role."
+          content_blocks:
+            - type: subheading
+              text: "The Executive"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "The Executive – Consists of Governor-General, Ministers, Public Service..." (Suggested
+                ~140 words.) Summarise who sits inside the Executive, distinguish Cabinet ministers from those outside
+                Cabinet, and mention policing/prosecution policy.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "The Executive (Cabinet) – Powers of Cabinet..." (Suggested ~120 words.) Explain
+                Cabinet’s authority to determine policy, expenditure, appointments, and bill initiation.
+          reading:
+            citation: "Department of the Prime Minister and Cabinet. (2023). *Cabinet Manual* (Chapter 1 summary)."
+            learner_instructions:
+              - "Note one Cabinet convention designed to protect judicial independence."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "Cabinet wants to expedite a bail reform bill. What steps occur before the House debates it?"
+              feedback_correct: "Policy decisions, drafting instructions, and Cabinet approval occur before introduction."
+              feedback_incorrect: "Review the slide on Cabinet powers."
+            - type: sorting_cards
+              prompt: "Sort actions into Cabinet vs wider public service."
+              categories:
+                - name: "Cabinet"
+                  items:
+                    - "Approves government bills"
+                - name: "Public Service"
+                  items:
+                    - "Implements diversion programmes"
+            - type: reflection_block
+              prompt: "List one example of Cabinet direction that has altered a criminal justice process in the past five years."
+        - lesson_id: "2.1.3"
+          lesson_title: "Judicial authority"
+          minutes_for_learners: 22
+          notes:
+            - "Highlight the current Chief Justice photo from the slide."
+          content_blocks:
+            - type: subheading
+              text: "The Judiciary"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "The Judiciary – The judges who preside..." (Suggested ~120 words.) Describe who
+                counts as judiciary members, emphasise appointments, and connect to criminal decision-making.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Role of the Judiciary – Adjudicate disputes..." (Suggested ~110 words.) Explain
+                interpretation/application of law, maintenance of the rule of law, and give a criminal example.
+          reading:
+            citation: "Courts of New Zealand. (2022). *Our judges and their roles*."
+            learner_instructions:
+              - "Identify one safeguard that protects judicial neutrality."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Judges make law whenever they interpret statutes."
+                  correct_answer: "True"
+                - prompt: "Judges can be removed from office at the Executive’s discretion."
+                  correct_answer: "False"
+            - type: flashcards
+              title: "Judicial functions"
+              cards:
+                - "Interpretation links facts to legal rules."
+                - "Judicial reasons become precedent."
+                - "Judges safeguard procedural fairness."
+            - type: accordion
+              panels:
+                - title: "Appointment"
+                  content: "Governor-General acts on advice to appoint judges with security of tenure."
+                - title: "Independence"
+                  content: "Salaries are fixed by statute and not easily reduced."
+                - title: "Review"
+                  content: "Appeal courts and judicial conduct panels provide oversight."
+    - topic_code: "2.2"
+      topic_title: "Parliamentary sovereignty and the legislative process"
+      lessons:
+        - lesson_id: "2.2.1"
+          lesson_title: "Understanding parliamentary supremacy"
+          minutes_for_learners: 18
+          notes:
+            - "Use the slide background that quotes the concept."
+          content_blocks:
+            - type: subheading
+              text: "Parliamentary supremacy"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Acts of Parliament are the highest form of law..." (Suggested ~130 words.) Explain
+                the democratic logic behind supremacy and why courts must follow statutes.
+          reading:
+            citation: "Penk & Russell (2020), Chapter 5."
+            learner_instructions:
+              - "Summarise the three core reasons Parliament remains supreme."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_multi_select
+              prompt: "Parliamentary supremacy means:"
+              options:
+                - "Parliament may legislate on any matter."
+                - "Courts can strike down Acts they dislike."
+                - "Future Parliaments can repeal earlier Acts."
+                - "Royal Assent is optional."
+              correct_answers:
+                - "Parliament may legislate on any matter."
+                - "Future Parliaments can repeal earlier Acts."
+            - type: reflection_block
+              prompt: "Write two sentences explaining how parliamentary supremacy affected a recent reform."
+        - lesson_id: "2.2.2"
+          lesson_title: "From bill to Act"
+          minutes_for_learners: 22
+          notes:
+            - "Embed a process infographic."
+          content_blocks:
+            - type: subheading
+              text: "Role of Parliament"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Role of Parliament – Makes laws..." (Suggested ~130 words.) Describe introduction,
+                readings, committee scrutiny, Royal Assent, and note how urgency can compress stages.
+          reading:
+            citation: "NZ Parliament (video) – Passing a Bill (3 mins)."
+            learner_instructions:
+              - "Watch the video and record two checkpoints where public submissions can influence criminal bills."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: drag_and_drop
+              prompt: "Order the legislative stages."
+              pairs:
+                - left: "First reading"
+                  right: "Bill introduced and principles debated"
+                - left: "Select committee"
+                  right: "Public submissions considered"
+                - left: "Committee of the whole House"
+                  right: "Clause-by-clause debate"
+                - left: "Royal Assent"
+                  right: "Bill becomes law"
+            - type: scenario_block
+              prompt: "A sentencing amendment is pushed through under urgency. Which scrutiny stage shrinks and why does it matter?"
+              feedback_correct: "Select committee time shrinks, limiting stakeholder input."
+              feedback_incorrect: "Revisit where public submissions occur."
+            - type: process_block
+              title: "Tracking a bill"
+              steps:
+                - "Monitor the bill’s LEGIS record for select-committee calls."
+                - "Submit or read public submissions to capture justice-sector concerns."
+                - "Scan SOPs for last-minute changes."
+        - lesson_id: "2.2.3"
+          lesson_title: "Linking legislation to assessments"
+          minutes_for_learners: 16
+          notes:
+            - "Reinforce how this topic feeds into assessments."
+          content_blocks:
+            - type: subheading
+              text: "Assessment alignment"
+            - type: paragraph
+              text: >-
+                Describe how understanding legislative stages helps with the quiz and later statutory interpretation tasks (~120 words). Suggest using a legislative checklist when writing reflections.
+          reading:
+            citation: "Course Assessment Guide – Quiz briefing (LEARN)."
+            learner_instructions:
+              - "Identify three likely quiz prompts linked to Module 2."
+              - "⏱ 10 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "The quiz only covers Modules 7–12."
+                  correct_answer: "False"
+                - prompt: "Explaining a bill’s journey demonstrates mastery of this module."
+                  correct_answer: "True"
+            - type: flashcards
+              title: "Quiz prep cues"
+              cards:
+                - "Define parliamentary supremacy in one sentence."
+                - "List the three readings of a bill."
+                - "Name two scrutiny mechanisms."
+            - type: checklist
+              title: "Quiz-ready tasks"
+              items:
+                - "Summarise each stage of the process in your own words."
+                - "Note two examples where urgency altered scrutiny."
+                - "Write one question to raise in the next tutorial."
+    - topic_code: "2.3"
+      topic_title: "Constitutional principles and the Treaty of Waitangi"
+      lessons:
+        - lesson_id: "2.3.1"
+          lesson_title: "Rule of law and judicial independence"
+          minutes_for_learners: 24
+          notes:
+            - "Use the rule-of-law and judicial-independence slides back-to-back."
+          content_blocks:
+            - type: subheading
+              text: "Rule of law"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Key concept: Rule of Law – Law applies to everyone." (Suggested ~130 words.) Explain
+                universality, judicial review of executive power, and a criminal example (e.g., search-warrant challenge)."
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Judicial independence – What is it/Why important?" (Suggested ~140 words.) Expand on independence,
+                separation of powers, and confidence in legality.
+          reading:
+            citation: "Penk & Russell (2020), pp. 80–89."
+            learner_instructions:
+              - "Underline each safeguard for judicial independence."
+              - "⏱ 18 minutes."
+          rise_activities:
+            - type: knowledge_check_multi_select
+              prompt: "Judicial independence is maintained by:"
+              options:
+                - "Life tenure and security of salary"
+                - "Cabinet approving every judgment"
+                - "Transparent appointment processes"
+                - "Public opinion polls"
+              correct_answers:
+                - "Life tenure and security of salary"
+                - "Transparent appointment processes"
+            - type: quote_block
+              lines:
+                - "Courts must also follow the law."
+            - type: sorting_activity
+              headings:
+                - "Structural safeguards"
+                - "Cultural/practical safeguards"
+              mapping:
+                Structural safeguards:
+                  - "Tenure and salary protections"
+                  - "Transparent appointment criteria"
+                Cultural/practical safeguards:
+                  - "Judicial oath and ethics training"
+                  - "Media scrutiny of interference"
+        - lesson_id: "2.3.2"
+          lesson_title: "Treaty perspectives in superior courts"
+          minutes_for_learners: 20
+          notes:
+            - "Incorporate the Supreme Court slide quotation."
+          content_blocks:
+            - type: subheading
+              text: "Treaty and the Supreme Court"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "The Supreme Court was established in 2004... including Treaty matters." (Suggested ~130 words.) Explain why
+                the Court’s creation recognised NZ’s independence and ensured Treaty issues are resolved with local context.
+            - type: paragraph
+              text: >-
+                Connect Treaty considerations to justice processes (~90 words) by highlighting tikanga evidence, Treaty principles in
+                sentencing, and Crown obligations.
+          reading:
+            citation: "Te Arawhiti. (2020). *Treaty of Waitangi guidance for public servants* (pp. 4–7)."
+            learner_instructions:
+              - "Identify one guidance point relevant to criminal agencies."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: scenario_block
+              prompt: "A Supreme Court appeal raises tikanga and Treaty principles. What question might the Court ask?"
+              feedback_correct: "Expect questions about which Treaty principles align with statutory purpose."
+              feedback_incorrect: "Revisit why local conditions matter."
+            - type: flashcards
+              title: "Treaty quick facts"
+              cards:
+                - "Supreme Court established 2004."
+                - "Explicit reference to resolving Treaty matters domestically."
+            - type: timeline
+              title: "Treaty touchpoints"
+              steps:
+                - "1840: Te Tiriti establishes foundational promises."
+                - "1987: Court of Appeal articulates Treaty partnership principles."
+                - "2004: Supreme Court recognises NZ conditions."
+                - "Today: Tikanga and Treaty arguments appear in sentencing and policy design."
+    - topic_code: "2.4"
+      topic_title: "The rule of law and the common law tradition"
+      lessons:
+        - lesson_id: "2.4.1"
+          lesson_title: "Common law foundations"
+          minutes_for_learners: 22
+          notes:
+            - "Borrow the slide text from 'Why study case analysis?' as a teaser."
+          content_blocks:
+            - type: subheading
+              text: "Common law system"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "We have what is known as a 'common law' system..." (Suggested ~140 words.) Explain the coexistence of
+                judicial and legislative law-making, referencing adversarial argument and appellate reasoning.
+          reading:
+            citation: "Scragg (2021), Chapter 2."
+            learner_instructions:
+              - "List two reasons case law remains influential despite statutes."
+              - "⏱ 15 minutes."
+          rise_activities:
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Common law relies only on statutes."
+                  correct_answer: "False"
+                - prompt: "Adversarial argument is central to common law development."
+                  correct_answer: "True"
+            - type: image_or_icon_set
+              description: "Icon trio highlighting precedent, oral argument, and published reasons."
+        - lesson_id: "2.4.2"
+          lesson_title: "Separation of powers in practice"
+          minutes_for_learners: 18
+          notes:
+            - "Use the 'Key concept: Separation of powers' slide."
+          content_blocks:
+            - type: subheading
+              text: "Separation of powers"
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Legislature makes law / Executive runs the country / Judiciary interprets." (Suggested ~130 words.) Expand each
+                clause with a criminal justice example.
+            - type: paragraph
+              text: >-
+                • **Slide prompt:** "Separation of powers (cont.)" (Suggested ~90 words.) Explain why overlaps create tension yet maintain balance.
+          reading:
+            citation: "Joseph (2018), Chapter 3 summary."
+            learner_instructions:
+              - "Note one NZ case where separation of powers was debated."
+              - "⏱ 12 minutes."
+          rise_activities:
+            - type: sorting_cards
+              prompt: "Sort real-world examples into the correct branch."
+              categories:
+                - name: "Legislature"
+                  items:
+                    - "Repealing the Three Strikes regime"
+                - name: "Executive"
+                  items:
+                    - "Issuing Police pursuit guidelines"
+                - name: "Judiciary"
+                  items:
+                    - "Declaring evidence inadmissible"
+            - type: knowledge_check_true_false
+              items:
+                - prompt: "Complete separation is possible in practice."
+                  correct_answer: "False"
+                - prompt: "Overlap requires transparency and justification."
+                  correct_answer: "True"
+            - type: matching_activity
+              prompt: "Pair each branch with a key accountability mechanism."
+              pairs:
+                - term: "Legislature"
+                  phrase: "Elections and Standing Orders"
+                - term: "Executive"
+                  phrase: "Parliamentary questions and Ombudsman oversight"
+                - term: "Judiciary"
+                  phrase: "Appeal courts and published reasons"
+        - lesson_id: "2.4.3"
+          lesson_title: "Institutional Q&A board (Moodle)"
+          minutes_for_learners: 40
+          notes:
+            - "Create a Moodle forum where students post a question linking an institution to a current criminal justice issue, then answer a peer’s post with evidence."
+          content_blocks:
+            - type: subheading
+              text: "Moodle instructions"
+            - type: paragraph
+              text: >-
+                Learners post a 150-word question that connects a current event to a specific branch and references a constitutional principle. They then respond to one peer with a 150-word, evidence-based answer referencing at least one module source.

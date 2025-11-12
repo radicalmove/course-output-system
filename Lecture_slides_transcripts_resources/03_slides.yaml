@@ -1,0 +1,267 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L3 Slides.pptx
+extracted_title: Institutions of govt. cont., Courts of Aotearoa New Zealand
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - Institutions of govt. cont., Courts of Aotearoa New Zealand
+  - Administration
+  - CRJU150 Class Reps
+  - Recap on last lecture
+  - Next two lectures
+  - 'Key concept: Parliamentary supremacy'
+  - The Executive
+  - The Executive (Cabinet)
+  - The Judiciary
+  - Role of the Judiciary
+  - 'Key concept: Rule of Law'
+  - Judicial independence
+  - Judicial independence
+  - 'Key concept: Separation of powers'
+  - Separation of powers (cont.)
+  - And finally…
+  - NZ’s Court System
+  - (Untitled slide)
+  - Supreme Court | Te Kōti Mana Nui
+  - Supreme Court (Cont.)
+  - Appeals to the Supreme Court
+  - Institutions of govt. cont., Courts of Aotearoa New Zealand
+content_blocks:
+- type: heading
+  level: 2
+  text: Institutions of govt. cont., Courts of Aotearoa New Zealand
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 2, Lecture 1
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Administration
+- type: paragraph
+  text: 'Round 1 Tutorial Materials available on LEARN
+
+    Quiz 1 Reminder (Next week: week 3)
+
+    Zoom Office Hours link on LEARN (under “Part Two: Case Analysis” tab)
+
+    Class Reps appointed'
+- type: heading
+  level: 2
+  text: CRJU150 Class Reps
+- type: paragraph
+  text: 'Samantha Goodwin
+
+    sgo125@uclive.ac.nz
+
+    Mia Ellicott
+
+    mel240@uclive.ac.nz'
+- type: images
+  items:
+  - description: Picture 7
+    filename: image.jpg
+  - description: Picture 9
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: Recap on last lecture
+- type: paragraph
+  text: 'Key participants of the Criminal Justice system
+
+    An “unwritten” constitution
+
+    Institutions of government: Parliament'
+- type: heading
+  level: 2
+  text: Next two lectures
+- type: paragraph
+  text: 'Institutions of Government: the Executive & Judiciary
+
+    NZ’s Court system'
+- type: heading
+  level: 2
+  text: 'Key concept: Parliamentary supremacy'
+- type: paragraph
+  text: "Acts of Parliament are the highest form of law in NZ \nParliament is supreme because voters choose MPs"
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.png
+- type: heading
+  level: 2
+  text: The Executive
+- type: paragraph
+  text: 'Consists of:
+
+    Governor-General
+
+    Ministers (two levels – those inside Cabinet and those outside)
+
+    Public Service
+
+    Decides on policy, proposes laws and administers the law
+
+    Administrative machinery of Aotearoa New Zealand
+
+    The “Crown” or “the Government”'
+- type: heading
+  level: 2
+  text: The Executive (Cabinet)
+- type: paragraph
+  text: 'Cabinet is a subset of the Executive- Senior Ministers, which are appointed by the Prime Minister
+
+    Powers of Cabinet:
+
+    Determine national policy
+
+    Decides on expenditure
+
+    Decides on international agreements
+
+    Proposes and authorises government Bills
+
+    Decides on various appointments'
+- type: heading
+  level: 2
+  text: The Judiciary
+- type: paragraph
+  text: 'The judges who preside in the courtrooms of New Zealand
+
+    Chief Justice- The Rt Hon Helen Winkelmann
+
+    Appointed 2019
+
+    Can also act in place of the Governor-General when she is away'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: Role of the Judiciary
+- type: paragraph
+  text: 'Adjudicate disputes (interpret and apply the law)
+
+    In doing so, judges develop (or do they make?) the law
+
+    Maintain the rule of law'
+- type: heading
+  level: 2
+  text: 'Key concept: Rule of Law'
+- type: paragraph
+  text: 'Law applies to everyone in society:
+
+    Government as well as individuals
+
+    Judicial review of government decisions to ensure this happens
+
+    Courts must also follow the law'
+- type: heading
+  level: 2
+  text: Judicial independence
+- type: paragraph
+  text: "What is it?\nJudges must be able to make decisions based on their analysis of the law and facts, not outside influences\nWhy is it important?\nEssential to the rule of law\t\nSeparation of powers\nConfidence in judicial system\nConfidence in legality of the executive"
+- type: heading
+  level: 2
+  text: Judicial independence
+- type: paragraph
+  text: 'How is judicial independence maintained?
+
+    Appointments
+
+    Security of tenure
+
+    Financial security
+
+    Institutional independence'
+- type: heading
+  level: 2
+  text: 'Key concept: Separation of powers'
+- type: paragraph
+  text: 'Legislature (ie Parliament) makes law
+
+    Executive (ie Government etc) runs the country in accordance with law
+
+    Judiciary (ie the courts) interpret/apply law'
+- type: heading
+  level: 2
+  text: Separation of powers (cont.)
+- type: paragraph
+  text: “When the legislative and executive powers are united in the same person, or in the same body of magistrates, there can be no liberty…Again, there is no liberty, if the judiciary power be not separated from the legislative and executive. Were it joined with the legislative, the life and liberty of the subject would be exposed to arbitrary control; for the judge would then be the legislator. Were it joined to the executive power, the judge might behave with violence and oppression. There would be an end to everything, were the same man, or the same body, whether of the nobles or of the people, to exercise those three powers, that of enacting laws, that of executing the public resolutions, and of trying the causes of individuals” – Montesquieu, Esprit des lois
+- type: images
+  items:
+  - description: Picture 5
+    filename: image.png
+- type: heading
+  level: 2
+  text: And finally…
+- type: paragraph
+  text: For more information on Aotearoa New Zealand’s constitutional arrangements and key principles, see Penk & Russell at chapters 8-9
+- type: heading
+  level: 2
+  text: NZ’s Court System
+- type: heading
+  level: 2
+  text: (Untitled slide)
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: Supreme Court | Te Kōti Mana Nui
+- type: paragraph
+  text: 'Sits in Wellington
+
+    Led by the Chief Justice
+
+    Usually sits as a panel of 5 judges
+
+    Hears appeals from the Court of Appeal
+
+    Supreme Court | Te Kōti Mana Nui'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: Supreme Court (Cont.)
+- type: paragraph
+  text: “The Supreme Court was established in 2004 to recognise New Zealand as an independent nation with its own history and traditions, and to improve access to justice and enable important legal matters, including those relating to the Treaty of Waitangi, to be resolved with an understanding of New Zealand conditions, history, and traditions.”
+- type: heading
+  level: 2
+  text: Appeals to the Supreme Court
+- type: paragraph
+  text: 'Parties must seek “leave” to appeal to the Supreme Court from the Court of Appeal
+
+    Overall test is that hearing the appeal is “in the interests of justice”:
+
+    Involves a matter of general or public importance (including issues relating to Te Tiriti o Waitangi)
+
+    Involves a matter of general commercial significance
+
+    A substantial miscarriage of justice may have occurred'
+- type: heading
+  level: 2
+  text: Institutions of govt. cont., Courts of Aotearoa New Zealand
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 2, Lecture 1
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

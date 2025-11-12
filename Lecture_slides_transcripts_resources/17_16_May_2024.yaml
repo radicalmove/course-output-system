@@ -1,0 +1,466 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecA
+recorded_date: 2024-05-16
+source_file: "May 16 - CRJU150-24S1-LecA-Le-s1-full (1)_course_content.docx"
+extracted_title: "Statutory Interpretation in Practice"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes: ["Verbatim import from source; contains practice exercises and model answers."]
+render_hints:
+  word_roundtrip:
+    heading_detection:
+      description: "Blocks with type=heading at level=2/3 should map to Word Heading 2/3."
+      map:
+        level_2: Heading 2
+        level_3: Heading 3
+    paragraph_split:
+      mode: blank_line
+      keep_soft_linebreaks: false
+  accessibility:
+    alt_text_required_for_images: true
+structure:
+  section_outline:
+    - Statutory Interpretation in Practice
+    - Refreshing the Framework
+    - Practice Exercise: Section 210 of the Crimes Act 1961
+    - Step 1: Identifying Purpose
+    - Step 2: The Scenario
+    - Step 3: Applying the Text
+    - Step 4: Considering Purpose
+    - Step 5: The Defence in Subsection (3)
+    - Identifying the Legal Issues
+    - Detailed Legal Analysis: The Three Key Questions
+    - Applying the IRAC Method
+    - Legislative History and Context
+    - The Court's Approach: Minority vs Majority
+    - Merchant Shipping Act Scenario (Jet Ski)
+    - Exam Approach Strategy
+    - Reading Strategy
+    - What We Know
+    - The Legislative Provision
+    - Issue / Elements / Rule (Internal Clues)
+    - Short Title; Interpretation; Other Definitions; Broader Context
+    - Application & Purpose Analysis
+    - Conclusion & Alternative Argument
+    - Understanding Legal Argument
+    - Presenting Both Sides of an Argument
+    - Critical Writing Guidelines
+    - Structuring Your Exam Answers
+    - Assessment Information: Student Exercise & Model Answer
+    - In-Confidence markers
+content_blocks:
+  - type: heading
+    level: 2
+    text: Statutory Interpretation in Practice
+  - type: heading
+    level: 2
+    text: Refreshing the Framework
+  - type: heading
+    level: 2
+    text: Practice Exercise: Section 210 of the Crimes Act 1961
+  - type: heading
+    level: 3
+    text: Step 1: Identifying Purpose
+  - type: heading
+    level: 3
+    text: Step 2: The Scenario
+  - type: heading
+    level: 3
+    text: Step 3: Applying the Text
+  - type: heading
+    level: 3
+    text: Step 4: Considering Purpose
+  - type: heading
+    level: 3
+    text: Step 5: The Defence in Subsection (3)
+  - type: heading
+    level: 2
+    text: Identifying the Legal Issues
+  - type: heading
+    level: 2
+    text: Detailed Legal Analysis: The Three Key Questions
+  - type: heading
+    level: 2
+    text: Applying the IRAC Method
+  - type: heading
+    level: 2
+    text: Legislative History and Context
+  - type: heading
+    level: 2
+    text: The Court's Approach: Minority vs Majority
+  - type: heading
+    level: 2
+    text: Merchant Shipping Act Scenario (Jet Ski)
+  - type: heading
+    level: 2
+    text: Exam Approach Strategy
+  - type: heading
+    level: 2
+    text: Reading Strategy
+  - type: heading
+    level: 2
+    text: What We Know
+  - type: heading
+    level: 2
+    text: The Legislative Provision
+  - type: heading
+    level: 2
+    text: Applying the IRAC Method (Ship)
+  - type: heading
+    level: 3
+    text: Rule: Internal Clues and Context
+  - type: heading
+    level: 3
+    text: The Short Title
+  - type: heading
+    level: 3
+    text: The Interpretation Section
+  - type: heading
+    level: 3
+    text: Other Definitional Clues
+  - type: heading
+    level: 3
+    text: The Broader Legislative Context
+  - type: heading
+    level: 2
+    text: Application: Building Our Argument
+  - type: heading
+    level: 3
+    text: The Commercial Context Argument
+  - type: heading
+    level: 3
+    text: The Navigation Argument
+  - type: heading
+    level: 3
+    text: The Purpose Analysis
+  - type: heading
+    level: 2
+    text: Conclusion: Advising Ronald
+  - type: heading
+    level: 2
+    text: The Alternative Argument
+  - type: heading
+    level: 2
+    text: Understanding Legal Argument
+  - type: heading
+    level: 2
+    text: Presenting Both Sides of an Argument
+  - type: heading
+    level: 2
+    text: Critical Writing Guidelines
+  - type: heading
+    level: 2
+    text: Structuring Your Exam Answers
+  - type: heading
+    level: 2
+    text: Assessment Information
+  - type: heading
+    level: 3
+    text: Student Exercise: Merchant Shipping Analysis (Model Answer)
+  - type: heading
+    level: 2
+    text: In-Confidence
+transcript:
+  format: raw_text
+  content: |-
+    Generated Course Content
+
+    Statutory Interpretation in Practice
+
+    This module takes a practical approach to statutory interpretation rather than focusing on theoretical content. We'll work through real statutory interpretation exercises to help you understand how to apply the statutory interpretive method in practice.
+
+    This hands-on approach will help you develop the analytical skills you'll need both in assessments and in legal practice. We'll work through everything step by step, building your understanding progressively.
+
+    Refreshing the Framework
+
+    Before we tackle our practice question, let's refresh the key principles. Statutory interpretation in New Zealand is governed by section 10 of the Legislation Act 2019. The three fundamental elements you need to remember from that piece of legislation are text, context, and purpose.
+
+    The legislation doesn't restrict you to looking only at the words within the statute itself. You're able to look beyond the legislation to examine external context - what are sometimes called external aids. These might include parliamentary debates (Hansard), although these aren't always readily available, particularly for older legislation. You can also examine the legislative history - how a particular piece of legislation has evolved over time through previous versions and amendments.
+
+    Examples of external context include societal values at the time the legislation was passed, parliamentary debates (though these aren't always readily available, particularly for older historical legislation), ministerial press releases, legislative history, related statutes, and international instruments. When you're reading a piece of legislation and looking at the broader picture, you're cross-referencing both internal context (the words and structure of the Act itself) and external context with purpose and text. You're examining what was happening in society when this piece of legislation was passed, how that aligns with parliamentary debates, and whether there are any other documents that might indicate the purpose of this particular piece of legislation.
+
+    International instruments deserve particular attention here. Not every international instrument that might influence New Zealand law has formal legal force domestically. International treaties need to be translated into domestic legislation before they have legal effect in New Zealand. When we sign a treaty as a state, that doesn't automatically make it effective law here. We have to ratify it through the process of turning it into legislation.
+
+    We also have declarations, such as the UN Declaration on the Rights of Indigenous Peoples. We can approve a declaration, but we don't ratify it in the same way as a treaty. A declaration isn't a binding treaty - it's highly influential rather than legally binding. However, because a state may have indicated approval of a particular declaration, it has strong normative influence over how we interpret our laws in New Zealand. This can become relevant when we're examining external context in statutory interpretation.
+
+    Practice Exercise: Section 210 of the Crimes Act 1961
+
+    Let's work with a real piece of legislation that came from an actual case. This is section 210 of the Crimes Act 1961, which dealt with "abduction of a young person under the age of 16". This section has since been repealed, but it provides an excellent example for our purposes.
+
+    The section read:
+
+    Section 210 - Abduction of young person under 16
+
+    (1) Everyone is liable to imprisonment for a term not exceeding 7 years who, with intent to deprive a parent or guardian or other person having the lawful care or charge of any child under the age of 16 years of the possession of the child, or with intent to have sexual intercourse with any child being a girl under the age of 16 years, unlawfully takes or entices away or detains the child, or receives the child knowing that the child has been so taken or enticed away or detained.
+
+    (2) It is immaterial whether or not the child consents or is taken or goes willingly or at the child's own suggestion, or whether or not the offender believes the child to be of or over the age of 16 years.
+
+    (3) No one shall be convicted of an offence against this section who gets possession of any child claiming in good faith a right to the possession of the child.
+
+    You'll notice the language is quite anachronistic. We don't talk about children in terms of "possession" anymore - we don't consider that we have ownership over children. This reflects the age of this legislation and the social context in which it was written.
+
+    Step 1: Identifying Purpose
+
+    Before we look at our scenario, we need to consider what the purpose of this section might be. This provision appears designed to criminalise kidnapping, but it extends beyond simple kidnapping scenarios. It could also be relevant in custody situations, particularly where there's been a breakdown in arrangements and children aren't being returned when they're supposed to be. The broad policy thrust is protecting children from unlawful taking or detention, but as we'll see, it extends to situations involving custody disputes between parents or guardians.
+
+    Step 2: The Scenario
+
+    Here are the facts we need to consider:
+
+    Two divorced parents have a split care agreement for their six-year-old child. The terms of the care agreement clearly state who has contact and when. The father has access every second week. At the agreed time, the father picks up the child as arranged. However, during his time with the child, he develops concerns about the child's safety with the mother. When the agreed time comes to return the child to the mother, he does not do so.
+
+    Step 3: Applying the Text
+
+    When examining this piece of legislation and focusing solely on the text - the literal words rather than purpose - we need to consider whether the father has committed an offence.
+
+    Let's work through the elements systematically:
+
+    Is there a child under 16? Yes, the child is six years old.
+
+    Has someone taken or detained the child? The father has detained the child beyond the agreed time.
+
+    Was this done with intent to deprive a parent of possession? Here's where it gets interesting - he's a parent too, but he appears to intend to deprive the mother of her possession during her allocated time.
+
+    Was the taking or detention unlawful? This is where it becomes complex.
+
+    The father gained possession of the child lawfully under the care agreement. However, he didn't return the child when he was supposed to. Whilst he gained possession lawfully, by not returning the child at the agreed time, he may have unlawfully detained the child. The question becomes whether he intended to deprive a parent or guardian having lawful care of the child.
+
+    Step 4: Considering Purpose
+
+    How might the purpose of the legislation affect our interpretation? The legislation aims to protect children from unlawful taking or detention. But what happens when someone argues they're detaining a child to protect that child's safety?
+
+    This creates tension between the literal application of the text and the underlying purpose of child protection. If the father genuinely believes the child is unsafe with the mother, does prosecuting him serve the legislation's protective purpose?
+
+    Step 5: The Defence in Subsection (3)
+
+    Notice subsection (3): "No one shall be convicted of an offence against this section who gets possession of any child claiming in good faith a right to the possession of the child."
+
+    This provision reflects earlier legal conceptions about family units and parental rights. Historically, fathers were considered to have natural rights to possession of their children. If a father takes possession of a child and claims in good faith that they have the right to do so, this subsection provides a defence.
+
+    But how does this apply to our scenario? The father already had lawful possession under the care agreement. The question becomes whether he can claim a good faith right to extend that possession beyond the agreed terms due to safety concerns.
+
+    Identifying the Legal Issues
+
+    This scenario raises several potential legal issues:
+
+    Whether the father's failure to return the child constitutes "unlawful detention" under subsection (1)
+
+    Whether the good faith defence in subsection (3) applies to a parent who already has partial custody rights
+
+    How the court should balance the literal text against the protective purpose when genuine safety concerns exist
+
+    Whether the care agreement limits or defines the scope of parental rights for the purposes of this provision
+
+    The resolution of these issues would require careful consideration of text, context, and purpose, along with any relevant case law and external aids that might inform the interpretation.
+
+    This type of analysis demonstrates why statutory interpretation is rarely straightforward. Even seemingly clear legislative text can become complex when applied to real-world situations where competing interests and purposes must be balanced.
+
+    Detailed Legal Analysis: The Three Key Questions
+
+    When we dig deeper into this scenario, we need to focus on three critical legal questions:
+
+    Whether the father could be said to have "detained" the child - This is our first hurdle. The father lawfully took possession of the child at the start of the week according to the care arrangements. Can he then be said to be "getting possession" for the purposes of the offence when the child is already in his possession? There's a compelling argument here about the literal meaning of the words - you can't take possession of something that you already have possession of.
+
+    Whether he "got possession" unlawfully - If we're arguing that the father should not be found guilty, we might argue that the wording of the legislation suggests the father did not "take possession" because of the facts of the case. He took possession when he was lawfully allowed to. At no point did the father gain possession of that child unlawfully - the unlawful element only arose when he failed to return the child.
+
+    Whether he acted "with good faith right to possession" - This brings us back to subsection (3) and the historical context of parental rights.
+
+    Now, you might find yourself arguing both sides of this question - and that's perfectly normal in legal practice. You might argue both sides and then make an argument as to which one is stronger. It's going to depend on your client and what side you're trying to argue, whether you think that particular client is likely to get convicted or is likely to not get convicted. You're essentially trying to discover what the most likely outcome would be.
+
+    Applying the IRAC Method
+
+    Using our systematic approach, we've identified what the issue is - what the question of law is going to be. Essentially, the courts have to determine the meaning of "possession" and "detains" for the purpose of this offence. The court also needs to look at purpose, internal context, and external context to determine this.
+
+    If we've made the decision that the purpose of this legislation is to protect children from people who are trying to do awful things to children, then the father would not potentially be liable for this offence. He did not unlawfully take possession of the child - he is the child's father. He did not detain the child or entice the child away with any intention of unlawful connection under section 210.
+
+    So if we're looking at the purpose, you might say that the interpretation of the legislation - and therefore the advice you're going to give the father - is coloured by that understanding. It's likely that the father is not going to be found guilty of this offence because the purpose and context, cross-referencing with the text, suggests this legislation wasn't designed to criminalise concerned parents in custody disputes.
+
+    Legislative History and Context
+
+    The courts look very heavily at legislative history in cases like this. Section 210 is actually an amalgamation of sections 229 and 230 of the Crimes Act 1908. Section 229 was concerned with abduction with intent to have unlawful sexual connection with a young person. Section 230 was concerned with the "stealing" of children.
+
+    I should warn you - some of this historical context involves uncomfortable content about how children were viewed legally. Section 230 reflected the historic view of the time that children were essentially property of the parents, primarily the father, and were thus capable of being "stolen". A mother could potentially "steal" her children from the father. It was not generally found that a father could be found to have "stolen" his child from the mother, just because of the prevailing view of the time that the child was property of the father. This made things very difficult for mothers at the time.
+
+    The exception we now see in subsection (3) is reflective of that origin. It was accepted that, given the state of society and law which existed in England in the 19th century, a father had absolute and paramount authority over his children, constituting a lawful excuse in any prosecution of a father for the common law offence of kidnapping or depriving the mother of that child. The statutory recognition of this shows Parliament's intention that the mischief of matrimonial discord should not give rise to wholesale criminal prosecution.
+
+    So whilst the legislation has been amalgamated and we can see from the history that the sections have been combined into this one section, we can clearly see from that history that there was an intention of Parliament - but it's quite anachronistic. It's 19th century England, responding to the social context of that time. This is a modern day application of that particular, arguably outdated, legislation.
+
+    The Court's Approach: Minority vs Majority
+
+    We've already discussed that legislation needs to be ambulatory - social context can play a role in statutory interpretation. Taking into consideration the historical purpose of the provision, there was actually a minority decision in the real case this scenario is based on.
+
+    The minority decision concluded that the historical basis for the exception and its breadth of language support the conclusion that a parent who gains possession of a child claiming a good faith right to possession obtains the protection of subsection (3) and remains within its protection unless and until physical possession is relinquished. Essentially, the minority found in favour of the father, taking a historical statutory interpretive approach to the provision.
+
+    The majority took a different approach. They asked whether subsection (3) still applies when the father deliberately failed to return the child to the mother as required by the care arrangement. The majority focused on interpretation of the term "get possession", using the immediate context of the provision - this is an example of looking at internal aids, examining the words that surround "get possession" to reach a conclusion.
+
+    They found that the "possession" referred to in subsection (3) must relate back to the word "possession" in the substantive provision contained in subsection (1). Looking at subsection (3) - "No one shall be convicted of an offence against this section who gets possession of any child" - they said it needs to be read in light of the word "possession" in subsection (1). The pertinent words in subsection (1) are "with intent to deprive any parent having lawful care or charge of any child of the possession of that child".
+
+    The possession which the alleged abductor gets, and in respect of which good faith is needed, is possession contrary to that which the abductor is intending to deprive. Therefore, the majority said that the father could not claim good faith when he knew he was depriving the mother of lawful possession of that child. At the point when the father was required to return the child to the mother, he was unlawfully detaining that child.
+
+    This just goes to show that there can be multiple outcomes to statutory interpretation. The courts might split on their reasoning. There are always going to be multiple potential answers to a statutory interpretive question. The whole point is for you to find what is the strongest argument based on your client's position.
+
+    Merchant Shipping Act Scenario (Jet Ski)
+
+    Now let's look at another practical example - this time involving the Merchant Shipping Act 1995. This is the type of question you're likely to encounter in an exam, so I'd encourage you to take this away and have a good think about it. We're going to work through how I might approach answering this particular question in an exam setting.
+
+    The Scenario
+
+    Ronald was riding his jet ski in Little Piha Harbour when he hit a stationary jet ski that Peter was sitting on. The impact threw Peter from his jet ski into the water. The impact caused damage to Peter's face and he was knocked unconscious. Peter had to be placed on life support and underwent reconstructive surgery to his face, but he ultimately survived. Ronald has been charged under section 58, subsection (1A)(3) of the Merchant Shipping Act 1995.
+
+    Using your skills in statutory interpretation, advise whether it is likely the court will find Ronald guilty of the offence he has been charged with.
+
+    Exam Approach Strategy
+
+    Quite often in an exam, you'll be given additional information - you might be given Hansard debates or excerpts from Hansard debates. You might not. If you don't get more information, then the only aids you can look at, the only clues you can use, are internal ones. Work with what you've got to make your argument.
+
+    Reading Strategy
+
+    The approach I would take in an exam:
+
+    First read-through: Read through all the information available once, quickly, to get a good gist of what all the information is.
+
+    Second read-through: Read through a second time, maybe get a highlighter out, and start thinking about what points or what clues you think might be relevant when it comes to articulating your answer.
+
+    Issue identification: As you're reading through that second time, you'll start to get a feel for what you think the issue is.
+
+    What We Know
+
+    From the scenario, we know:
+
+    Ronald was on a jet ski
+
+    He collided with someone
+
+    The other person was injured quite dramatically
+
+    The offence he's been charged with is found in section 58, subsection (1A)(3)
+
+    The key is to systematically work through the elements of the offence, apply them to the facts, and consider how the court might interpret any ambiguous terms using the text, context, and purpose framework.
+
+    The Legislative Provision
+
+    Let's start by examining the specific provision Ronald has been charged under. Section 58, subsection (2A)(3) of the Merchant Shipping Act 1995 states:
+
+    > If a person to whom the section applies while on board a ship or in its immediate vicinity causes the death of or serious injury to any person, that person is liable on conviction to imprisonment for a term not exceeding two years or a fine not exceeding $300,000, or both.
+
+    Looking at this provision alongside our scenario, we can identify the central legal issue.
+
+    The section applies to "the master of or any seaman employed in a New Zealand ship or to the master of or any seaman employed in a ship which is registered under the law of any country outside of New Zealand and is at a port in New Zealand or within New Zealand waters whilst proceeding to or from any such port."
+
+    With Ronald riding a jet ski in Little Piha Harbour, the central question becomes whether a jet ski constitutes a "ship" for the purposes of this legislation.
+
+    Applying the IRAC Method (Ship)
+
+    Issue
+
+    Using our systematic approach, we can identify that the issue at hand for our statutory interpretation is whether Ronald was operating a "ship" when he injured Peter. We might phrase this more precisely using the language from the legislation: was Ronald a "master" or "seaman" operating a "ship" at the time he injured Peter?
+
+    Establishing the Elements
+
+    Before we dive into the interpretation of "ship", let's quickly establish the other elements of the offence. Looking at the facts given, we can make a strong case that there was "serious injury" within the meaning of subsection (2A)(3). Peter was placed on life support and underwent reconstructive surgery - that's pretty serious stuff. So we can tick that box fairly easily.
+
+    Rule: Internal Clues and Context
+
+    When we start looking at statutory interpretation, what's always our starting point? That's right - we begin with the text itself, looking for internal clues within the legislation that might colour our interpretation of the key terms.
+
+    Let's work through the internal clues systematically:
+
+    The Short Title
+
+    One of the first clues is the title itself - the "Merchant Shipping Act". This immediately suggests something quite specific. "Merchant" refers to commerce, to ships that are transporting goods or engaged in commercial activities. This gives us our first indication that this legislation might be focused on commercial shipping rather than recreational watercraft.
+
+    The Interpretation Section
+
+    The interpretation section tells us that "ship includes every description of vessel used in navigation". This potentially broadens the definition beyond what we might traditionally think of as ships. However, we need to examine how "navigation" is defined.
+
+    The Act defines "navigation" as "the use of water and navigable waters as a means of transportation".
+
+    This raises a key question: was Ronald using his jet ski as a means of transportation, or was he using it for recreation and entertainment? This distinction could be crucial to our interpretation.
+
+    Other Definitional Clues
+
+    Let's look at some other definitions that give us context:
+
+    "Master" includes every person (except a pilot) having command or charge of a ship, and in relation to a fishing vessel, means the skipper
+
+    "Seaman" includes every person (except merchant pilots) employed in any capacity on board any ship
+
+    The register refers to "the register of New Zealand ships maintained for New Zealand merchant shipping"
+
+    All of these definitions point towards something quite specific - they suggest vessels where people are employed, where there are commercial relationships, where registration is required for merchant shipping purposes. You don't typically employ people on jet skis (unless perhaps it's part of some tourist operation), and jet skis don't need to be registered for merchant shipping purposes.
+
+    The Broader Legislative Context
+
+    The section heading "Conduct endangering ships, structures or individuals" provides important context. The reference to "structures" alongside ships suggests we're discussing substantial maritime infrastructure - wharves, ports, commercial facilities. This isn't typically the environment where recreational jet skis operate.
+
+    Application: Building Our Argument
+
+    Based on these internal clues, we can start to build our argument about whether a jet ski constitutes a "ship" for the purposes of this legislation.
+
+    The Commercial Context Argument
+
+    The weight of evidence from the internal clues suggests that this legislation is primarily concerned with commercial shipping operations. The title "Merchant Shipping Act" points us in this direction, and this interpretation is supported by:
+
+    The interpretation section's focus on employment relationships (masters, seamen)
+
+    The registration requirements tied to "merchant shipping"
+
+    The references to commercial operations throughout the definitional sections
+
+    The legislative context suggesting substantial maritime operations
+
+    The Navigation Argument
+
+    While the ordinary meaning of "vessel" might potentially include a jet ski, this interpretation is coloured by the specific definition of "navigation" in the Act. Navigation is defined as the use of water "as a means of transportation". 
+
+    We could argue that Ronald wasn't using his jet ski for transportation in any meaningful sense - he was using it recreationally in a harbour. The purpose wasn't to get from point A to point B, but rather for enjoyment and recreation.
+
+    Furthermore, when we consider "navigable waters" in this context, the commercial focus of the legislation suggests this refers to waters that can be navigated for commercial purposes - international shipping lanes, commercial harbours, and the like - rather than recreational areas like Little Piha Harbour.
+
+    The Purpose Analysis
+
+    Bringing it all together, we can argue that the purpose of this legislation is to ensure safety and create criminal liability where death or serious injury occurs through the operation of vessels used in commercial maritime activities. The legislation appears designed to regulate the commercial shipping industry and the professional relationships within it, not recreational watercraft use.
+
+    Conclusion: Advising Ronald
+
+    Remember, we need to go back to the original question: "Using your skills in statutory interpretation, advise whether it is likely the court will find Ronald guilty of the offence he has been charged with."
+
+    Based on our analysis of the internal clues and the application of text, context, and purpose, we might conclude:
+
+    Ronald is unlikely to be found guilty of the offence under section 58(2A)(3) of the Merchant Shipping Act 1995. 
+
+    Our reasoning:
+
+    The purpose of the legislation appears to be the regulation of commercial shipping operations, as evidenced by the title and the definitional framework
+
+    The internal clues consistently point towards commercial rather than recreational maritime activities
+
+    A jet ski used recreationally in a harbour does not fall within the intended scope of "ship" as contemplated by this legislation
+
+    The definition of navigation as "transportation" suggests purposeful movement rather than recreational use
+
+    The Alternative Argument
+
+    Of course, there's another side to this argument. The Crown might argue that:
+
+    The definition of ship is deliberately broad ("every description of vessel")
+
+    The purpose of the legislation includes protecting people on the water generally
+
+    A jet ski is undoubtedly a vessel used in navigation
+
+    The serious injury that occurred demonstrates exactly the kind of harm the legislation seeks to prevent
+
+    If you were to argue this side, you might conclude that Ronald could indeed be found guilty because the court should interpret "ship" broadly to protect water users generally.
+
+    Understanding Legal Argument
+
+    This demonstrates why legal practice involves genuine complexity - there are two legitimate sides to this argument. The Crown will argue that Ronald is guilty of the offence because he did cause serious injury to another person, and this is exactly the type of conduct the legislation seeks to criminalise. The defence will argue that a jet ski doesn't constitute a "ship" for the purposes of commercial shipping legislation.
+
+    Effective legal analysis doesn't require finding the "right" answer - it requires using the appropriate method, applying logic, and working through your reasoning process systematically. Working through text, context, and purpose while using the internal clues effectively demonstrates sound legal reasoning.
+
+    The key is to be

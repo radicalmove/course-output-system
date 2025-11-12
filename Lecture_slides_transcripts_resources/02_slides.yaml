@@ -1,0 +1,183 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L2 Slides.pptx
+extracted_title: The institutions of government and key features of Aotearoa New Zealand’s legal system
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - The institutions of government and key features of Aotearoa New Zealand’s legal system
+  - Today’s class
+  - What do we mean by a “criminal justice context”?
+  - Some criminal law participants
+  - 'Key concept: An “unwritten” constitution'
+  - Three Institutions of government
+  - Monarch/Sovereign (Head of State)
+  - Legislature (Parliament | Paremata)
+  - Governor-General
+  - House of Representatives
+  - Role of Parliament
+  - 'Next time:'
+  - The institutions of government and key features of Aotearoa New Zealand’s legal system
+content_blocks:
+- type: heading
+  level: 2
+  text: The institutions of government and key features of Aotearoa New Zealand’s legal system
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 1, Lecture 2
+
+    Jono Folwell
+
+    The institutions of government and key features of Aotearoa New Zealand’s legal system'
+- type: heading
+  level: 2
+  text: Today’s class
+- type: paragraph
+  text: 'Key participants within the criminal justice space
+
+    The three institutions/branches of government
+
+    Key features of Aotearoa New Zealand’s legal system'
+- type: heading
+  level: 2
+  text: What do we mean by a “criminal justice context”?
+- type: paragraph
+  text: 'The law can be classified in a number of different ways.
+
+    One distinction is between criminal law and civil law
+
+    Criminal – state vs individual, punishment
+
+    Civil – individual vs individual, compensation
+
+    For this course, by “criminal justice context” we simply mean of or pertaining to the criminal law.'
+- type: heading
+  level: 2
+  text: Some criminal law participants
+- type: paragraph
+  text: 'Members of Parliament
+
+    NZ Police (and other enforcement agencies)
+
+    Offenders
+
+    Judges
+
+    Lawyers
+
+    Members of the public
+
+    Interest groups
+
+    Media'
+- type: heading
+  level: 2
+  text: 'Key concept: An “unwritten” constitution'
+- type: paragraph
+  text: 'There is no one document setting out Aotearoa New Zealand’s constitutional arrangements
+
+    Rather, our arrangements are found in a range of statutes, documents, practices, conventions and institutions'
+- type: heading
+  level: 2
+  text: Three Institutions of government
+- type: paragraph
+  text: 'Legislature
+
+    Executive
+
+    Judiciary'
+- type: heading
+  level: 2
+  text: Monarch/Sovereign (Head of State)
+- type: paragraph
+  text: Charles III, King of New Zealand
+- type: images
+  items:
+  - description: Picture 1
+    filename: image.png
+- type: heading
+  level: 2
+  text: Legislature (Parliament | Paremata)
+- type: paragraph
+  text: 'Constitution Act 1986, s 14(1) defines Parliament as having 2 parts:
+
+    The Sovereign (Governor General or Monarch)
+
+    House of Representatives'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.png
+- type: heading
+  level: 2
+  text: Governor-General
+- type: paragraph
+  text: 'Dame Cindy Kiro
+
+    Appointed 2021 for 5 years
+
+    Appointed by Queen/King on advice of PM
+
+    Takes the role of the Head of State if they are not in New Zealand
+
+    Provides ‘Royal Assent’ to legislation'
+- type: images
+  items:
+  - description: Picture 3
+    filename: image.png
+- type: heading
+  level: 2
+  text: House of Representatives
+- type: paragraph
+  text: 'Made up of 120 MPs elected every three years
+
+    Mixed member proportional representation
+
+    Replaced First Past the Post system in 1996
+
+    Each voter has 2 votes:
+
+    72 Seats: Electorate vote (General or Maori)
+
+    48 Seats: Party vote'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: Role of Parliament
+- type: paragraph
+  text: 'Makes laws and scrutinises the executive
+
+    Note – New Zealand has a unicameral system (no ‘upper house’)
+
+    ‘Fastest legislature in the West’'
+- type: heading
+  level: 2
+  text: 'Next time:'
+- type: paragraph
+  text: "The Executive, the Judiciary, court structure, the legal profession and the criminal law\nReading: \nPenk & Russell, Chapter 7 (continue)\nPenk & Russell, Chapter 5"
+- type: heading
+  level: 2
+  text: The institutions of government and key features of Aotearoa New Zealand’s legal system
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 1, Lecture 2
+
+    Jono Folwell
+
+    The institutions of government and key features of Aotearoa New Zealand’s legal system'
+transcript:
+  format: raw_text
+  content: ''

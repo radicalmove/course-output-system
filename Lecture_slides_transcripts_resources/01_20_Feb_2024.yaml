@@ -1,0 +1,496 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecB
+recorded_date: 2024-02-20
+source_file: "Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx"
+extracted_title: "Welcome to Criminal Justice 150"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes:
+    - "Verbatim import from the Feb 20 Word file; no prose compressed or edited."
+render_hints:
+  exporter_target: "word"
+  paragraph_split: "blank_line"
+  subheading_detection: "match-exact-paragraph-start"
+  word_roundtrip:
+    heading_detection:
+      description: "Blocks with type=heading at level 2–3 map to Word Heading 2–3."
+      map:
+        level_2: "Heading 2"
+        level_3: "Heading 3"
+structure:
+  section_outline:
+    - Welcome to Criminal Justice 150
+    - Who to Contact and When
+    - Course Structure and Contact Hours
+    - The Nature of This Course
+    - Tutorial Participation and Assessment
+    - Course Expectations
+    - What You'll Learn in CRJU150
+    - Assessment Overview
+    - Learn Page - Your Primary Communication Hub
+    - Lecture Slides and Timing
+    - A Note About Module Slides
+    - Office Hours and Getting Individual Help
+    - Questions About Course Content
+    - Expectations for Contacting Lecturers
+    - Expectations for Online Learning
+    - Course Readings
+    - Understanding the Scope of Criminal Justice 150
+    - What This Course Isn't
+    - The Key Questions We Will Address
+    - Sources of Law - Let's Start the Discussion
+    - Case Law
+    - Statute Law - Parliament's Primary Output
+    - Tikanga Māori - Our Unique Legal Heritage
+    - International Law - Our Global Connections
+    - Student Exercise: Identifying Sources of Law
+    - Reflection
+content_blocks:
+  - type: heading
+    level: 2
+    text: "Welcome to Criminal Justice 150"
+  - type: heading
+    level: 2
+    text: "Who to Contact and When"
+  - type: heading
+    level: 2
+    text: "Course Structure and Contact Hours"
+  - type: heading
+    level: 2
+    text: "The Nature of This Course"
+  - type: heading
+    level: 2
+    text: "Tutorial Participation and Assessment"
+  - type: heading
+    level: 2
+    text: "Course Expectations"
+  - type: heading
+    level: 2
+    text: "What You'll Learn in CRJU150"
+  - type: heading
+    level: 2
+    text: "Assessment Overview"
+  - type: heading
+    level: 2
+    text: "Learn Page - Your Primary Communication Hub"
+  - type: heading
+    level: 2
+    text: "Lecture Slides and Timing"
+  - type: heading
+    level: 2
+    text: "A Note About Module Slides"
+  - type: heading
+    level: 2
+    text: "Office Hours and Getting Individual Help"
+  - type: heading
+    level: 2
+    text: "Questions About Course Content"
+  - type: heading
+    level: 2
+    text: "Expectations for Contacting Lecturers"
+  - type: heading
+    level: 2
+    text: "Expectations for Online Learning"
+  - type: heading
+    level: 2
+    text: "Course Readings"
+  - type: heading
+    level: 2
+    text: "Understanding the Scope of Criminal Justice 150"
+  - type: heading
+    level: 2
+    text: "What This Course Isn't"
+  - type: heading
+    level: 2
+    text: "The Key Questions We Will Address"
+  - type: heading
+    level: 2
+    text: "Sources of Law - Let's Start the Discussion"
+  - type: heading
+    level: 2
+    text: "Case Law"
+  - type: heading
+    level: 2
+    text: "Statute Law - Parliament's Primary Output"
+  - type: heading
+    level: 2
+    text: "Tikanga Māori - Our Unique Legal Heritage"
+  - type: heading
+    level: 2
+    text: "International Law - Our Global Connections"
+  - type: heading
+    level: 2
+    text: "Student Exercise: Identifying Sources of Law"
+  - type: heading
+    level: 2
+    text: "Reflection"
+transcript:
+  format: raw_text
+  content: |-
+    Generated Course Content
+
+    Welcome to Criminal Justice 150
+
+    Hello everyone, and welcome to Criminal Justice 150. I'm William Grant, and I'll be your course coordinator throughout the year. For the first half of the course, you'll be learning with John O'Fallwell, who will take you through the first six modules. I'll then step in as your lecturer for the second half, covering the remaining six modules.  [oai_citation:0‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Before we get into the exciting content ahead, let's sort out some important housekeeping matters so you know exactly who to contact and what's expected of you throughout this course.
+
+    Who to Contact and When
+
+    Getting help when you need it is important, but knowing who to ask makes the process much smoother for everyone involved.
+
+    If you're ever unsure about who to contact, feel free to reach out to me as the course coordinator. For content-specific questions about what you're learning in lectures, contact the lecturer responsible for that particular material. During the first half of the course, those questions should go to John O'Fallwell, and during the second half, they should come to me.
+
+    For administrative matters - things like extension requests, special consideration applications, or other procedural questions - you'll want to contact Natalie Welsh, our Bachelor of Criminal Justice Administrator. You can reach her at natalie.welsh@canterbury.ac.nz.  [oai_citation:1‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Course Structure and Contact Hours
+
+    Criminal Justice 150 runs across two terms with two content modules per week, giving you two hours of direct teaching contact each week. But that's not all - we've also organised five tutorials throughout the course.
+
+    These tutorials are essentially workshops that give you the opportunity to engage more closely with the module content in smaller, less formal groups. You'll typically work with a practitioner who can guide you through the more skills-based aspects of what you're learning. This hands-on approach is particularly valuable because Criminal Justice 150 is quite skills-oriented, probably more so than other courses you'll encounter in your degree.  [oai_citation:2‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    The Nature of This Course
+
+    Criminal Justice 150 is essentially a legal method course. You'll be learning how lawyers approach the law - how we interpret it, find it, and apply it - but we're doing this specifically for a criminal justice context. We're preparing you to work as practitioners in the criminal justice sector, not necessarily training you to become lawyers.
+
+    The course has been designed and adapted to be directly applicable to your future careers in criminal justice. This practical focus means the way you'll need to think and apply concepts might feel quite different from your other criminal justice courses.  [oai_citation:3‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Tutorial Participation and Assessment
+
+    The five tutorials carry real weight in your final grade. We've allocated five percent of your total course grade to participating in these workshops, but there's a specific requirement you need to meet.
+
+    To earn that five percent, you must submit worksheets for a minimum of three tutorials. This requirement allows for the reality that sometimes life happens - you might be unwell or unable to attend a workshop in person. However, there's no pro-rata system in place. If you don't meet the minimum requirement of three submitted worksheets, you won't receive any of the five percent. Submit two worksheets, and unfortunately, you won't meet the threshold.
+
+    The worksheets require a solid effort on your part. What constitutes a reasonable attempt? You need to engage meaningfully with the ideas, concepts, and problem areas the tutors have set. The point isn't to get everything perfect, but to come prepared so you can participate effectively in the workshop discussions.
+
+    We've structured it this way because we consistently find that students who attend tutorials without having engaged with the pre-materials struggle to participate in meaningful discussion. When you've worked through the worksheet beforehand, you'll have a foundation for understanding what the tutor is covering, and you can contribute to the conversation.
+
+    The worksheets will be available on the Tutorial tab of the CRJU150 Learn site, released two weeks before your scheduled tutorial. This gives you plenty of time to work through the material thoughtfully.  [oai_citation:4‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Course Expectations
+
+    We have some clear expectations for your engagement with this course, and in return, you can expect certain things from us.
+
+    We expect you to complete assigned readings before engaging with each module. This preparation makes the content much more valuable because you'll already have some familiarity with the concepts we'll be discussing.
+
+    Engage with each module's content as it becomes available, and if you fall behind, catch up as soon as possible. We can monitor engagement through the Learn system, and we consistently see a pattern where students with good intentions to catch up end up cramming everything into the few days before the exam. You'll see massive spikes in activity on Learn three to four days before exams, with students accessing materials and recordings, often watching them at increased speed to try to absorb as much as possible quickly.
+
+    This approach simply doesn't work well for CRJU150. The course requires a different type of thinking and application compared to your other criminal justice courses, so staying engaged throughout the semester is particularly important.
+
+    You should prepare for and attend all tutorials, spend appropriate time revising for each assessment, and complete all pieces of assessment work.
+
+    As a 15-point course, you should expect to spend approximately 10 to 12 hours each week studying and working on course content. This includes your contact hours - the two hours of lectures per week and tutorial time - but also encompasses reading, worksheet preparation, assessment work, and revision.  [oai_citation:5‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Before reaching out to lecturers with questions about content or readings, we expect you to engage with that material first. We can see individual engagement patterns, and it's apparent when someone hasn't attempted to work with the content before asking questions about it. We're happy to help when you've given something a solid attempt but are still uncertain or think you might have gotten something wrong. With hundreds of students in the course, this approach helps us provide better support to everyone while encouraging your independent learning skills.  [oai_citation:6‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    What You'll Learn in CRJU150
+
+    Criminal Justice 150 provides a thorough introduction to understanding legal concepts and the sources of law. You'll learn about criminal law and the justice system, and importantly, how they work together in practice.
+
+    The course is structured across five main parts, each building on the previous one to give you a comprehensive understanding of legal method and criminal justice.
+
+    Part One: Sources of Law and Legal Structures
+
+    We'll start by examining the sources of law and the structures within which laws are created. Understanding where laws come from and how they're developed gives you the foundation for everything else you'll learn.
+
+    Part Two: Case Analysis and Legal Reasoning
+
+    You'll then develop practical skills in case analysis. Every time judges make decisions, we get what's called case law. In this part of the course, you'll learn how to analyse these cases, extract appropriate information from them, and understand how they relate to the concept of precedent. This means learning how to apply principles from existing cases to new fact scenarios you might encounter.
+
+    Part Three: Statute Law and Legislative Interpretation
+
+    The third part focuses on statute law - the legislation that governs so much of our legal system. You'll learn how legislation is made, following the complete journey from initial concept through the bill-making process to when it becomes binding law. You'll discover what makes statute law legally binding, learn how to navigate pieces of legislation, and develop skills in interpreting legislative text. We'll also examine some of the challenges and issues that arise when interpreting legislation.
+
+    Part Four: Te Ao Māori and the Common Law
+
+    We'll examine Te Ao Māori and Mātauranga Māori, and how these have influenced the common law in New Zealand. The common law is the state legal system that forms the foundation of New Zealand's legal system. It has its roots in Britain and was imposed in Aotearoa New Zealand following the Treaty of Waitangi. You'll explore how Te Ao Māori has, over time, influenced the development of common law in New Zealand, creating a unique legal environment that reflects our bicultural society. We'll also look at how these principles can be applied to fact scenarios and how they might influence your reasoning process.
+
+    Part Five: International Law and Criminal Justice
+
+    Finally, in week twelve, we're going to have a look at international law. We'll explore how international law operates and how it relates to criminal justice - essentially a bit of international crime to round out your understanding.  [oai_citation:7‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    This course will challenge you to think differently about law and justice, but it will also give you practical skills that will serve you well throughout your career in criminal justice.
+
+    Assessment Overview
+
+    In previous years, we had just two major assessments, and if you failed one of those, it would knock your grade back quite significantly. This year, we've broken up the assessments into more opportunities for you to achieve better grades. Yes, you're probably looking at the number of assessments and thinking "that's a lot," but it actually gives you a real advantage. Please attempt as many of these assessments as possible.
+
+    Online Quizzes (Two quizzes, worth a combined percentage of your grade)
+
+    We'll have two online quizzes - one in week three and another in week nine. These quizzes will only cover content that has been taught up to that point, so you won't be assessed on anything that's yet to be covered.
+
+    In the third module, John will only assess you on content he has taught and things you should know based on his material up to that point. For my quiz in the second term in the ninth module, I'll only quiz you on my content that I've taught to date - I won't be including any of John's material.
+
+    The quizzes will be available on Learn and will include both short answer and multiple choice questions. You can complete them anywhere - at home, on campus, wherever suits you best. Typically, the quiz opens at 9 AM and closes at 5 PM the following day, giving you flexibility about when you take it.
+
+    Make sure you're in an environment where you can concentrate properly, ensure you have a good Wi-Fi connection, and won't be disturbed during the quiz period. There's more detailed information available on the Learn site, and we'll provide additional information closer to each quiz date.  [oai_citation:8‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Evening Test - Case Law (40% of your overall grade)
+
+    You'll have a formal test in the seventh module worth 40% of your overall course grade. This test will be conducted under exam conditions and will focus specifically on case law.
+
+    Because this assessment carries such significant weight in your final grade, you'll want to put as much effort into preparing for it as possible. Make sure you attend the tutorials that precede this test - you'll get the most relevant and useful information about the test content and the skills you'll need to demonstrate. We often work exam content and required skills into the tutorial sessions leading up to major assessments.  [oai_citation:9‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Final Exam (35% of your overall grade)
+
+    At the end of the course, you'll sit a final exam worth 35% of your grade. This will be conducted under exam conditions and will cover my material from the second half of the course. The exam will include statutory interpretation, Te Ao Māori content, and international law.
+
+    Tutorial Participation (5%)
+
+    As we discussed earlier, tutorial participation makes up 5% of your grade, requiring submission of worksheets for at least three of the five tutorials.
+
+    Grade Requirements
+
+    To pass CRJU150, you need to achieve a C- overall, which is 50%. The grading scale runs from C- (50%) up to A+ (90-100%). We strongly encourage you to attempt all assessments - remember, we've structured them this way to give you the best possible chance of success.  [oai_citation:10‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Required Textbooks and Resources
+
+    Here's some good news - there's no requirement for you to purchase textbooks for this course. Textbooks are expensive, and there's no need to waste your money on them for CRJU150.
+
+    All of your content for this entire course will be based on information that can be sourced from several key texts, primarily S.G.G. and Pink and Russell. Most of what you'll be learning can be found quite easily in these resources.
+
+    S.G.G. is extremely easy to read and provides clear explanations of key concepts. Pink and Russell goes into a little bit more detail, so if you want to take your understanding further, that's the resource to explore more deeply.
+
+    We'll direct you to the appropriate pinpoint locations in these books, depending on the content we're teaching at any particular time. All of these books are available online through links on your Learn page. If any of those links don't work - sometimes they can be corrupted or updated year to year - just send me an email and I'll make sure they're accessible.
+
+    If you prefer physical books, they're available in the library for short-term loans. There should be no issues accessing any of these resources.  [oai_citation:11‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Additional Resources
+
+    Another useful resource is the Bachelor of Criminal Justice handbook. I'm sure you've come across this in your other BCJ courses. The link is available on the PowerPoint slides, and these slides will be uploaded to Learn.
+
+    Your Learn page is one of the most important resources for Criminal Justice 150. It will give you all the information you need regarding exams, content information, and the readings you need to complete either before tutorials or before lectures.  [oai_citation:12‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Meet Your Lecturers
+
+    John O'Fallwell - First Term Lecturer
+
+    John will be taking you through the first half of the course and has been involved as a teacher in the faculty for about five or six years now. He does lecturing across both the law and BCJ degrees - you might encounter him again if you take other courses.
+
+    Beyond CRJU150, John teaches in the law school's public law course about human rights and takes third-year law students through wills and trusts. He's also a tutor in several courses, including Law 101, and for those of you planning to take CRJU160 later in your studies, he tutors many of the tutorial groups for that course as well.
+
+    When he's not teaching, John is working on his PhD research as a candidate here at the university, just entering his second year. His research focuses on military justice - staying within the criminal law space you're exploring, but with a particular focus on military law. Outside of university life, he has a little daughter at home and serves as an officer in the New Zealand Army.
+
+    John will be communicating with you via the Learn page and is looking forward to getting to know many of you over the course through lectures and other correspondence.  [oai_citation:13‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    William Grant - Course Coordinator and Second Term Lecturer
+
+    As I mentioned at the beginning, I'm your course coordinator for the entire year and will be your lecturer for the second half of the course, covering weeks seven through twelve.  [oai_citation:14‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Class Representative
+
+    Finally, let's talk about class representative opportunities. If you've attended lectures before, you'll know what a class rep does, and it looks really good on your CV.
+
+    If anybody wants to be the class rep for CRJU150, please send me an email or come see me, and we can get that process underway. The class representative serves as the liaison between the student body in the class and the course coordinators. You'll be able to pass on any concerns from your fellow classmates about the course to the course coordinator or lecturer.
+
+    There's training involved and probably free food - the UCSA manages this process. It's a valuable experience and a great way to develop leadership skills while contributing to your class community.  [oai_citation:15‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Getting Help When You Need It
+
+    If you have any questions or don't know who to contact, my email is on the Learn site: william.grant@canterbury.ac.nz. I have an open door policy and am located in Logie room 322 on the third floor. Feel free to stop by anytime.
+
+    Remember, tutorial enrolment closes at 5 PM on the Sunday immediately preceding the tutorial session. For example, if you have a 9 o'clock tutorial on a Monday, enrolment closes at 5 PM the Sunday before that session. All dates and enrolment information are clearly indicated on Learn once the systems are open.  [oai_citation:16‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Learn Page - Your Primary Communication Hub
+
+    The Learn page is going to be my primary mode of communication with you throughout this course. This is where I'll post lecture slides, resources, and announcements. If a lecture is cancelled or postponed, you'll find that information there first.
+
+    Please make sure you're checking the Learn page regularly. You should automatically receive emails to either your student email or the email address you've registered when there's a new Learn post, but it's good practice to check the page directly as well. This is what we'll be using for all course communications, so staying on top of it will help you stay on top of the course.  [oai_citation:17‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Lecture Slides and Timing
+
+    I'll be uploading module slides shortly after each module is released - usually within a few hours of the content becoming available. There are a couple of important reasons why I do it this way rather than posting them in advance.
+
+    I know some of you like to have the slides beforehand so you can add your notes directly to them, but I'd actually prefer you to focus on the content more than organising your notes during the module. The main reason I post slides after the module is released is to ensure they match exactly what we've covered. If we don't quite get through everything I planned to cover in a particular module, the slides that go up on Learn will directly match what we actually discussed.
+
+    This approach ensures that everyone accessing the content - whether immediately after it's released or at some other point - has materials that match the module content exactly, helping avoid confusion. That's the main reason for this approach.
+
+    The slides will be available very shortly after each module is released, and at that point, you can combine them with any notes you might have taken during your study.  [oai_citation:18‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    A Note About Module Slides
+
+    Just to set expectations properly: the module slides are supplemental to the content in the modules and the readings. You're not going to find all the answers on the slides, and simply reading through them won't equip you to succeed in the course. They're essentially a way to structure the content and serve as a supplement to the fuller discussion in each module.
+
+    So they're going to be a bit boring, sorry. I don't create super interesting slides with lots of graphics and animations. They're functional tools to help organise our discussions, but the real learning happens through the combination of lectures, readings, and your own engagement with the material.  [oai_citation:19‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Office Hours and Getting Individual Help
+
+    This is quite important, so please pay attention to how office hours will work. I don't have a regular office space here on campus - I mostly work out of postgraduate spaces or other parts around campus when I'm not teaching, or I work from home.
+
+    With that in mind, I'm going to be running Zoom drop-in office hours on Friday mornings from 10 AM to 12 PM, beginning next week. I won't run office hours this week because you'll barely have any content yet and are probably still getting to grips with university life.
+
+    The Zoom link will go up on Learn, and I'll let you know when it's all set up. During that two-hour window, you can log into the meeting, say hello, ask your questions, and log off - whatever works for you. There's no obligation to turn up, obviously, but that space is there if you want to ask questions.
+
+    I don't imagine it will be terribly busy - you probably won't find a whole lot of other people there, so you'll get quite personalised attention if you do choose to attend.
+
+    I'll be running these office hours throughout the course with one exception: if the final Friday of the course falls on a holiday, which is a non-teaching day. To make up for that, I'll almost certainly run one or two extra Zoom office hours either over the study break or very early in the seventh module. By that time, many of you will have started or will be well into your revision for the test, so there will be an opportunity closer to the test to pop in with questions about my content.
+
+    Of course, you can always email me as well - I'll talk about email expectations in just a moment. And you're welcome to come and talk to me after lectures most days too.  [oai_citation:20‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Questions About Course Content
+
+    If you have questions about the course content, please don't hesitate to reach out. You can contact me via email, attend my Zoom office hours, or participate in the discussion forums on Learn.
+
+    Hopefully your questions will be on topic, but I'm more than happy to hear from people who are trying to explore this area and might have an interesting comment or question. Please don't be afraid to reach out if something occurs to you.
+
+    I'll also be providing opportunities for questions at certain logical points throughout the course - once we've finished a particular topic, for example. But you might think of questions later, and that's fine too. You can always email me or bring questions to office hours.
+
+    I'm also going to try to make the course content interactive through discussion forums and activities. These will be opportunities where I'm mainly looking for your opinions or ideas, not necessarily correct answers.
+
+    So that's my approach to questions - I want to encourage engagement and discussion throughout the course. We'll try to break things up and make them interactive when we can.  [oai_citation:21‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Expectations for Contacting Lecturers
+
+    I won't harp on about this too much since we've already covered some basic expectations, but there are a few specific points about contacting lecturers that are worth emphasising.
+
+    If you contact me with a question about the content, we expect you to have done at least some work towards answering that question yourself. That's simply what it means to be a tertiary student - you're not at high school anymore, and we expect you to engage with the material before seeking help.
+
+    If you're going to email me with a question, that's great, but try not to make it a question that I've clearly answered in a lecture. What I'd like you to do is show your working a bit. Don't just ask "What is X?" Instead, try something like "I've been thinking that X might be Y. Is this correct?" Show that you've done some thinking about the issue.
+
+    If you're totally lost, I understand that might not always be possible, but the general principle is that you should do the work yourself and try to reach an answer before asking for help.
+
+    I'm surprised I have to cover this next point, but I've had reason to in the past: rude or aggressive communications with lecturers will not be tolerated at all. Keep your communications civil. There might be times during the year when life causes you frustration - maybe even I cause you frustration - but you need to express yourself appropriately.
+
+    As a rule, any rude or offensive communications to staff will be referred to the dean for action. I'm hoping not to have to say anything more about that.
+
+    Lastly, regarding timing: sure, you might want to email me at two in the morning when you're doing your work, and that's fine. But I won't be replying at two in the morning. Same thing with Fridays - if you email me at four o'clock on a Friday afternoon, I probably won't get back to you until Monday morning. There might be a little wiggle room around that, but basically expect nine-to-five, Monday-to-Friday hours for when you might get a response.  [oai_citation:22‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Expectations for Online Learning
+
+    Since we're talking about expectations, let's cover online learning behaviour as well. When engaging with course content, try to minimise distractions. These are pretty much "big kids' rules" - focus on the course material and take notes as needed. Try not to multitask with social media or work for other courses while studying CRJU150 content.
+
+    All course content is recorded and available through the university's learning management system for your convenience.  [oai_citation:23‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Course Readings
+
+    Basically, at the end of each module, I'll give you an idea of what I want you to have read by the next module. I understand that you're managing multiple courses and commitments, so I try to set realistic reading expectations. If you don't have time to read a whole chapter immediately, that's fine, but you should aim to have it done before moving too far ahead in the course.
+
+    The reading assignments will be on the module slides, mentioned in the module content, and I'll try to put up an indication on Learn of what readings go with what modules.
+
+    Are there any questions about administrative matters at this point? That's quite a lot of information to process.  [oai_citation:24‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Understanding the Scope of Criminal Justice 150
+
+    Now I want to spend most of what we have left in today's lecture framing the scope of the course and what we're going to be looking at, particularly in the first term.
+
+    What exactly are we going to be considering when we talk about criminal justice? For example, what's the difference between criminal law - which this paper is not - and criminal justice, which this paper is? There are lots of overlaps, but they're quite different things.  [oai_citation:25‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    What This Course Isn't
+
+    Let me start with a couple of points about what this course isn't going to be, so you have clear expectations.
+
+    We're not considering the ontology of law. That is, we're not looking at what it means for something to be law. We start from a presumption that law simply is - a positivist view of law. The law is law because it's been produced in the correct way through the various processes that create law. We're not going beyond that to ask philosophical questions like "What does it mean for something to be law?" That area of study is known as jurisprudence, which is an entire body of legal study in its own right.
+
+    We're also not answering normative questions about what the law should or ought to be. No doubt many of you are interested in aspects of that, especially as you move through the course. This won't be so much the focus of this course, but especially in CRJU160, when you look at some of the social issues that arise out of the criminal justice process, some of you will be thinking, "Is this how the law ought to be?" Again, that's not really our focus here.
+
+    We're asking a descriptive question: What is the law? And in answering that overarching question, we have several sub-questions we'll consider.  [oai_citation:26‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    The Key Questions We Will Address
+
+    So where does law come from? I'm going to talk a bit about that in today's overview, and then most of the course is structured around exploring the various sources of law.
+
+    How do we interpret those sources of law? Unfortunately, it's not as straightforward as simply reading and understanding. There are specific skills we need to develop to do this effectively.
+
+    And finally, how can we use our understanding of the law and those interpretive skills to actually apply legal reasoning? How do we take what we know and use it to solve real problems?
+
+    Those are the aims of this course, and that's what we are and aren't going to be focusing on.  [oai_citation:27‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Sources of Law - Let's Start the Discussion
+
+    For those who were hopefully paying attention to what I just said, where does law come from? What are some of the sources of law?
+
+    You might be thinking of decisions of judges - case law that arises out of cases that come before the courts. That's an excellent starting point.
+
+    What else might you consider?
+
+    Legislation, certainly. Things like statutes that come from Parliament are examples of legislation. The law as set out in legislation.
+
+    You probably have some foundational understanding of where law comes from, and we'll build on these concepts throughout the course.  [oai_citation:28‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Case Law
+
+    It's important to draw a distinction between decisions and the law that arises out of cases. Cases will always have a decision of some kind - usually an outcome. In a criminal law trial, the decision might be that a person's appeal is dismissed. That's a decision, an outcome for the parties to that case - the offender and, say, the police. But that decision doesn't tell us anything about the reasons behind it.
+
+    The law, in conjunction with the facts, forms the reasons behind the decision. That's what we're looking at when we talk about case law - understanding how to interpret the law that arises out of cases.
+
+    Case law might be the law that comes out of one specific case, but more likely - and more commonly as we see it - it's the law that arises out of a series of cases over time. Through a pattern of decisions, legal principles are developed. So we're not so much interested in individual outcomes in cases, but rather the law that underpins those outcomes and has been developed over time.
+
+    That's really what we're going to be looking at over the next five to six weeks - how to analyse cases and do legal reasoning in relation to that case law.  [oai_citation:29‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Statute Law - Parliament's Primary Output
+
+    The next major source is statute law. Another term for this source of law is legislation, but we should be a little bit careful with that terminology. All statutes are legislation, but not all legislation takes the form of statute.
+
+    Statutes are the primary output of Parliament, which is our main legislative body. Parliament produces statutes that set out the law. But there are other bodies that can create legislation, essentially with the authority of Parliament. Those won't be statutes - they might not have quite the same legal pedigree as statutes, but they still broadly come under this umbrella of legislation.
+
+    Some examples of legislation and statutes in the criminal law context include the Crimes Act 1961, which sets out most major criminal offences, and the Sentencing Act 2002, which deals with, as you might expect, sentencing. Those are both statutes and represent statute law.
+
+    There are some important differences to highlight between case law and statute law. Case law, as I've indicated, has to be gleaned by reading cases and analysing judges' thinking, sometimes across a series of cases over time. Statute law, on the other hand, expressly lays out a legal position on something. The Crimes Act 1961 is designed to set out criminal offences under New Zealand law, and it does so quite explicitly. This generally makes statute law more accessible because of that direct approach.
+
+    As you'll see in the second term with me, though, the structure of statutes, the language used, and the way they're written requires a special set of skills to properly read and interpret. That's why we have a whole section on statutory interpretation.
+
+    The other important characteristic to note about statute law is that it is the highest form of law in Aotearoa New Zealand. This is due to a concept called Parliamentary Sovereignty, which we're going to cover in detail next time. But basically, the law that Parliament makes - statute law - is the supreme form of law, and it will trump other forms of law where they conflict.
+
+    This is especially important since, in modern times, most things are governed by statute. The common law and case law still have a role to play in interpreting statute or expanding on the law as set out in statute. And of course, where things are not governed by statute at all, case law will generally have a position on it.  [oai_citation:30‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Tikanga Māori - Our Unique Legal Heritage
+
+    The third major source we need to discuss is Tikanga Māori. You're going to look at this in much more detail with me in the second half of the course, but let me introduce the concept now.
+
+    Tikanga Māori is unique to Aotearoa New Zealand, as you might imagine. It's the set of customs, norms, and social rules that govern Māori society. The place of Tikanga Māori in our constitutional and legal systems hasn't always been clearly settled. Attitudes towards Tikanga Māori have tended to vary over time and have reflected general attitudes towards Te Tiriti o Waitangi and Māori-Crown relations.
+
+    At various times, Tikanga Māori has been said to exist or not exist, to have the force of law or not have the force of law. Despite this inconsistent history, it's clearly recognised as a source of law today, and it's necessarily culturally informed.
+
+    Tikanga Māori will often differ from, or outright conflict with, other sources of law - for example, case law, which comes from a colonial United Kingdom-based system and reflects those cultural norms rather than Māori cultural norms.
+
+    Let me give you a quick example that illustrates this potential conflict. There have been several cases dealing with who has the right to decide where a person is buried following their death. The common law position from case law and statute is quite clear - this right rests with the immediate next of kin, for example, the partner of the deceased.
+
+    Under Tikanga Māori, though, the place of interment is decided by the wider whānau and reflects where that person came from. So there have been several cases - sometimes inaccurately referred to as "body snatching" cases - where Māori whānau of the deceased have uplifted the body against the wishes of the person who would otherwise have the right to decide where they're buried, and have had the body taken somewhere else for burial according to tikanga.
+
+    This is an example of where Tikanga Māori and a European understanding of law can come into conflict. They're not always harmonious, and navigating these differences is an important part of understanding our legal system.  [oai_citation:31‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    International Law - Our Global Connections
+
+    Finally, we have international law. We have all the law that arises domestically here at home, but we're also affected by law that's created internationally. This includes treaties we've signed, international conventions we're party to, and other forms of international legal obligations. We'll explore this in detail towards the end of the course.
+
+    These, then, are the main sources of law we'll be examining throughout Criminal Justice 150. Each one requires different skills to understand and interpret, and each plays a different role in our overall legal system.  [oai_citation:32‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)
+
+    Student Exercise: Identifying Sources of Law
+
+    Activity: Read the following scenarios and identify which source(s) of law would be most relevant in each situation. Explain your reasoning.
+
+    Scenario 1: A person is charged with burglary under section 231 of the Crimes Act 1961.
+
+    Scenario 2: A judge must decide whether evidence obtained through an illegal search should be excluded from a trial, and there's no specific legislation covering this situation.
+
+    Scenario 3: A Māori defendant requests that their sentencing hearing incorporate traditional Māori practices for accountability and restoration.
+
+    Scenario 4: New Zealand must decide how to handle the extradition of a person wanted for war crimes in another country.
+
+    Answers and Explanations:
+
+    Scenario 1: Statute Law - The Crimes Act 1961 is legislation passed by Parliament that defines criminal offences. This is a clear example of statute law in action.
+
+    Scenario 2: Case Law - When legislation doesn't provide specific guidance, judges look to previous court decisions (precedents) to guide their reasoning. The exclusionary rule for illegally obtained evidence has been developed through case law.
+
+    Scenario 3: Tikanga Māori - Traditional Māori practices and values around justice and restoration represent tikanga Māori as a source of law. Courts increasingly recognise tikanga in sentencing decisions.
+
+    Scenario 4: International Law - Extradition treaties and international criminal law conventions would govern this situation. New Zealand's international legal obligations would be the primary source of law.
+
+    Reflection: Notice how these sources can sometimes work together. For example, a burglary case (Scenario 1) might involve statute law for the offence definition, case law for evidence rules, and potentially tikanga Māori for sentencing approaches. Understanding how these sources interact is a key skill you'll develop in this course.
+
+    In-Confidence
+
+    In-Confidence
+
+    In-Confidence
+
+    In-Confidence
+
+    In-Confidence
+
+    In-Confidence  [oai_citation:33‡Feb 20 - CRJU150-24S1-LecB-Le-s1-full_course_content.docx](sediment://file_0000000045587207bc13a558b4d18844)

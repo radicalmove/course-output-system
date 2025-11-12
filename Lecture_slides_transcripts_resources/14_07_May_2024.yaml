@@ -1,0 +1,629 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecB
+recorded_date: 2024-05-07
+source_file: "May 7 - CRJU150-24S1-LecB-Le-s1-full (2)_course_content.docx"
+extracted_title: "The Need for Statutory Interpretation"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes: ["Transcription from lecture; includes examples and student exercises."]
+structure:
+  section_outline:
+    - The Need for Statutory Interpretation
+    - Understanding the Challenge
+    - The Role of Good Drafting
+    - Common Reasons for Statutory Interpretation
+    - The Nature of Language (multiple meanings; semantic drift)
+    - Inconsistency
+    - The Passage of Time
+    - The Courts' Role and Limitations
+    - The Courts' Interpretive Function
+    - Case Study: "Driving" – R v Inclination
+    - Case Study: "Supply" – R v McGuinness
+    - Student Exercise: Amplified sound device (fictional statute)
+    - Wybrow v Chief Electoral Officer (inconsistency)
+    - Desuetude & Ambulatory approach (Corkery & Carpenter)
+    - Student Exercise: Ambulatory approach (phonographic recording)
+    - Conclusion
+transcript:
+  format: raw_text
+  content: |-
+    The Need for Statutory Interpretation
+
+    Welcome to our exploration of statutory interpretation! Before we begin, a quick administrative note - we have a quiz coming up that opens at 9 a.m. tomorrow and closes the day after at 5 p.m. It's spread over two days because we don't typically give extensions on quizzes. You'll need to manage your own time to ensure you're in a space where you can complete the quiz without interruptions and have stable internet access. The quiz will cover all the tikanga content as well as our very first module on statutory interpretation.
+
+    Now, this module will help you understand why we need methods and processes for interpreting legislation, and what has given rise to this need in our legal system. We'll be looking at some legislative examples, exploring common reasons for statutory interpretation, examining the historical development of these principles, and then moving on to the main statutory interpretation methods in subsequent modules.
+
+    Understanding the Challenge
+
+    Let's start with a practical example to illustrate why statutory interpretation matters. Consider this excerpt from the Crimes Act 1961, which defines the offence of common assault:
+
+    Section 196: Common assault  
+    Everyone is liable to imprisonment for a term not exceeding one year who assaults any other person.
+
+    To establish this offence, we need to understand what "assault" actually means for the purposes of this Act. This leads us to the interpretation section of the legislation.
+
+    Section 2: Interpretation of assault  
+    "Assault" means the act of intentionally applying or attempting to apply force to the person of another, directly or indirectly, or threatening by any act or gesture to apply such force to the person of another, if the person making the threat has, or causes the other to believe on reasonable grounds that he or she has, present ability to effect his or her purpose.
+
+    Now, let's test this definition with a scenario. Picture this: it's a football match, nearing the end of the final quarter. The opposition has the ball and is likely to score the tie-breaking point. There's only one defence player from your team close enough to the opposition player with the ball. In attempting to intercept the ball, the defence player's shoulder makes contact with the opposition player briefly. This contact causes the opposition player to topple over.
+
+    Looking purely at the wording of the legislation above, could this scenario be considered an assault? Have a think about it for a moment.
+
+    Some of you might say yes - there's physical contact with force, and it appears intentional. Others might argue that it's not really assault because it's part of the game, like in a boxing match where both participants have consented to the activity. Even if it's an illegal tackle, it's still within the context of a legitimate sporting activity.
+
+    If we examine the definition strictly, there was intentional application of force to another person. The defence player intended to make contact, and force was applied that caused the opposition player to fall. Based on the wording alone, this situation could meet the definition of assault under the Crimes Act.
+
+    But this creates an obvious problem. There are clearly situations where an offence shouldn't result from the intentional application of force to another person. Think about boxing matches, where both participants have consented to "get smacked around" as part of the legitimate activity. Or consider medical procedures, where a surgeon intentionally applies force by cutting into a patient's body.
+
+    This brings us to the heart of the matter: Parliament's intention. When Parliament drafted this legislation, did they intend for rugby tackles, boxing matches, or surgical procedures to constitute criminal assault? Almost certainly not.
+
+    This example demonstrates why statutory interpretation is such a vital skill for legal practitioners. The words of a statute may seem clear on their face, but their application to real-world situations often requires careful analysis of Parliament's underlying purpose.
+
+    The Role of Good Drafting
+
+    Ideally, statutes should be crafted to avoid ambiguity. Good legislative drafting aims to create laws that are:
+
+    Clear - The intention of how the provision should have effect is evident
+
+    Unambiguous - They don't give rise to a broad range of conflicting interpretations
+
+    Easy to apply - They can be readily applied to everyday situations
+
+    However, even with rigorous drafting procedures, certain challenges will always arise that necessitate statutory interpretation.
+
+    Common Reasons for Statutory Interpretation
+
+    Even the most carefully drafted legislation will encounter interpretation challenges. Three main factors consistently create this need:
+
+    The Nature of Language
+
+    One of the fundamental reasons that gives rise to a need for statutory interpretation on an ongoing basis, even if a piece of legislation has been drafted to perfection, is the nature of language itself. Language is inherently imprecise, and this creates ongoing challenges for legal interpretation.
+
+    This principle was articulated in the English case C-Food Court Estates Limited v Asher, where the court stated that "the English language is not an instrument of mathematical precision." While this is a British case, it has been accepted as relevant in our jurisdiction and captures a fundamental truth about legislative drafting.
+
+    There are several reasons why language cannot achieve mathematical precision:
+
+    Multiple Meanings of Words
+
+    Defining words is genuinely difficult because words often have multiple meanings depending on context. Take the word "novel," for example. It can mean a fictional book of a particular length, or it can be an adjective meaning something new or original - as in "novel coronavirus," referring to a new virus. The word "run" has over 600 different meanings depending on how it's used!
+
+    In legal contexts, this ambiguity becomes particularly problematic. Consider the word "vehicle" - does it include bicycles? Wheelchairs? Shopping trolleys? The answer depends entirely on the context and purpose of the particular legislation.
+
+    Semantic Drift: How Language Evolves
+
+    Language is a living thing that's constantly evolving and developing. One particularly fascinating aspect of this evolution is semantic drift - the process by which word usage changes over time, often to the point where modern usage is completely different from the original meaning.
+
+    Consider the word "nice." Originally, "nice" meant foolish, ignorant, frivolous, or senseless. The semantic journey of this word is remarkable:
+
+    Pre-1300s: foolish or ignorant
+
+    14th century: timid and faint-hearted
+
+    Late 14th century: fussy and fastidious
+
+    1500s: precise and careful
+
+    Modern usage: agreeable, delightful, kind and thoughtful
+
+    I can't imagine calling someone "nice" today and meaning they're ignorant or frivolous!
+
+    Another striking example is the word "gay." Originally it meant light-hearted, joyous, bright and showy. It started shifting towards more negative connotations in the 17th century, when it was used to refer to prostitutes, womanisers, and brothels - a "gay house" was a pleasure house. By the mid-20th century, the word had come to refer to homosexuals, which is still in use. But in contemporary times, there's been another semantic shift, and the term is sometimes used as a derogatory synonym for silly, dumb, or boring.
+
+    So you have a situation where language is consistently evolving. Words are difficult to define, they have multiple meanings, and language is a living process that's constantly changing. There are probably words that students use today that would have been completely foreign to previous generations! When comprehensive legislation is written to cover a broad range of circumstances, the language is set on paper, but it remains subject to these ongoing changes in language. It becomes the court's role to decide what words or phrases mean in any given situation.
+
+    This creates a fascinating tension in law: we need legal certainty and predictability, yet we're working with a tool - language - that is inherently fluid and evolving. This tension is one of the fundamental reasons why statutory interpretation has developed into such a sophisticated area of legal practice.
+
+    Inconsistency
+
+    Sometimes different sections of the same Act, or different Acts dealing with related matters, may appear to conflict with each other. Courts must then determine how to reconcile these apparent inconsistencies.
+
+    The Passage of Time
+
+    Laws are written at specific points in time, but they must continue to operate in changing circumstances. Technology advances, social attitudes shift, and new situations emerge that the original Parliament could never have foreseen.
+
+    The Courts' Role and Limitations
+
+    The relationship between Parliament and the courts in statutory interpretation has clear boundaries. In Z v Z (No 2), the court established a fundamental principle:
+
+    "Where it is clear that Parliament has not intended a particular outcome, the courts cannot import it."
+
+    This statement reflects the principle of parliamentary supremacy. Parliament has the supreme authority to create law, and legislation ranks as one of the highest sources of law in our legal system. When Parliament creates law, it does so with particular intentions in mind.
+
+    Courts can interpret statutes, but they cannot amend them. If a court were to ignore Parliament's clear intention and impose their own preferred outcome, this would constitute "judicial legislating from the bench" - essentially, judges making law rather than interpreting it.
+
+    You might wonder - what happens if a judge does overstep and legislates from the bench? Well, all judgments are generally available and reported (or unreported but still accessible). It would be the responsibility of the Crown to challenge such a decision in a higher court, arguing that the judge has exceeded their proper interpretive role.
+
+    The Courts' Interpretive Function
+
+    When we're dealing with statutory interpretation rather than common law development, the court's function becomes quite specific and constrained. The court's clear function in such cases is to give effect to the intention of Parliament. Essentially, it's the court's job to find out what Parliament's intention was in creating that law - what is the objective of that piece of legislation and that particular provision - and then apply that understanding.
+
+    So the courts have a purely interpretive function. They can't make law. They can't amend legislation. Going back to our sports assault example, where the text and wording of the provision suggests quite clearly that there has been an assault, but it would be ridiculous to suggest that Parliament intended that an assault on a sports field ought to be covered by the offence, the court needs to somehow figure out whether Parliament in fact did intend for the crime of assault to be made out in sporting situations.
+
+    Take rugby as a clear example. You don't go onto the field and indicate to every single person that "I give you permission to assault me essentially in this particular defined way." The offence of assault does cover that situation technically, but it would be ridiculous to assume that we need to be prosecuting assault in those sporting contexts. Because the piece of legislation doesn't indicate that sporting situations are exempt, the court needs to have a process to follow in order to define what Parliament's intention was in the absence of a provision saying "except in situations that involve sport."
+
+    Now, it's not always clear what Parliament's intention was. Some pieces of legislation have a section that defines their purpose. Some don't. Some pieces of legislation, especially older ones, make it really difficult to find the parliamentary debates, and from those debates to determine what Parliament's intention actually was. So over time, the courts have had to develop consistent approaches to interpreting legislation in order to give effect to what Parliament's intention was.
+
+    Parliament's intention can be determined through several sources:
+
+    Hansard debates - The parliamentary debates where ministers articulate the purpose of the legislation during the rigorous lawmaking process
+
+    The overall form and structure of the legislation and what it's trying to achieve
+
+    The broader context of related legislation and legal principles
+
+    When Parliament's intention is unclear, courts have a role in interpretation. But when that intention is clear - even if a judge personally disagrees with it - the courts must respect Parliament's supremacy in the lawmaking process. If they don't, and they import an intention that Parliament clearly didn't have, they're essentially making up the law rather than interpreting it.
+
+    This tension between the need to apply legislation sensibly to real-world situations, while respecting Parliament's intentions, creates the framework within which statutory interpretation operates. Understanding this balance is essential for anyone working with legislation, whether as a lawyer, judge, or legal scholar.
+
+    Let's examine a practical case that perfectly illustrates how the imprecise nature of language creates real challenges for statutory interpretation. The case of R v Inclination from the 1970s provides an excellent example of how courts must grapple with seemingly simple words that turn out to be surprisingly complex.
+
+    The Legislative Framework
+
+    R v Inclination involved an offence under section 35(1)(a) of the Transport Act 1962, which creates an offence for "driving a motor vehicle whilst being disqualified." On its face, this seems straightforward - if you're disqualified from driving and you drive a vehicle, you've committed an offence.
+
+    But what exactly does "driving" mean?
+
+    The Facts
+
+    The facts of this case were quite unusual. The defendant had indeed been disqualified from driving, and he had been charged with the offence of driving whilst disqualified. However, he wasn't actually in the driver's seat when the alleged offence occurred. Instead, he was in the passenger seat, with someone else in the driver's seat, and he was reaching over and operating the steering wheel. He was not operating the gearbox, clutch, brakes, or accelerator - just the steering wheel.
+
+    The question for the court was: can this be considered "driving" for the purposes of the offence?
+
+    The Existing Legal Test
+
+    This wasn't the first time courts had grappled with the boundaries of "driving." There was a previous English case involving a broken-down vehicle being towed, which had asked whether somebody in the driver's seat of a vehicle being towed could be found to be driving if they were merely operating the steering wheel.
+
+    The English court held: "No doubt [he is] controlling it to some extent. No doubt he is doing many things which a driver would have to do, but before he can be convicted of being a person driving a motor car in a dangerous manner, he must, it seems to me, be shown that he has at least driving - that is to say, making the vehicle go."
+
+    So the test from this English case suggested that "driving" required "making the vehicle go" - actually propelling the vehicle forward.
+
+    Applying the Test
+
+    Using this precedent, the person in R v Inclination was merely operating the steering wheel and was not making the vehicle go. He wasn't operating the clutch or other controls that would propel the vehicle. Under the established test, this wouldn't constitute "driving."
+
+    But let's think about this practically. The defendant was clearly trying to circumvent the disqualification by arguing "I'm in the passenger seat, I'm not actually driving, I'm just operating the steering wheel." From a policy perspective, should this kind of technical evasion succeed?
+
+    Testing the Boundaries Further
+
+    Consider an even more challenging scenario: what about a vehicle perched at the top of a steep hill? A disqualified person has just finished at the pub and wants to get back to his place at the bottom of the hill. He gets his mate to push the vehicle off the top of the hill. He's not causing the vehicle to go - gravity is doing that. He's merely operating the steering wheel whilst the vehicle is in motion to get to the bottom of the hill.
+
+    Should that person be convicted of driving whilst disqualified?
+
+    Under the strict "making the vehicle go" test, probably not - he's not propelling the vehicle, gravity is. But again, this seems like exactly the kind of situation the legislation was designed to prevent.
+
+    The Interpretive Challenge
+
+    These scenarios highlight the fundamental challenge of statutory interpretation. The word "driving" seems simple enough, but when we try to apply it to unusual factual situations, its boundaries become unclear.
+
+    The Court's Approach to "Driving"
+
+    The court recognised that there's a broad range of facts in any given situation that may or may not fit the exact wording of an offence. The word "driving" needed to be defined, but it wasn't working for all these examples in the interests of justice.
+
+    In the first example (the vehicle being towed), it was in the interests of justice not to convict that person. In the second example (the person reaching over to steer), it may well be in the interests of justice to convict that person.
+
+    If we take a literal approach to statutory interpretation in this context, the verb "driving" could mean any number of things in any number of situations. It could be taken to mean "causing to go." If that's the case, then in Clayton's situation where he's reaching over, we wouldn't make out that offence because he didn't make the vehicle go. Alternatively, it might mean "steering the vehicle," in which case this person would be found to be operating or driving the vehicle, and therefore would be found guilty.
+
+    Finding Parliament's Purpose
+
+    The court had to look at the purpose of the provision. What was the provision actually trying to achieve? What did Parliament intend by creating such an offence?
+
+    In this case, the purpose of section 35 was to prohibit a disqualified driver from driving in order to protect the public from the failings of that particular driver and to punish them for an earlier breach.
+
+    Therefore, the court found that the proper test as to whether a person was driving was whether they played an active part in the operation of the vehicle. It mattered not whether the person was involved in making the vehicle go.
+
+    This would cover the example where Clayton was reaching over because he was participating in and playing a vital part in operating the vehicle. It would also cover the situation where someone has stumbled out of the pub and got their mate to push them down the hill, because they're playing a substantial part in the operation. The purpose of the offence is to protect society against disqualified drivers, so the courts developed a definition that was capable of giving effect to that purpose whilst staying true to the words available to interpret within the particular piece of legislation.
+
+    The Challenge of "Supply": R v McGuinness
+
+    Another excellent example of the interpretive challenges courts face involves the case of R v McGuinness, which dealt with the Misuse of Drugs Act 1971, section 5, subsection 3: "possessing a controlled drug with intent to supply it unlawfully to another."
+
+    In this case, it was the word "supply" that the courts were called upon to interpret.
+
+    The Facts
+
+    A package containing 227 grams of cannabis resin was found under the driver's seat of the defendant's car. The package wasn't the defendant's, but the vehicle was. It had been left there by a friend whom the defendant assumed would return to retrieve the package.
+
+    The defendant didn't touch the package. It wasn't their package. They had no intention to control the package. They merely passively waited for their friend to come back to retrieve that particular package. But they owned the vehicle, so it was technically under their control.
+
+    The question for the courts was whether the defendant had an intention to supply a controlled drug. If he intended, even passively, for that drug to be returned to his friend, was that "supply"?
+
+    The Ordinary Meaning of "Supply"
+
+    If we think about the ordinary meaning of "supply," it means furnishing or providing to another person something which is wanted or required in order to meet their requirements or wants. It denotes more than just a mere transfer of physical control of some object from one person to another. There needs to be an intention regarding the use of the item that's being transferred or supplied.
+
+    In this particular case, the question was whether passively leaving the package in the vehicle, knowing full well that it was there, constituted furnishing or providing to another person something which that other person wanted or required.
+
+    Considering the Interests of Justice
+
+    This raises an important question: in the interests of justice, is it appropriate to find this person guilty of this offence? It's a serious offence with significant potential penalties. The defendant wasn't out there selling drugs or actively dealing. They were simply waiting for their friend to come back and retrieve what was already their property.
+
+    However, if we're taking a literal approach to this provision and looking at the term "supply," there was a providing to another person of something which was wanted or required. The friend presumably wanted to retrieve the drugs, and there was an assumption they would come back for them. There was potential for physical transfer to someone who wanted that drug, regardless of whether the defendant had claimed possession of it initially.
+
+    A Comparative Scenario
+
+    Consider this contrasting scenario: a drug addict who is in lawful possession of Physeptone (methadone), an opiate used for drug dependency, has four ampoules of the drug. He hands three of these ampoules to his friend to hold whilst he goes into a public restroom to administer the fourth ampoule. Whilst waiting outside the public bathroom, a police officer sees the friend with a handful of classified drugs and asks if he has a prescription, to which the person replies no.
+
+    The question is whether the friend, for the purposes of the Misuse of Drugs Act, has an intention to supply their friend with the drug.
+
+    There's clearly an intention to hand it back. If we're taking a literal approach, there's a clear intention to supply a drug to another person. Looking at the ordinary meaning of "supply," this offence could be made out on the facts and on the literal translation of the word "supply."
+
+    But most people's gut reaction would be that this person ought not to be found guilty of this offence. The circumstances are very different from the McGuinness case, even though there are similarities.
+
+    The Court's Resolution
+
+    The court reasoned that for there to be an intent to supply for the purposes of the offence, there must be a transfer of physical control which is for the benefit of the recipient of the article.
+
+    In both cases, there's a benefit to the recipient. In the methadone case, it's a lawfully prescribed medication to manage a medical condition. In the McGuinness case, there was an intention to benefit by returning the cannabis to the person to use for their purposes.
+
+    However, the position in McGuinness was unlawful, which distinguished it from the methadone case where possession by the original owner was legal. The policy argument is that it's lawful to return an item that was lawfully possessed in the first place.
+
+    Both situations technically make out the offence, but because there was lawful transference in the methadone case, it doesn't count as an offence. Parliament's intention was not to convict lawful transference. In McGuinness, there was no lawful transference. The substance wasn't legal, so the court determined it wasn't in justice's best interests to allow that to go unanswered, because of the policy implications of knowingly allowing a controlled substance to be supplied back to an individual unlawfully.
+
+    This case study perfectly demonstrates why courts have developed specific methodologies for interpreting legislation - methodologies we'll explore in detail in our upcoming modules on the main approaches to statutory interpretation.
+
+    Student Exercise: Applying Statutory Interpretation Principles
+
+    Scenario: The Noise Control Act 1995 (fictional) contains the following provision:
+
+    Section 12: No person shall operate any "amplified sound device" in a residential area between the hours of 10 p.m. and 7 a.m.
+
+    Consider these three situations:
+
+    A person playing loud music through wireless Bluetooth headphones at 11 p.m.
+
+    A person using a megaphone to call their cat at midnight
+
+    A person playing an acoustic guitar (no amplification) very loudly at 2 a.m.
+
+    Your task: For each situation, analyse whether it would fall within the scope of "amplified sound device" and explain your reasoning. Consider:
+
+    The ordinary meaning of the words
+
+    The apparent purpose of the legislation
+
+    How technological changes might affect interpretation
+
+    Any ambiguities in the language
+
+    Answer and Explanation:
+
+    Situation 1 (Bluetooth headphones): This would likely NOT fall within the scope of "amplified sound device" for the purposes of this provision. While the headphones do amplify sound electronically, the apparent purpose of the legislation is to prevent noise disturbance to neighbours in residential areas. Headphones, by their very nature, direct sound only to the wearer and don't disturb others. A court would likely find that Parliament's intention was to control noise that affects the broader community, not personal listening devices.
+
+    Situation 2 (Megaphone): This would clearly fall within the scope of "amplified sound device." A megaphone electronically amplifies the human voice, and using it at midnight in a residential area directly conflicts with the legislation's apparent purpose of maintaining quiet during sleeping hours. The ordinary meaning of "amplified sound device" would encompass a megaphone.
+
+    Situation 3 (Acoustic guitar): This presents the most interesting interpretive challenge. An acoustic guitar is not electronically amplified, so under a literal reading, it wouldn't be an "amplified sound device." However, one could argue that the guitar "amplifies" the sound of the strings through its resonating body. The key question becomes whether Parliament intended "amplified" to mean only electronic amplification, or whether it could include acoustic amplification. Given that the purpose appears to be controlling disruptive noise regardless of the method of sound production, a court might need to consider whether the acoustic guitar falls within the spirit of the legislation, even if not the letter.
+
+    This exercise demonstrates how seemingly simple legislative language can create complex interpretive questions when applied to real-world situations. Each case requires careful consideration of the words used, Parliament's likely intention, and the practical consequences of different interpretations.
+
+    Another significant reason for the need for statutory interpretation is inconsistency. Sometimes, regardless of our best intentions to draft perfect legislation, inconsistencies arise. Some legislation is enormous in scope, and statutes are not always internally consistent, nor are they always consistent with other statutes.
+
+    When courts are faced with a situation of inconsistency across two pieces of legislation, they need to decide, according to the relevant facts, which piece of legislation takes precedence. This is particularly challenging because both pieces of legislation have undergone the same lawful process of becoming law, and both have the same force of law.
+
+    The same interpretive challenge arises when there's an inconsistency within a single statute. Courts must find a way to reconcile these internal contradictions whilst giving effect to Parliament's overall intention.
+
+    This was precisely the situation in the case of Wybrow v Chief Electoral Officer (1980), which provides an excellent example of how courts handle legislative inconsistencies.
+
+    The Wybrow Case: Conflicting Legislative Provisions
+
+    In Wybrow v Chief Electoral Officer, the court was faced with two provisions within the same electoral legislation that appeared to contradict each other:
+
+    Section 106, Subsection 1 provided that a voter shall exercise his vote by marking his ballot paper by striking out the name of every candidate except the one for whom he wishes to vote.
+
+    Section 115, Subsection 2 provided that a returning officer shall reject as informal any ballot paper that does not clearly indicate the candidate for whom the voter desired to vote.
+
+    In this case, Wybrow had ticked the box of the candidate he wished to vote for, rather than striking out all the other names. This made his vote incorrect according to Section 106, Subsection 1, but potentially valid according to Section 115, Subsection 2, which focused on whether the voter's intention was clear.
+
+    The Court's Resolution
+
+    Faced with this inconsistency within the same piece of legislation, the court needed to decide whether the vote was valid or not. The court held that it was a question of fact in every case whether the ballot paper clearly indicated the candidate for whom the voter decided to vote.
+
+    The court reasoned that it didn't matter that one provision suggested the vote was incorrect whilst the other suggested it was correct. The fundamental purpose and objective of the electoral legislation was to ascertain whom the individual was trying to vote for, and it was the court's purpose to give effect to that underlying intention.
+
+    This approach demonstrates how courts resolve legislative inconsistencies by looking beyond the literal wording to the broader purpose of the legislation. Rather than getting caught up in technical compliance with one provision versus another, the court focused on what Parliament was ultimately trying to achieve - determining the voter's genuine intention.
+
+    The Wybrow case illustrates an important principle: when faced with internal contradictions within legislation, courts will prioritise the overall purpose and scheme of the Act over rigid adherence to specific procedural requirements. This approach ensures that technical inconsistencies don't defeat the fundamental objectives that Parliament sought to achieve.
+
+    The third major reason for statutory interpretation is the passage of time. This challenge is very similar to the semantic drift we discussed with language evolution, but it goes considerably broader than that. Technology and society often change rapidly, whilst legislation is a slow democratic process. We've already covered how lengthy that lawmaking process can be, and you'll be familiar with the current government's approach to passing legislation.
+
+    Legislation is often responsive rather than proactive. It's frequently reactive to situations that have already occurred and need to be rectified. This creates a fundamental mismatch between the pace of social and technological change and the pace of legal reform.
+
+    The Problem of Desuetude
+
+    There's also what's called "desuetude" - essentially an archaic word for disuse or discontinuance. Here's the crucial point: legislation has the force of law regardless of whether it hasn't been used for decades. Once legislation has passed, it receives royal assent and becomes law. It remains law until another legislative process repeals or extinguishes that particular statute.
+
+    So there are a broad number of pieces of legislation that still exist on the books, but they may not have any contemporary application. Technology may have developed to such an extent that the wording of that piece of legislation is so out of date that it's really difficult for it to apply to modern situations.
+
+    Parliamentary Supremacy and Outdated Laws
+
+    This situation stems from the notion of parliamentary supremacy. Because Parliament is sovereign, and legislation is the manifestation of Parliament's will, legislation stays in force until it's Parliament's will to amend or extinguish it. Parliament doesn't automatically review and update every piece of legislation as technology advances.
+
+    This causes significant issues when we have technology that's advancing more rapidly than Parliament is responding to those changes. Consider some examples:
+
+    New forms of hate crime or hate speech that existing legislation isn't quite capable of addressing in its current form
+
+    New forms of anti-social behaviour that may not have been contemplated by Parliament when the original legislation was debated
+
+    New ways of using drugs or alcohol that Parliament had no idea the creative minds of our youth could devise
+
+    Legislation that still refers to floppy disks or cassette tapes - would these provisions still include CDs, compact discs, or USB drives?
+
+    The Challenge of Technological Evolution
+
+    That last example is particularly interesting. Floppy disks, CDs, and USB drives are fundamentally different technologies, but they essentially do the same thing - they store data. So it's up to the courts to determine whether a USB drive could potentially be within Parliament's intention and the objective of legislation that specifically refers to a floppy disk.
+
+    The Ambulatory Approach
+
+    The courts have developed what's called an "ambulatory approach" to deal with technological developments. Under this approach, it's possible for courts to determine that legislation referring to a floppy disk can apply to a USB drive. However, this extension is only possible if two conditions are met:
+
+    The development must be within the purpose of the Act - In our storage device example, the purpose of the Act would probably be something to do with data storage devices
+
+    The words of the Act must be capable of being extended to the new developments - The original wording must be broad enough to encompass the new technology
+
+    Historical Precedent: Corkery and Carpenter
+
+    This approach has historical precedent. In the case of Corkery and Carpenter, the term "carriage" was successfully extended to include a bicycle. The court determined that whilst Parliament may not have specifically contemplated bicycles when drafting the legislation, the purpose of the Act and the breadth of the term "carriage" allowed for this extension.
+
+    Testing the Limits
+
+    But let's think about that same word "carriage" and test the limits of this approach. At the time the legislation was drafted, an aeroplane may not have been contemplated by Parliament. Do you think the word "carriage" might conceivably be extended to include an aircraft? Or are aeroplanes and carriages so fundamentally different that the court would not be able to extend the definition to include aircraft?
+
+    This is exactly the type of argument you might need to make when advocating in any given situation involving statutory interpretation. You need to consider:
+
+    What was Parliament's original purpose?
+
+    How broad or narrow were the terms they used?
+
+    Is the new technology or situation within the spirit of what Parliament was trying to achieve?
+
+    Are the differences so fundamental that extension would be inappropriate?
+
+    The Ongoing Challenge
+
+    These are the types of interpretive challenges that arise when legislation must continue to operate in a world that's changed dramatically since it was written. The courts must balance respect for Parliament's original intention with the practical need to apply laws to circumstances that didn't exist when those laws were created.
+
+    This tension between technological advancement and legislative adaptation will only become more pronounced as the pace of change accelerates. Understanding how courts approach these challenges through the ambulatory method is essential for anyone working with legislation in our rapidly evolving world.
+
+    Student Exercise: The Ambulatory Approach in Practice
+
+    Scenario: The Copyright Act 1962 (fictional) contains this provision:
+
+    Section 15: It shall be an offence to reproduce or distribute any "phonographic recording" without the consent of the copyright holder.
+
+    This Act was passed when music was primarily distributed on vinyl records. Consider how this provision might apply to these modern situations:
+
+    Downloading MP3 files from the internet
+
+    Streaming music through Spotify
+
+    Creating and sharing TikTok videos with copyrighted music
+
+    Burning CDs from legally purchased vinyl records
+
+    Your task: For each situation, analyse whether it could fall within "phonographic recording" using the ambulatory approach. Consider:
+
+    What was Parliament's likely purpose in 1962?
+
+    Are the words capable of extension to new technology?
+
+    What are the policy implications of different interpretations?
+
+    Answer and Explanation:
+
+    1. Downloading MP3 files: This would likely fall within the ambulatory interpretation of "phonographic recording." Although MP3s are digital rather than physical, they serve the same essential function as vinyl records - they are reproductions of musical performances for playback. Parliament's purpose in 1962 was clearly to protect copyright holders' exclusive rights to control reproduction and distribution of their recorded music. The word "phonographic" (relating to sound recording) is broad enough to encompass digital sound files, and extending the definition serves Parliament's original protective purpose.
+
+    2. Streaming music: This presents a more complex question. Streaming doesn't involve permanent "reproduction" in the traditional sense, as the user doesn't retain a copy. However, temporary digital copies are created during streaming. A court might find that streaming falls within the spirit of the provision because it allows access to copyrighted music without the copyright holder's consent, which undermines their economic interests - the core concern Parliament sought to address.
+
+    3. TikTok videos with copyrighted music: This would likely exceed the ambulatory extension of "phonographic recording." While these videos do reproduce copyrighted music, they transform it into something fundamentally different - a multimedia social media post. The purpose and context are so different from Parliament's 1962 conception that courts might find this requires new legislation rather than interpretive extension.
+
+    4. Burning CDs from legally purchased vinyl: This would likely NOT constitute an offence under the ambulatory approach. The person has already obtained the copyright holder's consent through their legal purchase. Parliament's purpose was to prevent unauthorised reproduction, not to restrict format-shifting of legally owned content. The policy implications of prohibiting personal format conversion would be unreasonable and likely beyond Parliament's original intention.
+
+    This exercise demonstrates how the ambulatory approach allows legislation to adapt to technological change while maintaining boundaries based on Parliament's original purpose and the natural limits of the language used.
+
+    Conclusion
+
+    Statutory interpretation represents one of the most intellectually challenging and practically important areas of legal practice. As we've seen through our various examples - from rugby tackles that might constitute assault, to the meaning of "driving" when someone's in the passenger seat, to whether a USB drive can be considered a "floppy disk" - the application of seemingly clear legislative language to real-world situations often requires sophisticated analysis.
+
+    The need for statutory interpretation arises from fundamental characteristics of our legal system: the imprecise nature of language, the inevitability of legislative inconsistencies, and the relentless march of technological and social change. These challenges are not flaws in our system - they are inherent features of any legal framework that must balance democratic lawmaking with practical application across diverse and evolving circumstances.
+
+    What makes this area particularly fascinating is the constitutional balance it requires. Courts must respect Parliament's supremacy while ensuring that legislation can function effectively in the real world. They cannot simply impose their own policy preferences, but they also cannot allow technical linguistic limitations to defeat Parliament's clear purposes.
+
+    As you progress through your legal studies and eventual practice, you'll find that statutory interpretation skills are among the most valuable tools in your professional toolkit. Whether you're advising clients, drafting legal documents, or appearing before courts, your ability to analyse legislative language, understand Parliamentary intention, and apply legal principles to novel situations will be tested repeatedly.
+
+    In our next modules, we'll examine the specific methodologies that courts have developed to meet these interpretive challenges. We'll explore the literal approach, the purposive approach, and various other interpretive tools that help ensure our legal system can adapt and evolve while maintaining its fundamental integrity and democratic legitimacy.
+
+    
+
+    In-Confidence
+
+    In-Confidence
+
+    
+
+    In-Confidence
+
+    In-Confidence
+render_hints:
+  exporter_target: "word"
+  paragraph_split: "blank_line"
+  subheading_detection: "match-exact-paragraph-start"
+  heading_map:
+    lecture_title: 1
+    subheading_level_2: 2
+    subheading_level_3: 3
+content_blocks:
+  - type: subheading
+    level: 2
+    text: "The Need for Statutory Interpretation"
+    slug: "the-need-for-statutory-interpretation"
+  - type: subheading
+    level: 2
+    text: "Understanding the Challenge"
+    slug: "understanding-the-challenge"
+  - type: subheading
+    level: 2
+    text: "The Role of Good Drafting"
+    slug: "the-role-of-good-drafting"
+  - type: subheading
+    level: 2
+    text: "Common Reasons for Statutory Interpretation"
+    slug: "common-reasons-for-statutory-interpretation"
+  - type: subheading
+    level: 2
+    text: "The Nature of Language"
+    slug: "the-nature-of-language"
+  - type: subheading
+    level: 3
+    text: "Multiple Meanings of Words"
+    slug: "multiple-meanings-of-words"
+  - type: subheading
+    level: 3
+    text: "Semantic Drift: How Language Evolves"
+    slug: "semantic-drift-how-language-evolves"
+  - type: subheading
+    level: 2
+    text: "Inconsistency"
+    slug: "inconsistency"
+  - type: subheading
+    level: 2
+    text: "The Passage of Time"
+    slug: "the-passage-of-time"
+  - type: subheading
+    level: 2
+    text: "The Courts' Role and Limitations"
+    slug: "the-courts-role-and-limitations"
+  - type: subheading
+    level: 2
+    text: "The Courts' Interpretive Function"
+    slug: "the-courts-interpretive-function"
+  - type: subheading
+    level: 2
+    text: "Case Study: \"Driving\" – R v Inclination"
+    slug: "case-driving-r-v-inclination"
+  - type: subheading
+    level: 3
+    text: "The Legislative Framework"
+    slug: "the-legislative-framework"
+  - type: subheading
+    level: 3
+    text: "The Facts"
+    slug: "the-facts"
+  - type: subheading
+    level: 3
+    text: "The Existing Legal Test"
+    slug: "the-existing-legal-test"
+  - type: subheading
+    level: 3
+    text: "Applying the Test"
+    slug: "applying-the-test"
+  - type: subheading
+    level: 3
+    text: "Testing the Boundaries Further"
+    slug: "testing-the-boundaries-further"
+  - type: subheading
+    level: 3
+    text: "The Interpretive Challenge"
+    slug: "the-interpretive-challenge"
+  - type: subheading
+    level: 3
+    text: "The Court's Approach to 'Driving'"
+    slug: "courts-approach-driving"
+  - type: subheading
+    level: 3
+    text: "Finding Parliament's Purpose"
+    slug: "finding-parliaments-purpose"
+  - type: subheading
+    level: 2
+    text: "Case Study: \"Supply\" – R v McGuinness"
+    slug: "case-supply-r-v-mcguinness"
+  - type: subheading
+    level: 3
+    text: "The Facts"
+    slug: "the-facts-mcguinness"
+  - type: subheading
+    level: 3
+    text: "The Ordinary Meaning of 'Supply'"
+    slug: "ordinary-meaning-supply"
+  - type: subheading
+    level: 3
+    text: "Considering the Interests of Justice"
+    slug: "considering-interests-of-justice"
+  - type: subheading
+    level: 3
+    text: "A Comparative Scenario"
+    slug: "a-comparative-scenario"
+  - type: subheading
+    level: 3
+    text: "The Court's Resolution"
+    slug: "the-courts-resolution"
+  - type: subheading
+    level: 2
+    text: "Student Exercise: Applying Statutory Interpretation Principles"
+    slug: "exercise-applying-si-principles"
+  - type: subheading
+    level: 3
+    text: "Scenario: Noise Control Act 1995 (fictional)"
+    slug: "scenario-noise-control-act"
+  - type: subheading
+    level: 3
+    text: "Answer and Explanation"
+    slug: "answer-and-explanation"
+  - type: subheading
+    level: 2
+    text: "Wybrow v Chief Electoral Officer (1980)"
+    slug: "wybrow-v-chief-electoral-officer"
+  - type: subheading
+    level: 3
+    text: "The Wybrow Case: Conflicting Legislative Provisions"
+    slug: "wybrow-conflicting-provisions"
+  - type: subheading
+    level: 3
+    text: "The Court's Resolution"
+    slug: "courts-resolution-wybrow"
+  - type: subheading
+    level: 2
+    text: "Desuetude and Technological Change"
+    slug: "desuetude-and-technological-change"
+  - type: subheading
+    level: 3
+    text: "Parliamentary Supremacy and Outdated Laws"
+    slug: "parliamentary-supremacy-outdated-laws"
+  - type: subheading
+    level: 3
+    text: "The Challenge of Technological Evolution"
+    slug: "challenge-of-technological-evolution"
+  - type: subheading
+    level: 3
+    text: "The Ambulatory Approach"
+    slug: "the-ambulatory-approach"
+  - type: subheading
+    level: 3
+    text: "Historical Precedent: Corkery and Carpenter"
+    slug: "historical-precedent-corkery-carpenter"
+  - type: subheading
+    level: 3
+    text: "Testing the Limits"
+    slug: "testing-the-limits"
+  - type: subheading
+    level: 3
+    text: "The Ongoing Challenge"
+    slug: "the-ongoing-challenge"
+  - type: subheading
+    level: 2
+    text: "Student Exercise: The Ambulatory Approach in Practice"
+    slug: "exercise-ambulatory-approach"
+  - type: subheading
+    level: 3
+    text: "Scenario: Copyright Act 1962 (fictional)"
+    slug: "scenario-copyright-act-1962"
+  - type: subheading
+    level: 3
+    text: "Answer and Explanation"
+    slug: "answer-and-explanation-ambulatory"
+  - type: subheading
+    level: 2
+    text: "Conclusion"
+    slug: "conclusion"

@@ -1,0 +1,341 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L6 Slides.pptx
+extracted_title: Anatomy of a Case
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - Anatomy of a Case
+  - What do statutes cover in criminal law?
+  - What is left for case law?
+  - Cases explain what words mean
+  - 2. Practical application of statute to create general principles
+  - Progression of a typical prosecution
+  - Summary so far…
+  - Anatomy of a Case
+  - Terminology regarding “parties”
+  - Terminology regarding “parties” cont.
+  - Information/terminology re courts and Judges
+  - Types of Judgment
+  - Reporting of Cases
+  - Citing of Cases
+  - Citing of Cases Cont.
+  - New Zealand Law Style Guide (3rd ed)
+  - A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+  - A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+  - A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+  - A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+  - Final points on reported judgments
+  - Next Lecture
+  - Anatomy of a Case
+content_blocks:
+- type: heading
+  level: 2
+  text: Anatomy of a Case
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 3, Lecture 2
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: What do statutes cover in criminal law?
+- type: paragraph
+  text: 'Offences and penalties – Crimes Act 1961, Summary Offences Act 1981, Misuse of Drugs Act 1975, regulatory statutes
+
+    How prosecutions (and appeals) are run – Criminal Procedure Act 2011, Criminal Disclosure Act 2008, Evidence Act 2006
+
+    Sentencing and parole – Sentencing Act 2002, Parole Act 2002
+
+    Rights – New Zealand Bill of Rights Act 1990
+
+     In short – a lot!'
+- type: heading
+  level: 2
+  text: What is left for case law?
+- type: paragraph
+  text: 'Less room for the traditional role of developing the law where it is not covered by legislation
+
+    Instead, two things:
+
+    Judges explain what words in statutes mean and other courts look at these interpretations
+
+    Judges apply statutes to practical situations, and create principles of law in the process'
+- type: heading
+  level: 2
+  text: Cases explain what words mean
+- type: paragraph
+  text: 'Eg Crimes Act 1961
+
+    R v Harney at paragraph [10] of the judgment'
+- type: images
+  items:
+  - description: Picture 5
+    filename: image.emf
+  - description: Content Placeholder 5
+    filename: image.emf
+  - description: Picture 12
+    filename: image.emf
+- type: heading
+  level: 2
+  text: 2. Practical application of statute to create general principles
+- type: paragraph
+  text: 'Lesa, a citizen of Western Samoa, argued that she met the criteria set out under the British Nationality and Status of Aliens (in New Zealand) Act 1928 to be automatically entitled to New Zealand citizenship
+
+    The Privy Council (NZ’s highest court at the time) agreed
+
+    Specific outcome – Lesa granted citizenship
+
+    General principle of law– all other citizens of Western Samoa who met the same criteria also have an identical right to citizenship.'
+- type: images
+  items:
+  - description: Picture 4
+    filename: image.emf
+  - description: Content Placeholder 5
+    filename: image.emf
+- type: heading
+  level: 2
+  text: Progression of a typical prosecution
+- type: paragraph
+  text: 'NZ Police (or other agency) charges the alleged perpetrator with an offence
+
+    Offender appears in District Court – questions of bail, name suppression and, most importantly, plea (guilty or not guilty)
+
+    If defendant pleads guilty  go to step 6 (sentencing); if defendant pleads not guilty  go to step 4
+
+    Pre-trial – arguments over evidence, etc
+
+    Trial (District or High Court, depending on seriousness) – hear witnesses, arguments from lawyers  decision on guilty / not guilty (jury and judge-alone) and reasons (judge-alone only)  if guilty, go to step 6
+
+    Sentencing by judge – typically, a conviction and penalty
+
+    Defendant can appeal conviction and/or sentence'
+- type: heading
+  level: 2
+  text: Summary so far…
+- type: paragraph
+  text: 'In a prosecution, a case determines a matter related to the charges faced by the defendant
+
+    A case can also contain a principle(s) of law, which binds lower courts, but which equal or higher courts may find “persuasive” (the “doctrine of precedent”)
+
+    Lawyers and judges (and students) argue over whether a subsequent case is similar (or different) to the previous case, and so should have the same (or different) result. This is the core of “legal reasoning”'
+- type: heading
+  level: 2
+  text: Anatomy of a Case
+- type: paragraph
+  text: 'Who it was between and how you would refer to the parties
+
+    What Court it was heard in and who the Judge(s) is (are)
+
+    Whether the judgment was reserved or not
+
+    Whether the case is reported or unreported'
+- type: images
+  items:
+  - description: Content Placeholder 8
+    filename: image.png
+- type: heading
+  level: 2
+  text: Terminology regarding “parties”
+- type: paragraph
+  text: 'R v Smith
+
+    R = Rex/Regina (The King/Queen)
+
+    v = “and”
+
+    “Smith” (surname of Defendant)
+
+    If multiple defendants, just the first is referred to
+
+    Hutchins v Police
+
+    “Hutchins” (surname of Appellant)
+
+    v = “and”
+
+    Police = New Zealand Police
+
+    The first name is generally the initiating party
+
+    NOTE: Case names are italicised
+
+    the exception is in handwritten tests and exams when you would underline them'
+- type: heading
+  level: 2
+  text: Terminology regarding “parties” cont.
+- type: paragraph
+  text: 'In a prosecution:
+
+    The party who has filed the charges = Prosecutor (previously called Informant)
+
+    The party facing the charges = Defendant
+
+    In an application within a prosecution (eg bail, name suppression):
+
+    The party bringing the application = Applicant
+
+    The party responding to the application = Respondent
+
+    On appeal (from an application, trial, sentencing):
+
+    The party bringing the appeal = Appellant
+
+    The party responding to the appeal = Respondent
+
+     5 types of parties for you to know – prosecutor, defendant, applicant, appellant, respondent'
+- type: heading
+  level: 2
+  text: Information/terminology re courts and Judges
+- type: paragraph
+  text: "Court     No of judges           Terms and Abbreviations\n\tSC\t      5\t        \t        Chief Justice (CJ) and Justice (J) (or Justices (JJ) if plural)\n\t\t\t        \t        eg Winkelmann CJ, Young, Glazebrook, O’Regan & \t\t\t\t        Williams JJ\n\tCA\t      3 (or 5)              President (P) and Justice (J) (or Justices (JJ) if plural)\n\t\t \t         \t        eg Kós P, French & Miller JJ\n\tHC\t      1 (or 2)              Justice (J) (or Justices (JJ) if plural)\n\t\t\t       \t        eg Dunningham J\n\tDC\t      1\t         \t       Judge (occasionally, DCJ)\n\t\t                 \t       eg Judge Smith (occasionally, Smith DCJ)\nNOTE: In writing, use the abbreviation; in speaking, say the full word."
+- type: heading
+  level: 2
+  text: Types of Judgment
+- type: paragraph
+  text: 'Reserved judgment – a written decision by the Judge(s) sent out some time after the hearing (eg more complex first instance cases and most appeals)
+
+    Can be days, weeks, months or even years
+
+    If it is not a reserved judgment – usually delivered orally by the Judge(s) in Court on the same day as the case is heard (eg sentencing, short trials and appeals, etc)
+
+    May subsequently be transcribed and sent to the parties, judgment databases, etc'
+- type: heading
+  level: 2
+  text: Reporting of Cases
+- type: paragraph
+  text: 'Important cases are “reported” – a (often junior) lawyer summarises the case and this summary is printed, together with the judgment, in a yearbook of reported cases
+
+    Official report series – New Zealand Law Reports (NZLR)
+
+    “Unofficial” report series include:
+
+    Criminal Reports of New Zealand (CRNZ)
+
+    District Court Reports (DCR)
+
+    The vast majority of cases (especially criminal) are unreported'
+- type: heading
+  level: 2
+  text: Citing of Cases
+- type: paragraph
+  text: 'To “cite” a case is simply to indicate where it can be located, ie a reference
+
+    Common features:
+
+    Name
+
+    Year
+
+    Where it can be found
+
+    Court'
+- type: heading
+  level: 2
+  text: Citing of Cases Cont.
+- type: paragraph
+  text: 'Example 1 (reported, recent) Smith v Barnes [2015] NZHC 151, [2016] 1 NZLR 67
+
+    Example 2 (unreported, older) Adams v Charles HC Dunedin, CRI-2005-040-122, 10 April 2003
+
+    If you are citing a specific part of a case, also include the paragraph number (square brackets) or, if there are no paragraph numbers, the page
+
+    Eg Smith v Barnes [2015] NZHC 151, [2016] 1 NZLR 67 at [14]'
+- type: heading
+  level: 2
+  text: New Zealand Law Style Guide (3rd ed)
+- type: paragraph
+  text: "https://www.lawfoundation.org.nz/style-guide2019/index.html \n(Or search “New Zealand Law Style Guide” in your browser)"
+- type: images
+  items:
+  - description: Content Placeholder 5
+    filename: image.emf
+- type: heading
+  level: 2
+  text: A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+- type: paragraph
+  text: "1) Where reported\n2) First page number\n3) Case name\n4) Court heard in\n5) “Neutral” citation\n7) Judges\n8) “Catchwords”\n10) Summary of what has gone before\n11) What the judges decided \n9) Beginning of headnote\n6) Dates of hearing, judgment (last date)"
+- type: heading
+  level: 2
+  text: A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+- type: paragraph
+  text: '13) Result
+
+    14) “Observations”
+
+    15) Other cases mentioned
+
+    12) Year reported
+
+    16) Summary of claim
+
+    A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1'
+- type: heading
+  level: 2
+  text: A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+- type: paragraph
+  text: '17) Counsel appearing
+
+    18) Summary of counsel’s arguments
+
+    A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1'
+- type: heading
+  level: 2
+  text: A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1
+- type: paragraph
+  text: '20) Separate judgements
+
+    22) Paragraphs
+
+    19) “Cur adv vult” – reserved decision
+
+    21) Judgment
+
+    23) Previous case cited in a footnote
+
+    Where the headnote report ends and the judgment starts
+
+    A reported case – R v Bain [2009] NZSC 16, [2010] 1 NZLR 1'
+- type: heading
+  level: 2
+  text: Final points on reported judgments
+- type: paragraph
+  text: 'The “report” aspect is not part of the judgment – it is a secondary (commentary), rather than primary, source of law
+
+    It may help you understand the case, but it is no substitute for reading the judgment itself'
+- type: heading
+  level: 2
+  text: Next Lecture
+- type: paragraph
+  text: 'Reading/Homework:
+
+    In addition to finishing any of Chapter 19 of Penk & Russell that you have remaining, please read Kinney v Police (on LEARN later today) and try to answer the following four questions:
+
+    Who are the parties, and how should we refer to them?
+
+    What court was this case decided in, and who was the judge?
+
+    Is this case reported? If so, where/how would we cite the case?
+
+    Is the decision in this case a “reserved” decision?'
+- type: heading
+  level: 2
+  text: Anatomy of a Case
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 3, Lecture 2
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

@@ -1,0 +1,295 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecA
+recorded_date: 2024-05-09
+source_file: "May 9 - CRJU150-24S1-LecA-Le-s1-full_course_content.docx"
+extracted_title: "Development of Statutory Interpretation"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes: ["Verbatim import from source; includes instructional prose and exercises."]
+render_hints:
+  exporter_target: "word"
+  paragraph_split: "blank_line"
+  subheading_detection: "match-exact-paragraph-start"
+  heading_map:
+    lecture_title: 1
+    subheading_level_2: 2
+    subheading_level_3: 3
+structure:
+  section_outline:
+    - Development of Statutory Interpretation
+    - The Foundation: Courts and Parliament
+    - Why Different Approaches Developed
+    - The Literal Rule
+    - Problems with Literal Interpretation
+    - The Golden Rule
+    - The Mischief Rule (Heydon's Case)
+    - From Remedial to General Application
+    - The Contemporary Purposive Approach (Doncela v Doncela)
+    - Key Features of the Purposive Approach
+    - Moving to Practical Techniques & Aids
+    - Student Exercise: Transport Safety Act 1920 (fictional)
+    - Suggested Answers (Literal / Golden / Purposive)
+    - In-Confidence markers
+content_blocks:
+  - type: subheading
+    level: 2
+    text: "Development of Statutory Interpretation"
+    slug: "development-of-statutory-interpretation"
+  - type: subheading
+    level: 2
+    text: "The Foundation: Courts and Parliament"
+    slug: "foundation-courts-and-parliament"
+  - type: subheading
+    level: 2
+    text: "Why Different Approaches Developed"
+    slug: "why-different-approaches-developed"
+  - type: subheading
+    level: 2
+    text: "The Literal Rule"
+    slug: "the-literal-rule"
+  - type: subheading
+    level: 2
+    text: "Problems with Literal Interpretation"
+    slug: "problems-with-literal-interpretation"
+  - type: subheading
+    level: 2
+    text: "The Golden Rule"
+    slug: "the-golden-rule"
+  - type: subheading
+    level: 2
+    text: "The Mischief Rule"
+    slug: "the-mischief-rule"
+  - type: subheading
+    level: 3
+    text: "Origins in Heydon's Case"
+    slug: "origins-in-heydons-case"
+  - type: subheading
+    level: 3
+    text: "From Remedial to General Application"
+    slug: "from-remedial-to-general-application"
+  - type: subheading
+    level: 2
+    text: "The Contemporary Purposive Approach"
+    slug: "the-contemporary-purposive-approach"
+  - type: subheading
+    level: 3
+    text: "Key Features of the Purposive Approach"
+    slug: "key-features-purposive-approach"
+  - type: subheading
+    level: 2
+    text: "Next Steps: Practical Techniques & Aids"
+    slug: "next-steps-practical-techniques"
+  - type: subheading
+    level: 2
+    text: "Student Exercise: Analysing Interpretive Approaches"
+    slug: "student-exercise-analysing-approaches"
+  - type: subheading
+    level: 3
+    text: "Scenario: Transport Safety Act 1920 (fictional)"
+    slug: "scenario-transport-safety-act-1920"
+  - type: subheading
+    level: 3
+    text: "Suggested Answers"
+    slug: "suggested-answers"
+  - type: subheading
+    level: 2
+    text: "In-Confidence"
+    slug: "in-confidence"
+transcript:
+  format: raw_text
+  content: |-
+    Generated Course Content
+
+    Development of Statutory Interpretation
+
+    Building on our previous discussion about why statutory interpretation is necessary, we now turn to how courts have developed different approaches to interpreting legislation over time. Understanding this historical development helps explain why we use the purposive approach today and what problems it was designed to solve.
+
+    The story of statutory interpretation is really about courts trying to balance two important principles: respecting Parliament's supreme law-making authority whilst ensuring that legislation can be applied fairly in real-world situations. This balance has evolved considerably over the past two centuries.
+
+    The Foundation: Courts and Parliament
+
+    Before examining the different interpretive approaches, let's recap the fundamental relationship between courts and Parliament in our legal system. This relationship is absolutely crucial to understanding why different approaches to statutory interpretation developed over time.
+
+    Courts have the role to interpret and apply law only, whilst Parliament's job is to create formal sources of law through legislation. This division of labour reflects the principle of comity (C-O-M-I-T-Y) - the idea that different branches of government should respect each other's roles and not overstep their boundaries. Think of it like different departments in a large organisation - each has their specific function, and the system works best when everyone stays in their lane.
+
+    This means courts must be extraordinarily careful not to "legislate from the bench" - they shouldn't interpret legislation so broadly that they're essentially creating new law or going so far beyond what Parliament intended that they're effectively writing new legislation. Instead, their task is to give effect to Parliament's intention when the legislation was created. Think of courts as translators rather than authors - they're trying to understand and apply what Parliament meant, not create something entirely new.
+
+    Parliament is supreme in our legal system. Unlike countries with constitutional courts that can strike down legislation, Parliament's laws represent the final word - they are the highest law-making authority in our state legal system. Once legislation goes through the formal law-making process, it remains law until Parliament changes or repeals it through another formal process. This principle of "no desuetude" means some legislation can remain in force for decades or even centuries, creating fascinating challenges when language and society change over time. You might encounter really old pieces of legislation with archaic language or references to things no longer in common usage, but they remain valid law until Parliament formally changes them.
+
+    Why Different Approaches Developed
+
+    The need for systematic approaches to statutory interpretation arose from several persistent and quite practical challenges that courts encountered regularly. Let's think about what makes statutory interpretation so tricky in the first place.
+
+    First, there's the imprecise nature of language itself. Words often have multiple meanings, and their meanings can shift dramatically over time through what we call semantic drift. Second, you get potential inconsistencies - sometimes within a single statute, but also between different statutes that might conflict with each other. Finally, there's the passage of time, which creates some of the most interesting interpretive challenges.
+
+    Take legislation from the early 1900s that might refer to "motor cars" or "wireless telegraphy." The literal words remain the same, but their practical application in today's world of electric vehicles and smartphones requires careful consideration of what Parliament originally intended to achieve. Because of this rule of no desuetude - that once legislation is formally created, it continues to be formal law until Parliament goes through another formal process to change it - we might have really old pieces of legislation that need to be applied in completely contemporary contexts.
+
+    To address these difficulties, courts developed guidelines designed to ascertain and apply Parliament's intention consistently. The overall purpose of these guidelines is essentially to figure out what Parliament meant and apply that intention fairly. Three main historical approaches emerged: the literal rule, the golden rule, and the mischief rule. Today, these have been largely superseded by the purposive approach, but understanding their development helps explain why modern statutory interpretation works the way it does. It's worth noting that whilst these are historical approaches, and the only methodology you'll need to know thoroughly is the purposive approach, understanding this development helps ground your understanding of why the purposive approach is structured the way it is.
+
+    The Literal Rule
+
+    The literal approach rose to prominence in the 19th and early 20th centuries, and its logic was appealingly straightforward: start with the literal meaning of words based on their plain, ordinary, everyday meaning. If Parliament chose specific words, those words should be given their natural meaning. Simple, right? Well, as we'll see, not quite so simple in practice.
+
+    This approach reflected several important assumptions about how law should work, and it's worth understanding these assumptions because they reveal a lot about the judicial thinking of the time. First, it assumed that there would be perfect drafting of legislation - that Parliament would choose exactly the right words to express their intentions clearly and unambiguously. Second, it recognised Parliament's supremacy by treating the actual words used as almost sacred, reasoning that if Parliament hadn't intended those specific words, they simply wouldn't have used them.
+
+    The literal approach also emphasised that law must be accessible to ordinary people. If legislation used plain, everyday language, then in theory, any citizen could read and understand what the law required of them. This democratic ideal suggested that giving words their ordinary meaning would make the legal system more transparent and accountable - the everyday person would be able to access the law and therefore be able to live by it.
+
+    From a constitutional perspective, the literal approach was seen as respecting the separation of powers and this concept of comity we discussed earlier. Courts following this approach could argue they were simply applying Parliament's words without adding their own interpretation. Non-obvious and non-literal meanings, according to this theory, would usurp the role of Parliament and the executive in their law-making function. If courts departed from literal interpretation, the argument went, the judiciary would be going beyond their powers of interpretation and would essentially be legislating from the bench.
+
+    So the literal approach was essentially an early, quite orthodox and strict approach to those fundamental constitutional and political theories of the time. Each branch of government needed to stay in their own lane, and literal interpretation seemed like the safest way to ensure courts didn't overstep their boundaries.
+
+    Problems with Literal Interpretation
+
+    Despite its theoretical appeal, the literal approach created significant practical problems that became increasingly obvious as courts tried to apply it in real-world situations. Let's look at what went wrong.
+
+    The fundamental issue was that words genuinely do have multiple meanings, and perfect drafting proved impossible to achieve. There's often vagueness in the wording of legislation, and this vagueness is actually necessary for a piece of legislation to cover a broad range of situations. This necessary ambiguity inevitably creates interpretive difficulties. Moreover, meanings of words change over time through what linguists call semantic drift. A word that had a clear, specific meaning when legislation was drafted might develop quite different connotations decades later.
+
+    The assumption of perfect drafting proved completely unrealistic. No matter how carefully legislation is drafted, it's virtually impossible to anticipate every situation that might arise and to word provisions so clearly that no disputes could ever occur. Focusing on words alone in a literal way assumes perfect drafting, which is pretty unrealistic regardless of the care taken.
+
+    These problems became starkly apparent in cases like Saunders v Liquidator of Westport Products Limited (1982). This case involved section 199 of the Companies Act 1955, which stated that "it shall be the duty of a director of a company who is in any way, whether directly or indirectly interested in a contract or proposed contract with the company to declare the nature of his interest at a meeting of the directors of the company."
+
+    The company in question had only one director. Following the literal approach would have required this sole director to call a formal meeting of directors - essentially a meeting with himself - in order to disclose to himself conflicts of interest that he already knew about. The court found that it would be absurd to require a sole director to call a meeting with himself to declare what he already knew.
+
+    The court recognised this would be completely absurd. The purpose of the disclosure requirement was clearly to ensure that all directors were aware of any potential conflicts of interest. Where there was only one director, that purpose was already achieved without any formal meeting because the individual already knew about the conflict. But if the rule is to follow a literal approach to the wording of legislation, that sensible interpretation wouldn't have been available. This raises some serious questions about the potential for absurdity when we're rigidly following the literal approach to statutory interpretation.
+
+    The Golden Rule
+
+    Courts started realising the impact of the absurdity that could result from rigid literal interpretation, and they began developing ways to address the most egregious problems. Importantly, they didn't do away with the literal approach entirely - in fact, the literal approach remained the first step in any statutory interpretive journey. However, they developed what became known as the golden rule to build upon that foundation.
+
+    The golden rule allowed courts to depart from literal meaning, but only in very specific and limited circumstances. There had to be a clear and gross anomaly, absurdity, or injustice that would result from applying the literal meaning of the words. The theory was that Parliament could not have envisaged such an anomaly and would not have accepted it if they had been aware of it during the drafting process. Essentially, the idea was that had Parliament been aware there was potential for this kind of anomaly at the time of drafting legislation, they would not have drafted it in that way.
+
+    Crucially, the golden rule required that any departure from literal meaning should not undermine Parliament's overall legislative intent. This goes back to Parliament's intention, which is always central to statutory interpretation. There's always a purpose or objective behind every piece of legislation - that might be a broad policy reason, or it might be designed to address some specific issue within society. So in order for judges to go beyond the literal words of legislation using the golden rule, they needed to look to Parliament's intention and ensure that whatever interpretation they gave to that piece of legislation did not harm or contradict what Parliament was trying to achieve.
+
+    It's important to understand that in order for the golden rule to apply, the anomaly had to be something that could be resolved without detriment to the legislative intent. This was quite a restrictive test - courts could only use the golden rule when literal interpretation would produce obviously unacceptable results, and they had to be confident that their alternative interpretation actually supported Parliament's broader goals.
+
+    For the golden rule to apply, courts developed quite strict criteria that had to be met. First, there must be a clear anomaly, absurdity, or injustice that would result from literal application - not just a slightly awkward outcome, but something genuinely problematic. Second, any modification must not harm, derogate from, or deviate from Parliament's original intention. And finally, the language of the statute must allow for such modification.
+
+    When doing statutory interpretation under the golden rule, judges must stick to the natural limits of the wording and phrases they have to work with. Whilst they might be going beyond literal interpretation and looking beyond the standard and obvious everyday plain meaning of words, they can't reach for a meaning that has absolutely no connection with the words Parliament has given them to work with.
+
+    Where these strict criteria are met, the court will attempt to essentially remodel the strict wording. This can happen in two ways. The first is what's called "reading in" - the insertion of words to create a workable phrase or definition that meets the intention of the legislation as a whole, ensuring no injustice arises from literal application. The other option is "reading down" - essentially ignoring certain words or interpreting words in a slightly different way. This doesn't necessarily need to be the most obvious interpretation of those words. Judges might go beyond to a slightly more obscure interpretation of a particular word, potentially using a definition that's not in common usage and wouldn't form part of the everyday meaning of that word.
+
+    These rules give guidelines and limits for how judges are able to work to come to a definition or interpretation that avoids injustice. Should that not be available, then courts revert to the everyday plain meaning of legislation, and injustice will unfortunately result in such cases. It's then up to Parliament to go through the process of updating legislation through the bill-making process to create law that addresses the anomaly.
+
+    The important thing about the golden rule is that we see a departure from ascertaining Parliament's intention purely from the plain and everyday meaning of words. Courts think a bit more deeply about what Parliament intended, looking at the scheme of legislation as a whole and the objective of that piece of legislation. However, this means we start moving away from knowing what Parliament's clear intention is based on literal translation, and we start to assume Parliament's intention. We assume Parliament wouldn't have intended this absurdity or anomaly, so we read in and assume what Parliament would have intended had they known about this particular issue.
+
+    We then start to see a shift from both the literal and golden rule approaches with the development of what's known as the mischief rule. This is really a precursor to our contemporary purposive approach, and you can see it as part of the clear building blocks that led to what we'll soon discuss as our modern purposive approach. The mischief rule essentially recognises the limitations of the literal approach but also builds upon the golden rule.
+
+    Remember that the golden rule looked to intent as a last resort, only where an absurdity would result after first looking at the literal meaning of words. The mischief rule takes a different starting point - it begins with the assumption that Parliament's purpose can be divined from the scheme of legislation as a whole by looking at the purpose of the legislation. Rather than necessarily looking at the words exactly, it asks: what was the intention that can be derived from the purpose of the legislation? What is this piece of legislation trying to achieve? What is it trying to fix?
+
+    Essentially, the mischief rule looks towards what we might describe as the broad policy thrust behind a statute and regards that as paramount in its application. We're not looking at finding Parliament's intention and applying that necessarily to the letter based on the literal approach. Instead, we're looking beyond the literal words and meaning to consider the overall policy thrust of a piece of legislation.
+
+    Origins in Heydon's Case
+
+    The mischief rule developed from the famous Heydon's Case in 1584. The fundamental idea was that every piece of legislation is trying to fix or obviate a known "mischief" - and mischief here is an old word for an offence or wrongdoing. The approach suggested that if we look to what the mischief or defect in the law was prior to the statute, or what mischief the current statute is clearly unable to fix on a literal approach, courts can follow a more interpretive procedure much more akin to the golden rule.
+
+    The first question becomes: what is the mischief that this piece of legislation is trying to correct? Based on that understanding, we can define what the object is and whether there's a need to extend the literal interpretation of words to give effect to the purpose of the legislation. This is quite different from just going to the literal words and everyday meaning, applying that, and potentially resulting in anomalies.
+
+    Whereas the golden rule required that we start with the literal approach and only depart from it if strict requirements were met, the mischief rule isn't as constrained by those strict steps. We're able to look first towards the purpose of legislation and apply it accordingly.
+
+    From Remedial to General Application
+
+    Originally, Heydon's Case was looking towards creating a fix in legislation - specifically where legislation was remedial in nature. Remedial legislation is created to fix some sort of defect in existing law. Of course, legislation is created for many different purposes: it might extinguish areas of law, create delegated authority to make new laws, establish frameworks, or create new institutions. The Heydon case and the mischief rule were initially developed purely for remedial legislation.
+
+    However, this approach has since been developed and extended far beyond its original scope. We've taken the purpose and objective of that mischief rule - looking at Parliament's intention and how Parliament intended to fix defects, considering that broad policy thrust - and developed it into a more holistic purposive approach to statutory interpretation. This has now been extended to all legislation, going beyond just remedial pieces to looking at the broad policy thrust of what legislation in any category was trying to achieve.
+
+    The key insight is that Parliament's intention - whilst we still need to give effect to it - can be discovered, and the words of provisions can be given meaning consistent with that intention based on a number of clues that can be found both within legislation itself and in the debates and conversations that occurred during the development of that legislation.
+
+    The Contemporary Purposive Approach
+
+    Based on all this historical development, we start to see the emergence of a more contemporary approach to statutory interpretation: the purposive approach. This was clearly articulated in the important case of Doncela v Doncela, where the court stated:
+
+    > "The role of the courts is to discover the intention of the legislature. That intent is to be ascertained from the words used but the richness of the English language is such that the same words or phrases may convey different ideas depending upon the context and circumstances in which they are used. So it is that the words used in the enactment are to be conveyed in the light of the objectives which the statute as a whole is intended to achieve. In modern legal parlance that is called a purposive construction but it has to be stressed that the inquiry is not as to what the legislature meant to say but as to what it means by what it has in fact said in the framework of the act as a whole."
+
+    This is a crucial shift in approach. Now our method moves beyond just looking at the specific provision or words within the provision that create either the offence or enactment we're applying to the facts before us. We can look beyond that to the entire piece of legislation as a whole and glean clues from that about the purpose of the legislation. This allows us to ascertain Parliament's intention more comprehensively.
+
+    Key Features of the Purposive Approach
+
+    As we can see from the highlighted parts in the Doncela quote, the purposive approach, much like the golden rule, is founded on giving effect to Parliament's intention - that remains absolutely vital to any statutory interpretive approach. However, unlike the golden rule, the purposive approach is our standard starting point. We begin with the purposive approach by looking at the piece of legislation as a whole. It's not employed only when there's an anomaly or absurdity (like the golden rule) - it's our primary method from the outset.
+
+    The literal approach does still have a role to play in the purposive approach. The actual text and words themselves are taken into consideration, but the defining of those words can't be taken in isolation from the context of the entire Act. This represents a sophisticated balance between respecting Parliament's actual words whilst understanding them in their proper legislative context.
+
+    Let's look more closely at the second highlighted part of the Doncela judgment to understand how this works in practice. The court noted that "the richness of the English language is such that the same words or phrases may convey different ideas depending upon the context and circumstances in which they are used." This is a reference back to the literal approach - we're still looking at the words themselves, but we're acknowledging that those words don't exist in isolation.
+
+    The key insight is that we need to "read those words in light of the objectives of the statute as a whole." This means we're not just looking at the words themselves, but we're essentially looking behind the words and colouring the meaning of those words with reference to the underlying purpose or the reason why Parliament enacted the statute. We can see elements of the mischief rule coming through in this particular approach.
+
+    The purposive approach asks fundamental questions: What was Parliament trying to achieve by writing this piece of legislation in the way that they did? What deficit is the legislation trying to fix? How do we interpret this particular provision in such a way that gives effect to that particular purpose? These questions help us move beyond mechanical word-by-word analysis to a more sophisticated understanding of legislative intent.
+
+    This evolution from literal to golden to mischief to purposive approaches shows courts gradually developing more nuanced and effective ways to give effect to Parliament's intentions whilst dealing with the practical realities of language, time, and changing circumstances. The purposive approach represents the culmination of centuries of judicial experience in wrestling with these fundamental challenges of statutory interpretation.
+
+    Now that we've established the theoretical foundation of statutory interpretation and traced the development from literal through to purposive approaches, we're ready to move into the practical application of these principles. Understanding this historical development is crucial because it helps explain why New Zealand's current approach to statutory interpretation is structured the way it is.
+
+    Next, we'll examine the actual techniques of statutory interpretation in detail. We'll look at how New Zealand's approach to statutory interpretation is formally defined and where we can find that approach codified in our law. More importantly, we'll explore how the courts go about ascertaining purpose and context in practice - it's one thing to say we should interpret legislation purposively, but quite another to actually do it systematically and consistently.
+
+    We'll also examine the various interpretive aids that practitioners can use. Remember, we're not looking purely at just the words of the legislation in isolation. There are certain tools and resources that we as legal practitioners can use to gain a better understanding of what Parliament's intention really was at the time of passing particular legislation. These aids help bridge the gap between the words on the page and the underlying legislative purpose.
+
+    Finally, we'll explore some of the common law presumptions that influence statutory interpretation. Much like the interpretive approaches that have developed through judicial decisions over time, there are certain presumptions that have evolved in the common law that judges use as starting points for any interpretive exercise. These presumptions reflect accumulated judicial wisdom about how legislation typically works and what Parliament usually intends when it uses particular types of language or structures.
+
+    Student Exercise: Analysing Interpretive Approaches
+
+    Scenario: The Fictional Transport Safety Act 1920 contains a provision stating: "No person shall operate a motor vehicle on any public highway without proper illumination during hours of darkness."
+
+    In 2024, this provision is being applied to three different situations:
+
+    A traditional petrol car with broken headlights
+
+    An electric scooter being ridden at night without lights
+
+    A horse-drawn carriage without lanterns
+
+    Your Task: For each situation, explain how the different interpretive approaches would handle this provision:
+
+    Literal Rule: What would be the outcome using only the plain, ordinary meaning of the words as they would have been understood in 1920?
+
+    Golden Rule: Would any of these situations create an absurdity that might trigger departure from literal interpretation?
+
+    Purposive Approach: What was Parliament likely trying to achieve with this provision, and how should that purpose guide interpretation in each case?
+
+    Suggested Answers:
+
+    Literal Rule Analysis:
+
+    Petrol car: Clearly covered - "motor vehicle" in 1920 would have meant petrol-powered cars, and this situation fits perfectly within the literal wording.
+
+    Electric scooter: Problematic - while technically a "motor vehicle" by today's standards, this wasn't contemplated in 1920. Literal interpretation might exclude it as it wasn't within the ordinary meaning of "motor vehicle" at the time of drafting.
+
+    Horse-drawn carriage: Not covered - doesn't fit the literal meaning of "motor vehicle" as understood in 1920.
+
+    Golden Rule Analysis:
+
+    No clear absurdities arise from literal interpretation that would trigger the golden rule. The literal meanings, while potentially excluding modern vehicles, don't create the kind of obvious anomaly that would require departure from the text.
+
+    Purposive Approach Analysis:
+
+    Parliament's purpose was clearly road safety - ensuring vehicles operating in darkness have adequate lighting to prevent accidents. Under this approach:
+
+    Petrol car: Clearly covered and violates the provision
+
+    Electric scooter: Should be covered as it falls within the safety purpose, even though not literally contemplated in 1920
+
+    Horse-drawn carriage: Should be covered as it presents the same safety risks the legislation was designed to address
+
+    This exercise demonstrates why the purposive approach has become dominant - it allows legislation to adapt to changing circumstances whilst remaining faithful to Parliament's underlying intentions.
+
+    These practical tools and techniques will give you the skills to move beyond simply understanding the theory of statutory interpretation to actually applying these principles effectively in legal practice.
+
+
+
+    In-Confidence
+
+    In-Confidence
+
+
+
+    In-Confidence
+
+    In-Confidence
+
+
+
+    In-Confidence
+
+    In-Confidence

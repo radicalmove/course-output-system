@@ -1,0 +1,791 @@
+document_type: module_development_yaml
+course_code: CRJU150
+module:
+  number: 12
+  title: "International Law as a Source of Law in Aotearoa New Zealand"
+  material_for_lms:
+    introduction: |-
+      New Zealand’s commitment to international human rights instruments took shape in the late 1970s when we ratified the International Covenant on Civil and Political Rights (ICCPR) and the International Covenant on Economic, Social and Cultural Rights (ICESCR). Those covenants translated the Universal Declaration of Human Rights into binding obligations and prompted Parliament to consider how they would be expressed domestically.
+
+      Module 12 traces how those obligations operate inside Aotearoa New Zealand’s legal system. We look at treaty incorporation (including NZBoRA’s relationship to ICCPR), the role of customary international law, and how declarations or Optional Protocols guide domestic remedies and statutory interpretation. The emphasis is on using international law as a practical tool when advising on criminal justice issues.
+    overview: "Overview"
+    module_learning_objectives:
+      - "Describe how New Zealand incorporates international treaties such as the ICCPR and ICESCR into domestic law."
+      - "Distinguish between persuasive declarations and binding covenants when interpreting statutes."
+      - "Explain how international human rights instruments emerged in response to historical atrocities."
+      - "Analyse how optional protocols and international remedies interact with domestic declarations of inconsistency."
+      - "Use international instruments as persuasive aids in statutory interpretation within the criminal justice context."
+    timing_hours: 18
+    assessments:
+      - name: "Weekly reflection, 150 words"
+        notes: "Connect one Assessment 5 scenario to an international instrument cited this week."
+  module_content:
+    - topic_code: "12.1"
+      topic_title: "Incorporation of international treaties into NZ law"
+      lessons:
+        - lesson_id: "12.1.1"
+          lesson_title: "ICCPR and ICESCR obligations"
+          minutes_for_learners: 24
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "ICCPR and ICESCR"
+            - type: paragraph
+              text: >-
+                Throughout Module 11 you saw how international law operates at a global
+                level. This lesson shifts the lens to Aotearoa New Zealand and explains
+                how the key covenants became part of our legal landscape. The goal is to
+                understand both the historical commitment and the practical obligations
+                that flow from it.
+            - type: paragraph
+              text: >-
+                These two covenants codify and turn into a binding instrument the rights
+                and freedoms that were contained within the Universal Declaration of Human
+                Rights. New Zealand ratified the International Covenant on Civil and
+                Political Rights, which is commonly referred to as ICCPR, in 1978.
+            - type: paragraph
+              text: >-
+                In 1978, we became bound by both the ICCPR and the International Covenant
+                on Economic, Social and Cultural Rights, often referred to as ICESCR. Now
+                we had the Universal Declaration on Human Rights, which is persuasive, and
+                two international covenants that we had signed, which create binding legal
+                obligations on us to protect those fundamental rights.
+            - type: paragraph
+              text: >-
+                Prior to this, we had the principle of legality. Now we had positive law
+                that states that we need to protect these fundamental rights. The question
+                of how we would do that became relevant.
+            - type: paragraph
+              text: >-
+                The question became whether or not New Zealand was ready for that sort of
+                framework. The short answer was no. There wasn't much appetite for an
+                entrenched, supreme piece of legislation that fundamentally protected
+                rights. There was the view that our country and our legal system and our
+                political system was relatively progressive when it came to protecting
+                rights.
+            - type: paragraph
+              text: >-
+                ICESCR, on the other hand, includes things like: Labour rights; Right to
+                health; Education; Adequate standard of living; Self-determination of
+                individuals and of communities; Right to freely pursue social, cultural
+                and political goals.
+            - type: paragraph
+              text: >-
+                The idea was that things like labour rights, right to health and education
+                would be better protected individually in different pieces of legislation
+                or regulations - policy that drives community housing, for example, or
+                policy that drives access to education, and legislation that is created
+                specifically to increase access to education. Whereas NZBoRA is one piece
+                of legislation that is aimed at protecting all of those fundamental rights
+                - those fundamental human rights that are available under ICCPR.
+            - type: paragraph
+              text: >-
+                NZBoRA translates into domestic legislation our commitments and our
+                obligations under ICCPR. It doesn't legislate for ICESCR - it legislates
+                our obligations under ICCPR but does not legislate our obligations under
+                ICESCR (the International Covenant on Economic, Social and Cultural
+                Rights).
+            - type: paragraph
+              text: >-
+                NZBoRA recognises that these rights already exist. The rights that are in
+                the Universal Declaration of Human Rights that are then put into the ICCPR
+                and then further codified into NZBoRA already exist. So we aren't creating
+                new rights - they already exist at common law, as universal rights existing
+                at international law. The legislation itself reaffirms our commitment to
+                and duty as a signatory to the ICCPR.
+            - type: paragraph
+              text: >-
+                NZBoRA is civil, democratic, political, procedural and anti-discrimination
+                in nature. The key rights include the right to peaceful assembly including
+                peaceful protest; the right to freedom of expression; the right not to be
+                discriminated against by the state; the right to vote in general elections;
+                and the right to justice.
+            - type: paragraph
+              text: >-
+                NZBoRA's purpose, as stated in the long title, is that NZBoRA is “an act
+                to affirm, protect, promote human rights and fundamental freedoms in New
+                Zealand and to affirm New Zealand's commitment to the International
+                Covenant on Civil and Political Rights.”
+          rise_activities:
+            - type: reflection_block
+              prompt: "Which ICCPR article surfaces most often in New Zealand criminal justice debates?"
+              graded: false
+            - type: knowledge_check
+              items:
+                - prompt: "Which statute incorporates key ICCPR fair-trial rights into NZ practice?"
+                  correct_answer: "New Zealand Bill of Rights Act 1990"
+                - prompt: "Which statute most clearly implements ICESCR labour protections?"
+                  correct_answer: "Employment Relations Act 2000"
+          reading:
+            label: "Required reading"
+            citation: "Ministry of Justice. (2020). The International Covenant on Civil and Political Rights: New Zealand’s Fifth Periodic Report."
+            learner_instructions:
+              - "📖 Required reading: ICCPR in practice"
+              - "Skim the overview and any sections relevant to criminal justice."
+              - "⏱ Approximate time: 12–15 minutes."
+        - lesson_id: "12.1.2"
+          lesson_title: "Treaty incorporation tracker (Major activity)"
+          minutes_for_learners: 25
+          notes:
+            - "Deliverable: Add one row to the shared tracker identifying a NZ statute implementing an ICCPR/ICESCR right, with section references."
+            - "Completion rule: Tracker row submitted (auto‑completion; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Open the shared tracker. Add a row with: ICCPR/ICESCR article number,
+                New Zealand statute + section, summary of how the statute implements the
+                right, and any delegated instrument that supports it. Include a link to
+                the statute on legislation.govt.nz.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Columns: Article | NZ statute/section | Implementation summary (20–30
+                words) | Delegated instrument (optional) | Source link.
+          rise_activities:
+            - type: process_block
+              title: "Tracker steps"
+              steps:
+                - "Pick an article + statute."
+                - "Fill out the tracker row (include link)."
+                - "Check the sheet to avoid duplicates before saving."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Flag links to Assessment 5 oral brief"
+        heading: "Summary"
+      key_takeaways:
+        - "ICCPR/ICESCR obligations require domestic expression."
+        - "NZBoRA is part of NZ’s response to binding rights."
+        - "Track statutes aligning to specific treaty articles."
+      summary_text: >-
+        This topic mapped how ICCPR and ICESCR obligations become part of New Zealand
+        law. Learners linked the covenants to NZBoRA and identified domestic statutes
+        that express specific treaty rights.
+
+    - topic_code: "12.2"
+      topic_title: "Customary international law in NZ courts"
+      lessons:
+        - lesson_id: "12.2.1"
+          lesson_title: "Declarations versus hard law"
+          minutes_for_learners: 20
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Declarations vs treaties"
+            - type: paragraph
+              text: >-
+                The Universal Declaration of Human Rights was drafted and presented to the
+                UN General Assembly in 1948. This international instrument codifies
+                existing human rights rather than creating new ones.
+            - type: paragraph
+              text: >-
+                A treaty, by contrast, becomes binding hard law once it is translated into
+                domestic legislation. Once that treaty is ratified, there is a process
+                whereby domestic legal systems need to turn that into hard law. For us,
+                that is through legislation.
+            - type: paragraph
+              text: >-
+                A declaration isn't a treaty - it is persuasive. We approve it, we adopt
+                it, we express support for its principles, but it is not hard law. We
+                don't have to translate that into domestic legislation. However, when we
+                are interpreting legislation, a declaration is one of those very persuasive
+                aids that we might use as part of our arguments when we are interpreting
+                legislation.
+            - type: paragraph
+              text: >-
+                Declarations generally don't create new law or new rights - they codify
+                and highlight existing rights. Unlike treaties, declarations aren't "hard
+                law." When states approve or adopt declarations, they're not legally
+                obligated to take further action. They're simply indicating support for
+                the principles and acknowledging that the declaration reflects their
+                understanding of international law.
+            - type: paragraph
+              text: >-
+                Because declarations are persuasive, you can cite them to show the values
+                that sit behind a treaty obligation or a domestic statute. Link the
+                declaration article, the treaty article (if one exists), and the NZ
+                statute so your reader can see the entire chain from persuasive principle
+                to binding obligation.
+            - type: paragraph
+              text: >-
+                In practice, NZ courts have treated the Universal Declaration and UNDRIP as
+                interpretive flashlights. They do not override legislation, but they help a
+                judge understand what Parliament was trying to achieve when it referenced
+                human dignity, cultural participation, or equality in a statute.
+            - type: paragraph
+              text: >-
+                When you draft submissions, cite the NZ section first, then the declaration
+                article, and close with a short sentence showing how the declaration
+                illuminates Parliamentary purpose. That structure shows respect for
+                domestic sovereignty while still drawing on international reasoning.
+          rise_activities:
+            - type: matching_activity
+              pairs:
+                - term: "Declaration"
+                  phrase: "Persuasive codification of existing rights."
+                - term: "Treaty"
+                  phrase: "Binding once translated into domestic legislation."
+            - type: reflection_block
+              prompt: >-
+                Discuss when you would cite a declaration even if a treaty is already in
+                force domestically.
+              graded: false
+            - type: knowledge_check
+              items:
+                - prompt: "Why can a declaration guide interpretation even if it is not binding?"
+                  correct_answer: "It codifies existing rights and clarifies legislative purpose."
+                - prompt: "What sequence should you follow when weaving a declaration into a statutory argument?"
+                  correct_answer: "Domestic section → declaration article → purpose/context explanation."
+          reading:
+            label: "Optional reading"
+            citation: "United Nations. (1948). Universal Declaration of Human Rights."
+            learner_instructions:
+              - "📖 Optional reading: UDHR"
+              - "Skim rights most often cited in NZ contexts."
+              - "⏱ Approximate time: 8–10 minutes."
+        - lesson_id: "12.2.2"
+          lesson_title: "Recognising custom through practice"
+          minutes_for_learners: 22
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "State practice + opinio juris"
+            - type: paragraph
+              text: >-
+                State practices over time create norms, and these norms can crystallise
+                into legal obligations. These customs can develop in two ways: individual
+                customs of individual states that become recognised as legally binding,
+                and general customs developed through state practices of the international
+                community as a whole.
+            - type: paragraph
+              text: >-
+                Customs can be categorised into two types based on whether they can be
+                departed from: Jus dispositivum represents customs that are the opinion of
+                civilised states developed over time; these can be derogated from without
+                violating international law. Jus cogens, by contrast, represents
+                fundamental norms that permit no derogation.
+            - type: paragraph
+              text: >-
+                When New Zealand courts encounter an alleged customary rule, they look for
+                evidence of consistent state conduct plus opinio juris—the belief that the
+                conduct is legally required. The more universal and consistently expressed
+                the practice, the stronger the argument that the custom has crystallised
+                and should inform domestic interpretation.
+            - type: paragraph
+              text: >-
+                Because jus cogens norms underpin serious crimes like slavery, genocide, or
+                piracy, citing custom is often the way advocates justify universal
+                jurisdiction or heightened obligations. In contrast, jus dispositivum
+                customs might simply guide how New Zealand exercises discretion in areas
+                like diplomatic immunities or maritime practice.
+            - type: paragraph
+              text: >-
+                When advising on a matter that involves custom, map the evidence you have:
+                cite foreign statutes, UN resolutions, or repeated ministerial statements.
+                Spell out which items demonstrate practice and which show opinio juris.
+                That mirrors how international tribunals test customary claims.
+            - type: paragraph
+              text: >-
+                Remember that New Zealand contributes to custom as well. Whenever our
+                courts or Parliament adopt a consistent position—say, condemning torture or
+                protecting cultural practices—and describe it as legally required, we add
+                to the opinio juris pool that future advocates can cite.
+          rise_activities:
+            - type: knowledge_check
+              items:
+                - prompt: "What two elements must be shown for a custom to bind?"
+                  correct_answer: "Consistent state practice and opinio juris"
+                - prompt: "Which type of custom can never be derogated from?"
+                  correct_answer: "Jus cogens"
+            - type: reflection_block
+              prompt: "Identify one NZ case or statute where a customary norm influenced the outcome."
+              graded: false
+      topic_summary:
+        minutes_for_learners: 3
+        notes:
+          - "Encourage learners to compile a table of persuasive vs binding instruments"
+        heading: "Summary"
+      key_takeaways:
+        - "Declarations persuade; treaties bind when legislated."
+        - "Use declarations as interpretive aids."
+        - "Keep examples ready for assessment tasks."
+      summary_text: >-
+        The class distinguished persuasive declarations from binding covenants and
+        practised explaining when to cite a declaration alongside a translated treaty
+        as an interpretive aid.
+
+    - topic_code: "12.3"
+      topic_title: "International human rights law and criminal justice"
+      lessons:
+        - lesson_id: "12.3.1"
+          lesson_title: "Historical drivers"
+          minutes_for_learners: 18
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Historical drivers"
+            - type: paragraph
+              text: >-
+                The Universal Declaration of Human Rights and those two conventions were
+                essentially in response to the international community's absolute outrage
+                at the large-scale atrocities that were being committed against individuals
+                within states during World War II and a number of other conflicts that had
+                been occurring.
+            - type: paragraph
+              text: >-
+                It was recognised that we needed a better framework in order to protect and
+                safeguard those fundamental rights and freedoms. For us, having ratified
+                those two conventions, the question became: how do we create a legal
+                framework and how do we translate those into domestic legislation? NZBoRA
+                was developed as our answer to this challenge.
+            - type: paragraph
+              text: >-
+                Those atrocities also revealed what happens when criminal justice systems
+                become tools of persecution. Hence the strong focus on fair trial rights,
+                protection against arbitrary detention, and non-discrimination provisions
+                in the ICCPR—rights that we now take for granted inside Aotearoa New
+                Zealand’s justice institutions.
+            - type: paragraph
+              text: >-
+                When you cite an international instrument in a memo or assessment, you are
+                drawing on this shared history. You are reminding decision-makers that our
+                modern protections were built to ensure such abuses never happen again.
+            - type: paragraph
+              text: >-
+                NZBoRA was still enacted, but without these provisions that entrenched it
+                and made it supreme law. NZBoRA is now part of our constitutional makeup -
+                it is a fundamental piece of legislation, but it is subordinate to all
+                other pieces of legislation. This recognises that parliament is sovereign
+                and that if parliament intended to limit a particular right within NZBoRA,
+                then that legislation prevails.
+            - type: paragraph
+              text: >-
+                Because NZBoRA sits beneath ordinary statutes, international instruments
+                remain vital persuaders. Declarations, covenants, and customary norms help
+                us convince Parliament to amend inconsistent laws or guide courts toward
+                rights-consistent readings when there is interpretive room.
+          rise_activities:
+            - type: scenario_block
+              prompt: >-
+                Explain how NZBoRA demonstrates New Zealand’s response to international
+                outrage over wartime atrocities.
+              graded: false
+            - type: reflection_block
+              prompt: "Name one modern atrocity and the international instrument it triggered."
+              graded: false
+        - lesson_id: "12.3.2"
+          lesson_title: "Entrenchment and institutional choices"
+          minutes_for_learners: 20
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Debating supreme law"
+            - type: paragraph
+              text: >-
+                NZBoRA was originally intended to be entrenched. When we talk about
+                entrenchment, we are talking about a hierarchy of legislation. There is
+                supreme legislation and then there is subordinate legislation.
+            - type: paragraph
+              text: >-
+                The idea of entrenchment essentially means that legislation cannot be
+                changed very easily by subsequent governments. It means that there is a
+                higher threshold in order to change that particular piece of legislation.
+            - type: paragraph
+              text: >-
+                If NZBoRA was entrenched, it would essentially become a constitutional
+                document that is unable to be changed very easily. Because of that
+                entrenchment, the idea was that it would be supreme law. Supreme law is
+                akin to the United States of America's constitution - it essentially
+                governs all other pieces of legislation.
+            - type: paragraph
+              text: >-
+                NZBoRA was still enacted, but without these provisions that entrenched it
+                and made it supreme law. NZBoRA is now part of our constitutional makeup -
+                it is a fundamental piece of legislation, but it is subordinate to all
+                other pieces of legislation. This recognises that parliament is sovereign
+                and that if parliament intended to limit a particular right within NZBoRA,
+                then that legislation prevails.
+            - type: paragraph
+              text: >-
+                Understanding that constitutional choice helps explain why international
+                instruments remain persuasive tools rather than automatic overrides. We
+                rely on them to interpret statutes and to pressure Parliament, precisely
+                because NZBoRA itself is not supreme law.
+          rise_activities:
+            - type: reflection_block
+              prompt: "Would entrenching NZBoRA change the way you cite international sources? Why or why not?"
+              graded: false
+            - type: knowledge_check
+              items:
+                - prompt: "What practical effect does entrenchment have on legislation?"
+                  correct_answer: "It raises the threshold for amendment or repeal."
+                - prompt: "Why did New Zealand prefer a subordinate NZBoRA?"
+                  correct_answer: "To preserve parliamentary sovereignty while still affirming ICCPR commitments."
+        - lesson_id: "12.3.3"
+          lesson_title: "Applying historical context"
+          minutes_for_learners: 19
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "From history to practice"
+            - type: paragraph
+              text: >-
+                The post-war framework is more than a history lesson—it is a checklist for
+                analysing modern NZ problems. When you see policies that limit protest,
+                criminalise expression, or treat groups unequally, you can immediately link
+                back to the ICCPR articles that were designed to prevent those abuses.
+            - type: paragraph
+              text: >-
+                Use the language of outrage deliberately. Explaining that a right exists
+                because of past atrocities helps decision-makers see the stakes. It also
+                signals why international sources deserve weight even when they are not
+                formally binding.
+            - type: paragraph
+              text: >-
+                Keep a short “historical hook” handy: describe the atrocity, cite the
+                international instrument it birthed, and then show how NZ legislation
+                mirrors that obligation. That habit anchors your advice in both moral and
+                legal authority.
+            - type: paragraph
+              text: >-
+                Example hook: “In response to wartime censorship, the ICCPR safeguarded
+                freedom of expression. NZBoRA section 14 mirrors that promise, so any
+                limitation on protest must be read narrowly.” Statements like this quickly
+                connect history to the issue at hand.
+            - type: paragraph
+              text: >-
+                Over time you can build a library of these hooks—atrocity, instrument,
+                domestic mirror—so that no matter the scenario you have a ready-made bridge
+                between past lessons and present advice.
+          rise_activities:
+            - type: scenario_block
+              prompt: >-
+                Draft a two-sentence historical hook explaining why freedom of expression
+                must be read generously in a modern protest case.
+              graded: false
+            - type: reflection_block
+              prompt: "Identify one current criminal justice issue that echoes a post-war concern and note the international source you would cite."
+              graded: false
+            - type: process_block
+              title: "Historical hook builder"
+              steps:
+                - "Name the atrocity or systemic harm."
+                - "Identify the international instrument it produced."
+                - "Link that instrument to a current NZ statute or policy."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Connect to Module 10 NZBoRA discussions"
+        heading: "Summary"
+      key_takeaways:
+        - "Atrocities drove the post-war rights framework."
+        - "Domestic instruments translate international commitments."
+        - "Historical context strengthens policy arguments."
+      summary_text: >-
+        Looking back to post‑war atrocities, learners saw why the international human‑
+        rights framework emerged and how NZBoRA reflects those commitments in domestic
+        law.
+
+    - topic_code: "12.4"
+      topic_title: "Implementation of international criminal law in NZ"
+      lessons:
+        - lesson_id: "12.4.1"
+          lesson_title: "From declarations of inconsistency to arbitration"
+          minutes_for_learners: 26
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Optional Protocol remedies"
+            - type: paragraph
+              text: >-
+                There would be implications of a declaration under the Optional Protocol to
+                the ICCPR. Optional protocols essentially are sub-agreements that nations
+                enter into in international law that develop upon an original treaty or a
+                convention. This optional protocol creates further remedies at
+                international law for those countries that ratify it - that state
+                themselves to be bound by that extra agreement.
+            - type: paragraph
+              text: >-
+                Under the Optional Protocol, a declaration would be of value, because what
+                the Optional Protocol does is create an avenue for remedies at
+                international law for any unjustified limit on an individual human right.
+                Any right that is limited under the ICCPR and therefore under NZBORA -
+                should we not find an effective remedy within our domestic courts and there
+                is still a gross and unjustified limitation on our right - we can then take
+                that to international arbitration.
+            - type: paragraph
+              text: >-
+                The declaration of inconsistency would show that we have exhausted the
+                avenues - our internal courts have found it to be inconsistent with these
+                fundamental rights and freedoms, it has not been justified, and therefore
+                that adds to our evidence in international law. It would also be of
+                assistance to Parliament when lobbied to make change for that particular
+                legislation.
+            - type: paragraph
+              text: >-
+                Once such a declaration is made, the Attorney-General must take that
+                declaration of unjustified inconsistency to the House of Representatives
+                and say: “This is an unjustified limitation on fundamental rights. You have
+                X amount of days to respond to this.”
+            - type: paragraph
+              text: >-
+                Sections 7A and 7B require the responsible Minister to report on the
+                Government’s response. The Minister must indicate whether the Government
+                intends to amend the legislation, leave it unchanged, or undertake further
+                review.
+          rise_activities:
+            - type: process_block
+              title: "Remedy pathway"
+              steps:
+                - "Domestic litigation"
+                - "Declaration of inconsistency"
+                - "Optional Protocol communication"
+                - "International arbitration"
+            - type: reflection_block
+              prompt: "How might an Optional Protocol remedy influence New Zealand law reform?"
+              graded: false
+        - lesson_id: "12.4.2"
+          lesson_title: "Remedy decision tree (AISLA co-pilot) (Major activity)"
+          minutes_for_learners: 30
+          notes:
+            - "Interactive AISLA/H5P build: map when to escalate from NZ courts to international bodies, including evidence requirements."
+            - "Completion rule: Decision tree + short evidence note submitted (auto‑completion; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Use the AISLA co-pilot prompts to build a decision tree: start with a
+                domestic rights breach, move through declaration of inconsistency, then
+                Optional Protocol escalation. Note the evidence required at each node
+                (domestic judgments, timeframes, exhaustion of remedies).
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Tree must include: Domestic litigation node → Declaration node (with
+                statutory reference) → Optional Protocol communication → International
+                committee decision. Add brief evidence notes to each branch.
+          rise_activities:
+            - type: process_block
+              title: "Co-pilot steps"
+              steps:
+                - "Launch AISLA co-pilot and review template."
+                - "Add nodes + evidence notes."
+                - "Export final tree and upload to Moodle."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Tie to Assessment 5 oral scenarios on rights remedies"
+        heading: "Summary"
+      key_takeaways:
+        - "Declarations can trigger Optional Protocol routes."
+        - "Evidence needs differ at each stage of escalation."
+        - "AISLA can model decision pathways interactively."
+      summary_text: >-
+        This topic connected domestic declarations of inconsistency to Optional
+        Protocol remedies and mapped the escalation pathway and evidence needs from
+        courts to international bodies.
+
+    - topic_code: "12.5"
+      topic_title: "International law as an interpretive tool in criminal law"
+      lessons:
+        - lesson_id: "12.5.1"
+          lesson_title: "Persuasive use in statutory interpretation"
+          minutes_for_learners: 20
+          notes:
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Declarations as aids"
+            - type: paragraph
+              text: >-
+                A declaration isn't a treaty - it is persuasive. We approve it, we adopt
+                it, we express support for its principles, but it is not hard law. We don't
+                have to translate that into domestic legislation. However, when we are
+                interpreting legislation, a declaration is one of those very persuasive
+                aids that we might use as part of our arguments when we are interpreting
+                legislation.
+            - type: paragraph
+              text: >-
+                Declarations generally don't create new law or new rights - they codify
+                and highlight existing rights. Unlike treaties, declarations aren't “hard
+                law.” When states approve or adopt declarations, they're not legally
+                obligated to take further action. They're simply indicating support for
+                the principles and acknowledging that the declaration reflects their
+                understanding of international law.
+            - type: paragraph
+              text: >-
+                Because declarations are persuasive, you can cite them to show the values
+                that sit behind a treaty obligation or a domestic statute. Link the
+                declaration article, the treaty article (if one exists), and the NZ
+                statute so your reader can see the entire chain from persuasive principle
+                to binding obligation.
+            - type: paragraph
+              text: >-
+                The courts will look at the words of the provision and see if they can
+                interpret them in such a way that is more consistent with NZBoRA. Remember,
+                this connects back to our standard statutory interpretation approach of
+                examining text, purpose, and context. Declarations enrich the purpose/
+                context limbs by showing the human-rights values Parliament was responding
+                to when it drafted the provision.
+            - type: paragraph
+              text: >-
+                When you draft submissions, try this sequence: cite the NZ section; cite
+                the relevant declaration article; explain how the declaration informed the
+                ICCPR article; and conclude that the section should therefore be read in a
+                more rights-consistent way. That layered logic mirrors how judges expect
+                arguments to unfold.
+          rise_activities:
+            - type: reflection_block
+              prompt: "Describe a statute where you would cite UNDRIP as a persuasive aid."
+              graded: false
+            - type: scenario_block
+              prompt: >-
+                Script a short oral argument (120 words) showing how a declaration informs
+                interpretation of a criminal justice statute.
+              graded: true
+            - type: knowledge_check
+              items:
+                - prompt: "Which limb of the text–purpose–context method do declarations primarily bolster?"
+                  correct_answer: "Purpose and context"
+                - prompt: "Why can a declaration be cited even though it is not binding?"
+                  correct_answer: "It codifies existing rights and clarifies the values behind binding instruments."
+          reading:
+            label: "Required reading"
+            citation: "Chief Human Rights Commissioner. (2021). Guidance on Declarations of Inconsistency."
+            learner_instructions:
+              - "📖 Required reading: Declarations guidance"
+              - "Skim how declarations interact with legislative response."
+              - "⏱ Approximate time: 10 minutes."
+        - lesson_id: "12.5.2"
+          lesson_title: "Using declarations alongside treaties"
+          minutes_for_learners: 16
+          notes:
+            - "[Include additional information required for this topic eg, links to appropriate references, images required etc]"
+          lesson_summary: "[Lesson summary]"
+          content_blocks:
+            - type: subheading
+              text: "Declarations with treaties"
+            - type: paragraph
+              text: >-
+                A declaration isn't a treaty - it is persuasive. We approve it, we adopt
+                it, we express support for its principles, but it is not hard law. We don't
+                have to translate that into domestic legislation. However, when we are
+                interpreting legislation, a declaration is one of those very persuasive
+                aids that we might use as part of our arguments when we are interpreting
+                legislation.
+            - type: paragraph
+              text: >-
+                When a declaration sits alongside a treaty obligation, the declaration can
+                help explain why a particular interpretation better reflects the values
+                that informed the treaty. Use the declaration to show the moral and social
+                commitments, then cite the treaty and the domestic statute to anchor your
+                legal argument.
+            - type: paragraph
+              text: >-
+                Remember that declarations codify rights that already exist. They are most
+                powerful when you point to a corresponding treaty article and a domestic
+                section (for example, an NZBoRA right or a Corrections Act provision) so
+                the reader can see the full chain from persuasive principle to binding
+                obligation.
+            - type: paragraph
+              text: >-
+                Example: cite UNDRIP to frame the importance of tikanga-based procedures,
+                reference ICESCR Article 15 (cultural life), and then point to section 27
+                of NZBoRA or a sentencing provision that allows cultural information. That
+                ladder of sources demonstrates consistency between domestic practice and
+                international commitments.
+            - type: paragraph
+              text: >-
+                Another tactic is to use declarations when a treaty article seems broad.
+                The declaration can supply specific language or examples, helping the court
+                understand what “respect for cultural practices” or “freedom of assembly”
+                looked like when the instruments were negotiated.
+          rise_activities:
+            - type: process_block
+              title: "Source layering drill"
+              steps:
+                - "Pick a declaration article relevant to your scenario."
+                - "Match it to a treaty article and a NZ provision."
+                - "Write one sentence explaining how the three align."
+            - type: reflection_block
+              prompt: "Pair one declaration article with a treaty article and note which NZ statute reflects both."
+              graded: false
+            - type: scenario_block
+              prompt: >-
+                Draft two sentences showing how you would cite a declaration and a treaty
+                together to interpret a criminal justice provision.
+              graded: false
+          rise_activities:
+          reading:
+            label: "Optional reading"
+            citation: "Kaipara, T. (2022). Using UNDRIP in Statutory Interpretation. New Zealand Yearbook of International Law, 19, 145–170."
+            learner_instructions:
+              - "📖 Optional reading: UNDRIP in interpretation"
+              - "Skim for methods of citing declarations alongside treaties."
+              - "⏱ Approximate time: 10 minutes."
+        - lesson_id: "12.5.3"
+          lesson_title: "Interpretive mini-podcast (Major activity)"
+          minutes_for_learners: 30
+          notes:
+            - "Deliverable: Record a 2-minute audio clip explaining how you used a declaration (e.g., UNDRIP) to interpret a NZ provision; upload to Moodle."
+            - "Peer interaction: Leave one timestamped comment on a peer’s clip highlighting a persuasive reference."
+            - "Completion rule: Audio + one comment (auto‑completion; no facilitator marking)."
+          content_blocks:
+            - type: subheading
+              text: "Activity instructions"
+            - type: paragraph
+              text: >-
+                Choose a NZ criminal justice provision. Explain, in 2 minutes, how an
+                international declaration informs its purpose or context. Cite the
+                declaration and the section. Finish by noting how you would reference the
+                declaration in a written submission.
+            - type: subheading
+              text: "Output format"
+            - type: paragraph
+              text: >-
+                Suggested structure: (1) Introduce statute + declaration. (2) Explain the
+                interpretive problem. (3) Describe how the declaration guides purpose or
+                context. (4) State the rights-consistent interpretation.
+          rise_activities:
+            - type: process_block
+              title: "Podcast steps"
+              steps:
+                - "Script key points (about 250 words)."
+                - "Record 2-minute audio; mention statute + declaration."
+                - "Upload audio and comment on a peer’s clip."
+      topic_summary:
+        minutes_for_learners: 4
+        notes:
+          - "Encourage storing audio for revision"
+        heading: "Summary"
+      summary_text: >-
+        Learners practised using international instruments—especially declarations— as
+        persuasive tools in statutory interpretation, alongside any relevant treaties.
+
+  module_summary: >-
+    Module 12 traced how NZ translates international covenants into domestic law, weighed
+    persuasive declarations against binding treaties, revisited the human-rights response to
+    atrocities, mapped Optional Protocol remedies, and demonstrated how international
+    instruments guide statutory interpretation.
+  key_takeaways:
+    - "Ratifying ICCPR and ICESCR created binding obligations that NZ expresses through legislation like NZBoRA."
+    - "Declarations remain persuasive tools even when they are not hard law."
+    - "Post-war atrocities catalysed the human-rights framework that underpins NZ’s modern obligations."
+    - "Optional Protocols enable individuals to seek international remedies once domestic avenues are exhausted."
+    - "International instruments can be cited as interpretive aids when analysing criminal justice statutes."
+references:
+  - "International Covenant on Civil and Political Rights 1966."
+  - "International Covenant on Economic, Social and Cultural Rights 1966."
+  - "Optional Protocol to the ICCPR 1966."

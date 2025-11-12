@@ -1,0 +1,257 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L9 Slides.pptx
+extracted_title: Doctrine of Precedent (in detail)
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - Doctrine of Precedent (in detail)
+  - Previous Lecture Recap
+  - Today’s Lecture
+  - The Doctrine of Precedent
+  - Two Types of Precedent
+  - “Binding” Precedent
+  - Hierarchy of Courts in Aotearoa New Zealand
+  - Binding Precedent Example – Kinney v Police
+  - Binding Precedent Example – Kinney v Police cont.
+  - “Persuasive” Precedent
+  - “Persuasive” Precedent cont.
+  - Persuasive Precedent Example – Kinney v Police
+  - R v Smith is being heard by Tompkins J in a New Zealand court
+  - Precedent Exercise Answers
+  - Precedent Exercise Answers cont.
+  - Terminology Relating to Treatment of Precedent
+  - Positive Treatment of Authorities
+  - Negative Treatment of Authorities
+  - Negative Treatment of Authorities
+  - Neutral Treatment of Authorities
+  - Next Lecture
+  - Doctrine of Precedent (in detail)
+content_blocks:
+- type: heading
+  level: 2
+  text: Doctrine of Precedent (in detail)
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 5, Lecture 1
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Previous Lecture Recap
+- type: paragraph
+  text: 'Structure of a case:
+
+    Facts – who, what, where
+
+    Issue – the specific legal issue in dispute
+
+    Rule – the “test” that will determine the issue
+
+    Application – applying the law/rule to the facts to answer the issue
+
+    Conclusion – the outcome and what it means
+
+    Analysing a case:
+
+    Lawyers and judges analyse a case to find what principle(s) of law (the “ratio decidendi”) it stands for, as it is the principle(s) of law that will be used in subsequent cases
+
+    On Goodhart’s approach, critical to finding the principle of law is the material facts – these are facts relevant to the decision and “class facts” (rather than “actual facts”)'
+- type: heading
+  level: 2
+  text: Today’s Lecture
+- type: paragraph
+  text: 'Recap of the doctrine of precedent
+
+    Types of precedent
+
+    Treatment of precedents'
+- type: heading
+  level: 2
+  text: The Doctrine of Precedent
+- type: paragraph
+  text: 'A precedent is something that has happened or that was done in the past that is regarded as an example or guide to be considered in subsequent similar circumstances
+
+    In common law legal systems, the doctrine of precedent embodies the rules relating to when a subsequent court must follow the decision of an earlier case, and when it can ignore it or overrule it
+
+    Lawyers sometimes call the doctrine of precedent “stare decisis”'
+- type: heading
+  level: 2
+  text: Two Types of Precedent
+- type: paragraph
+  text: "Binding – “an earlier decision or authority that a court is obliged to follow, or apply, provided its facts and legal issue correspond to the present case”\nPersuasive – “not authoritative and will not bind the later court’s decision; it may be followed or rejected, but will nevertheless usually be accorded respect”\n   (See Penk & Russell at 17.1)"
+- type: heading
+  level: 2
+  text: “Binding” Precedent
+- type: paragraph
+  text: 'A court is “bound” to follow a relevant precedent (that is, same material facts and legal issues) if it is from a superior court in the same jurisdiction
+
+    “Follow” is a technical term we will come to: means “apply”
+
+    “Superior court” refers to its place in the hierarchy of courts
+
+    “Same jurisdiction”, e.g. a court of Aotearoa New Zealand'
+- type: heading
+  level: 2
+  text: Hierarchy of Courts in Aotearoa New Zealand
+- type: paragraph
+  text: Our focus
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.jpeg
+- type: heading
+  level: 2
+  text: Binding Precedent Example – Kinney v Police
+- type: paragraph
+  text: Recall that the principle of law from the High Court in Kinney v Police was that a person who engages in a mild exhibitionist prank is not behaving in a disorderly manner, contrary to section 3D of the Police Offences Act 1927
+- type: heading
+  level: 2
+  text: Binding Precedent Example – Kinney v Police cont.
+- type: paragraph
+  text: 'In a subsequent District Court case where the defendant has been charged with behaving in a disorderly manner contrary to section 3D of the Police Offences Act 1927 (similar legal issue), if the Judge hearing the case considers that the defendant was only engaging in a “mild exhibitionist prank” (i.e. similar facts) then the Court must follow Kinney (with the result that the defendant should also be acquitted)
+
+    Ultimately, the lawyers will need to reason by analogy as to whether the current case is materially similar or different to Kinney v Police – more on this next time'
+- type: heading
+  level: 2
+  text: “Persuasive” Precedent
+- type: paragraph
+  text: 'General rule: a precedent is only “persuasive” (at best), as opposed to binding, if it is from a co-ordinate (same level in the hierarchy) or inferior (lower in the hierarchy) court in the same jurisdiction'
+- type: heading
+  level: 2
+  text: “Persuasive” Precedent cont.
+- type: paragraph
+  text: 'Where the precedent is merely persuasive, a court can choose not to follow a previous case, even if it is materially similar
+
+    A case from a different jurisdiction to NZ (i.e. another nation’s legal system) can only ever be persuasive. Whether it actually will be depends on:
+
+    The legal similarities between that nation and ours
+
+    Similarity of the specific law (e.g. statutory provision) in that jurisdiction
+
+    The level of court it comes from'
+- type: heading
+  level: 2
+  text: Persuasive Precedent Example – Kinney v Police
+- type: paragraph
+  text: In a subsequent High Court, Court of Appeal or Supreme Court case where the charge is behaving disorderly contrary to section 3D of the Police Offences Act 1927, if the Judge hearing the case decides that the defendant was only engaging in a mild exhibitionist prank then the court may decide to follow/approve Kinney (and thus also acquit the defendant)
+- type: heading
+  level: 2
+  text: R v Smith is being heard by Tompkins J in a New Zealand court
+- type: paragraph
+  text: 'The following previously decided ‘cases’, which are all legally relevant, are available:
+
+    Lowe v Highe [2009] 2 NZLR 5 (Greg P, Matthews, Bryant, Taylor and Smith JJ)
+
+    R v Kingi [1978] 1 NZLR 455 (HC)
+
+    Stone v Crowe - A decision of the High Court of Australia
+
+    Police v Cathryn Baker [2017] NZDC 21500
+
+    Blue v Greene [2017] EWCA 209
+
+    Which would be binding and which only persuasive? Why?
+
+    Approach:
+
+    What court is R v Smith being heard in (hint – How many judges?  How is the Judge’s name styled?)
+
+    Then work out whether the other cases are higher, co-ordinate or lower in the NZ hierarchy, or a different jurisdiction altogether
+
+    Precedent Exercise'
+- type: heading
+  level: 2
+  text: Precedent Exercise Answers
+- type: paragraph
+  text: "Lowe v Highe [2009] 2 NZLR 5 (Greg P, Matthews, Bryant, Taylor and Smith JJ) \nNZ decision, Court of Appeal (i.e. higher court), binding\nR v Kingi [1978] 1 NZLR 455 (HC) \n NZ decision, High Court (i.e. co-ordinate court), persuasive (at best)\nStone v Crowe - A decision of the High Court of Australia \n Overseas decision, persuasive (at best), potentially highly persuasive because similar legal system, very high level court"
+- type: heading
+  level: 2
+  text: Precedent Exercise Answers cont.
+- type: paragraph
+  text: "Police v Cathryn Baker [2017] NZDC 21500\n NZ Decision, District Court (i.e. inferior court), persuasive (at best)\nBlue v Greene [2017] EWCA 209 \nOverseas decision (UK), persuasive (at best), potentially quite highly persuasive because similar legal system and high level court"
+- type: heading
+  level: 2
+  text: Terminology Relating to Treatment of Precedent
+- type: paragraph
+  text: 'Positive Treatment | Negative Treatment | Neutral Treatment
+
+    Followed | Distinguished | Considered
+
+    Approved | Not followed | Explained
+
+    Adopted | Overruled
+
+    Doubted, disapproved, criticised'
+- type: heading
+  level: 2
+  text: Positive Treatment of Authorities
+- type: paragraph
+  text: 'Followed: where a court accepts the relevance of a previous case, decided in a superior or co-ordinate court, as a guide or template to be applied in the present case
+
+    Superior court – relevant cases must be followed as binding
+
+    Co-ordinate court – relevant cases not binding but “judicial comity” suggests they will be followed unless good reason not to
+
+    Approved: where the court goes along with a previous decision of an inferior court in unrelated proceedings
+
+    Unrelated – e.g. not the appeal case in the same proceeding'
+- type: heading
+  level: 2
+  text: Negative Treatment of Authorities
+- type: paragraph
+  text: 'Distinguished: where a court decides that it need not follow a previous case even where it would otherwise be bound by it, because there is some important difference between the previous case and the one before it (i.e. it is not in fact relevant)
+
+    Note:
+
+    A co-ordinate court does not need to distinguish because it is not strictly bound.  Instead, it chooses to “not follow” (see next slide), but this is rare (for reasons of certainty and comity)
+
+    A court that engages in distinguishing needs to have solid grounds / convincing analysis to justify the failure to follow a higher authority'
+- type: heading
+  level: 2
+  text: Negative Treatment of Authorities
+- type: paragraph
+  text: 'Not followed: where a court has declined to follow a decision of a co-ordinate court
+
+    Overruled: where a court decides that a previous decision of an inferior court in unrelated proceedings is wrong (e.g. HC overrules DC, CA overrules HC, SC overrules CA)'
+- type: heading
+  level: 2
+  text: Neutral Treatment of Authorities
+- type: paragraph
+  text: 'Considered: where a court considered a previous decision but does not actually follow, apply, distinguish it, etc
+
+    Look closely to see if there is a more apposite word to choose
+
+    Explained: where a court interprets a previous decision and states what it means
+
+    Again, look closely to see if there is a more apposite word to choose
+
+    Will be rare in the cases we are looking at, but if you can’t find a better word then use either considered or explained'
+- type: heading
+  level: 2
+  text: Next Lecture
+- type: paragraph
+  text: 'Considering legal reasoning (in detail)
+
+    Required reading:  Chapter 10 of Ruru, Scott and Webb (on LEARN)'
+- type: heading
+  level: 2
+  text: Doctrine of Precedent (in detail)
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 5, Lecture 1
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''

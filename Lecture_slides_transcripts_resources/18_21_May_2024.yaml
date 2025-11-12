@@ -1,0 +1,707 @@
+document_type: lecture_transcript_yaml
+course_code: CRJU150
+term: 2024 S1
+delivery_stream: LecB
+recorded_date: 2024-05-21
+source_file: "May 21 - CRJU150-24S1-LecB-Le-s1-full (4)_course_content.docx"
+extracted_title: "New Zealand Bill of Rights Act (NZBoRA): Background & Interpretive Framework"
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  confidentiality_markers_present: true
+  notes:
+    - "Verbatim import from the May 21 Word file; includes exercises and model answers."
+render_hints:
+  exporter_target: "word"
+  paragraph_split: "blank_line"
+  subheading_detection: "match-exact-paragraph-start"
+  word_roundtrip:
+    heading_detection:
+      description: "Blocks with type=heading/subheading at level 2–3 map to Word Heading 2–3."
+      map:
+        level_2: "Heading 2"
+        level_3: "Heading 3"
+structure:
+  section_outline:
+    - New Zealand Bill of Rights Act
+    - Assessment Results and Feedback
+    - Introduction to NZBoRA
+    - Pre-1990: Rights Protection Through Common Law
+    - Understanding the Principle of Legality
+    - Parliamentary Sovereignty and Its Constraints
+    - The Requirement for Clear Language
+    - International Context: The Universal Declaration of Human Rights
+    - The International Covenants of 1968
+    - The Response to Historical Atrocities
+    - Student Exercise: Understanding the Principle of Legality
+    - The Development of NZBoRA: Entrenchment and Parliamentary Sovereignty
+    - The Original Vision: Entrenched Rights
+    - Supreme Law and Constitutional Courts
+    - New Zealand's Decision: Subordinate Legislation
+    - NZBoRA's Purpose and Scope
+    - The Long Title and Purpose
+    - Why Only ICCPR?
+    - Types of Rights Under Each Covenant
+    - Recognition of Existing Rights
+    - The Fundamental Rights Protected by NZBoRA
+    - NZBoRA's Structure and Application to Statutory Interpretation
+    - Student Exercise: Applying NZBoRA's Interpretive Framework
+    - Sections 2 and 3: Reaffirmation and Scope of Application
+    - Sections 4–7: The Interpretive Framework
+    - Section 4: Parliamentary Sovereignty Preserved
+    - Section 5: Justified Limitations
+    - The Proportionality Test
+    - Section 6: Interpretation Consistent with Rights
+    - The Principle of Legality in Practice
+    - The Ideal Scenario: Clear Parliamentary Intent
+    - When Parliamentary Intent is Unclear: The Balancing Process
+    - Real-World Examples of Unjustified Limitations
+    - The Remedial Framework: Section 7 and Beyond
+    - Declaration of Inconsistency
+    - Bringing It All Together: NZBoRA as an Interpretive Tool
+    - Student Exercise: Comprehensive NZBoRA Analysis
+content_blocks:
+  - type: heading
+    level: 2
+    text: "New Zealand Bill of Rights Act"
+    slug: "new-zealand-bill-of-rights-act"
+  - type: heading
+    level: 2
+    text: "Assessment Results and Feedback"
+    slug: "assessment-results-and-feedback"
+  - type: heading
+    level: 2
+    text: "Introduction to NZBoRA"
+    slug: "introduction-to-nz-bora"
+  - type: heading
+    level: 2
+    text: "Pre-1990: Rights Protection Through Common Law"
+    slug: "pre-1990-rights-protection"
+  - type: heading
+    level: 2
+    text: "Understanding the Principle of Legality"
+    slug: "understanding-the-principle-of-legality"
+  - type: heading
+    level: 2
+    text: "Parliamentary Sovereignty and Its Constraints"
+    slug: "parliamentary-sovereignty-and-constraints"
+  - type: heading
+    level: 2
+    text: "The Requirement for Clear Language"
+    slug: "requirement-for-clear-language"
+  - type: heading
+    level: 2
+    text: "International Context: The Universal Declaration of Human Rights"
+    slug: "international-context-udhr"
+  - type: heading
+    level: 2
+    text: "The International Covenants of 1968"
+    slug: "international-covenants-1968"
+  - type: heading
+    level: 2
+    text: "The Response to Historical Atrocities"
+    slug: "response-to-historical-atrocities"
+  - type: heading
+    level: 2
+    text: "Student Exercise: Understanding the Principle of Legality"
+    slug: "exercise-principle-of-legality"
+  - type: heading
+    level: 2
+    text: "The Development of NZBoRA: Entrenchment and Parliamentary Sovereignty"
+    slug: "development-of-nzbora-entrenchment"
+  - type: heading
+    level: 2
+    text: "The Original Vision: Entrenched Rights"
+    slug: "original-vision-entrenched-rights"
+  - type: heading
+    level: 2
+    text: "Supreme Law and Constitutional Courts"
+    slug: "supreme-law-and-constitutional-courts"
+  - type: heading
+    level: 2
+    text: "New Zealand's Decision: Subordinate Legislation"
+    slug: "nz-decision-subordinate-legislation"
+  - type: heading
+    level: 2
+    text: "NZBoRA's Purpose and Scope"
+    slug: "nzbora-purpose-and-scope"
+  - type: heading
+    level: 2
+    text: "The Long Title and Purpose"
+    slug: "long-title-and-purpose"
+  - type: heading
+    level: 2
+    text: "Why Only ICCPR?"
+    slug: "why-only-iccpr"
+  - type: heading
+    level: 2
+    text: "Types of Rights Under Each Covenant"
+    slug: "types-of-rights-under-each-covenant"
+  - type: heading
+    level: 2
+    text: "Recognition of Existing Rights"
+    slug: "recognition-of-existing-rights"
+  - type: heading
+    level: 2
+    text: "The Fundamental Rights Protected by NZBoRA"
+    slug: "fundamental-rights-protected"
+  - type: heading
+    level: 2
+    text: "NZBoRA's Structure and Application to Statutory Interpretation"
+    slug: "structure-and-application-to-si"
+  - type: heading
+    level: 2
+    text: "Student Exercise: Applying NZBoRA's Interpretive Framework"
+    slug: "exercise-applying-nzbora-framework"
+  - type: heading
+    level: 2
+    text: "Sections 2 and 3: Reaffirmation and Scope of Application"
+    slug: "sections-2-and-3"
+  - type: heading
+    level: 2
+    text: "Sections 4-7: The Interpretive Framework"
+    slug: "sections-4-7-interpretive-framework"
+  - type: heading
+    level: 2
+    text: "Section 4: Parliamentary Sovereignty Preserved"
+    slug: "section-4-parliamentary-sovereignty"
+  - type: heading
+    level: 2
+    text: "Section 5: Justified Limitations"
+    slug: "section-5-justified-limitations"
+  - type: heading
+    level: 3
+    text: "The Proportionality Test"
+    slug: "the-proportionality-test"
+  - type: heading
+    level: 2
+    text: "Section 6: Interpretation Consistent with Rights"
+    slug: "section-6-rights-consistent-interpretation"
+  - type: heading
+    level: 2
+    text: "The Principle of Legality in Practice"
+    slug: "principle-of-legality-in-practice"
+  - type: heading
+    level: 2
+    text: "The Ideal Scenario: Clear Parliamentary Intent"
+    slug: "ideal-scenario-clear-intent"
+  - type: heading
+    level: 2
+    text: "When Parliamentary Intent is Unclear: The Balancing Process"
+    slug: "when-intent-unclear-balancing-process"
+  - type: heading
+    level: 2
+    text: "Real-World Examples of Unjustified Limitations"
+    slug: "real-world-examples-unjustified-limitations"
+  - type: heading
+    level: 2
+    text: "The Remedial Framework: Section 7 and Beyond"
+    slug: "remedial-framework-section-7"
+  - type: heading
+    level: 2
+    text: "Declaration of Inconsistency"
+    slug: "declaration-of-inconsistency"
+  - type: heading
+    level: 2
+    text: "Bringing It All Together: NZBoRA as an Interpretive Tool"
+    slug: "bringing-it-all-together"
+  - type: heading
+    level: 2
+    text: "Student Exercise: Comprehensive NZBoRA Analysis"
+    slug: "exercise-comprehensive-analysis"
+transcript:
+  format: raw_text
+  content: |-
+    New Zealand Bill of Rights Act
+
+    Assessment Results and Feedback
+
+    Your test results are now available through Learn. You can view your test script at the Meta office - remember to bring your UC card. You won't be able to take the script away initially, but this will be possible after about two weeks. The specific details will be in the notice sent through Learn.
+
+    Learn will also prompt you to complete a student evaluation form. While these can be tedious, your feedback is valuable if you have time to complete one. When providing feedback, focus on course content and structure rather than personal speech patterns or physical characteristics - constructive comments about the actual course material are most helpful for improvement.
+
+    Introduction to NZBoRA
+
+    We now turn our attention to the New Zealand Bill of Rights Act 1990, which we'll refer to as NZBoRA. This legislation represents a significant development in how New Zealand protects fundamental rights and freedoms within our legal system.
+
+    In this module, you'll develop an understanding of NZBoRA's history, application, and relationship with other legislation. This fits directly into our statutory interpretation framework. You'll learn how NZBoRA influences the interpretation of other statutes and how to incorporate NZBoRA analysis when dealing with legislation that affects significant rights or freedoms.
+
+    By now, you should be comfortable with the basic approach to statutory interpretation using text, context, and purpose under section 10 of the Legislation Act. We've finished with that particular section of statutory interpretation, though remember it will be a significant part of your exam, so do focus on the statutory interpretive method we've covered.
+
+    NZBoRA adds complexity to statutory interpretation. When you encounter legislation that appears to limit a fundamental human right protected under NZBoRA, this triggers an additional statutory interpretive process that we'll explore later in this module.
+
+    Our initial focus will be on NZBoRA's background and history, giving you the foundation to understand how and why it was developed. We'll examine NZBoRA's purpose, the substantive rights it contains, and their origins. We'll also look at NZBoRA's structure and interpretive principles.
+
+    Pre-1990: Rights Protection Through Common Law
+
+    Prior to 1990, New Zealand didn't have comprehensive legislative recognition of human rights protections. Human rights protections within our statutory framework were relatively limited. Instead, our legal system relied on a common law principle called the principle of legality to protect fundamental human rights.
+
+    The principle of legality recognises that certain human rights are so fundamental they don't need to be expressly written into legislation to deserve protection. Courts used this principle to interpret statutes in ways that minimised limitations on individual human rights.
+
+    Understanding the Principle of Legality
+
+    The principle of legality is a common law doctrine that has developed over centuries within our legal system, tracing back to the development of common law in Britain. The principle recognises that certain fundamental rights are so essential they hold constitutional importance. Therefore, parliament must meet a high threshold before it can limit these fundamental freedoms.
+
+    This principle was recognised in the English case of R (Anufrijeva) v Secretary of State for the Home Department, ex parte Simms [2000], and later endorsed in New Zealand case law by a majority in D v New Zealand Police [2021].
+
+    Parliamentary Sovereignty and Its Constraints
+
+    The ex parte Simms case clarified that parliamentary sovereignty means parliament can, if it chooses, legislate contrary to fundamental principles of human rights. Parliamentary sovereignty establishes parliament as the highest law-making authority in our state. Parliament has the sovereignty and authority to pass whatever laws it chooses, following proper democratic and constitutional processes.
+
+    However, the principle of legality places important constraints on this power. These constraints are ultimately political rather than legal. There's no legislation that directly prohibits parliament from limiting fundamental freedoms. Instead, the principle of legality operates normatively - it's politically rather than legally driven.
+
+    The principle requires that parliament must genuinely confront what it's doing and accept the political cost. Consider, for example, peaceful protests - these represent fundamental human rights to freedom of association and freedom of peaceful assembly, which may be extremely important to certain people. Parliament does have the right as a sovereign parliament to limit through legislation people's ability to assemble for particular purposes. If parliament wanted to legislate that it's illegal to assemble in groups of more than three for the purposes of protesting, this would be quite an extreme limitation on fundamental rights of association and freedom of assembly. There would likely be considerable public opposition to such legislation, with various groups pushing back against what parliament has done. This pushback represents the political cost - parliament may lose the support of New Zealand society, or certain groups within society, should they pass such a law. Parliament must genuinely confront these implications rather than limiting rights through indirect or unclear means.
+
+    The Requirement for Clear Language
+
+    The principle of legality also establishes that fundamental rights cannot be overridden by general or ambiguous words. Because these rights are so fundamental to our constitution and society's values, if parliament chooses to limit a fundamental right, it cannot do so indirectly or ambiguously.
+
+    Parliament must clearly state exactly what it's doing. It cannot ambiguously suggest one intention while actually limiting a fundamental right. This transparency is essential because society has the right to know when their fundamental rights are being limited and to respond accordingly.
+
+    This requirement exists because there's too great a risk that the full implications of ambiguous language may pass unnoticed in the democratic process - the law-making process where society can comment, make submissions, and engage in cross-party debate about legislation's actual effects.
+
+    In the absence of express language or necessary implication to the contrary, courts presume that even general words were intended to be subject to basic individual rights. This means when courts interpret legislation that potentially limits fundamental rights and freedoms, they'll interpret it in a way that gives effect to parliament's intention. However, if parliament isn't clear about intending to limit a particular freedom, the court will interpret the provision assuming parliament's intention was not to limit that freedom.
+
+    Parliament must be extremely clear and unambiguous when limiting particular rights. If they're not, courts will interpret provisions in ways that assume parliament didn't intend to limit those rights.
+
+    This principle of legality was how New Zealand protected fundamental rights and freedoms until 1990, when NZBoRA was enacted.
+
+    International Context: The Universal Declaration of Human Rights
+
+    NZBoRA's development occurred within an international context of human rights recognition. The Universal Declaration of Human Rights was drafted and presented to the UN General Assembly in 1948. This international instrument codifies existing human rights rather than creating new ones.
+
+    Declarations generally don't create new law or new rights - they codify and highlight existing rights. Unlike treaties, declarations aren't "hard law." When states approve or adopt declarations, they're not legally obligated to take further action. They're simply indicating support for the principles and acknowledging that the declaration reflects their understanding of international law.
+
+    A treaty, by contrast, becomes binding hard law once it is translated into domestic legislation. Once that treaty is ratified, there is a process whereby domestic legal systems need to turn that into hard law. For us, that is through legislation. A declaration isn't a treaty - it is persuasive. We approve it, we adopt it, we express support for its principles, but it is not hard law. We don't have to translate that into domestic legislation. However, when we are interpreting legislation, a declaration is one of those very persuasive aids that we might use as part of our arguments when we are interpreting legislation. It is very persuasive, but it is not hard law.
+
+    The International Covenants of 1968
+
+    Moving forward to 1968, the international community was determined to ensure that there was a framework in international law that was binding in order to safeguard the individual rights of their citizens. Out of this desire, two treaties - called covenants in this case - were developed, drafted and signed: the International Covenant on Civil and Political Rights and the International Covenant on Economic, Social and Cultural Rights.
+
+    These two covenants codify and turn into a binding instrument the rights and freedoms that were contained within the Universal Declaration of Human Rights. New Zealand ratified the International Covenant on Civil and Political Rights, which is commonly referred to as ICCPR, in 1978. Ratification means that the state has made an obligation to turn that into hard law - they are saying we want to be legally bound by this particular agreement.
+
+    In 1978, we became bound by both the ICCPR and the International Covenant on Economic, Social and Cultural Rights, often referred to as ICESCR. Now we had the Universal Declaration on Human Rights, which is persuasive, and two international covenants that we had signed, which create binding legal obligations on us to protect those fundamental rights.
+
+    Prior to this, we had the principle of legality. Now we had positive law that states that we need to protect these fundamental rights. The question of how we would do that became relevant.
+
+    The Response to Historical Atrocities
+
+    The Universal Declaration of Human Rights and those two conventions were essentially in response to the international community's absolute outrage at the large-scale atrocities that were being committed against individuals within states during World War II and a number of other conflicts that had been occurring. It was recognised that we needed a better framework in order to protect and safeguard those fundamental rights and freedoms.
+
+    For us, having ratified those two conventions, the question became: how do we create a legal framework and how do we translate those into domestic legislation? NZBoRA was developed as our answer to this challenge.
+
+    Student Exercise: Understanding the Principle of Legality
+
+    Scenario: Parliament passes the "Public Order Act" which states: "No person shall engage in conduct that disrupts public order." Sarah, a university student, is arrested for holding a sign during a peaceful protest outside Parliament. The police argue that her protest "disrupted public order" because it drew a crowd.
+
+    Your Task: Apply the principle of legality to analyse this situation. Consider:
+
+    What fundamental right might be affected?
+
+    How would courts likely interpret "disrupts public order" under the principle of legality?
+
+    What would Parliament need to do if it genuinely wanted to restrict peaceful protest?
+
+    Answer and Explanation:
+
+    Fundamental right affected: Sarah's right to freedom of expression and freedom of peaceful assembly would be engaged. These are fundamental rights recognised at common law and protected under the principle of legality.
+
+    Court interpretation: Under the principle of legality, courts would be reluctant to interpret "disrupts public order" in a way that captures peaceful protest. The phrase is general and ambiguous - it doesn't clearly indicate Parliament intended to limit fundamental rights. Courts would likely interpret this provision narrowly, perhaps applying it only to conduct that involves violence, property damage, or genuine threats to public safety. Simply drawing a crowd during peaceful protest would not satisfy this threshold.
+
+    Parliamentary requirements: If Parliament genuinely wanted to restrict peaceful protest, it would need to use clear, unambiguous language that directly addresses this limitation. For example: "No person shall engage in protest activities within 50 metres of Parliament buildings." This forces Parliament to confront exactly what it's doing and accept the political cost of limiting fundamental freedoms.
+
+    This exercise demonstrates how the principle of legality operates as a constitutional safeguard, requiring Parliament to be explicit when limiting fundamental rights rather than doing so through vague or general language.
+
+    The Development of NZBoRA: Entrenchment and Parliamentary Sovereignty
+
+    The Original Vision: Entrenched Rights
+
+    NZBoRA was originally intended to be entrenched. When we talk about entrenchment, we are talking about a hierarchy of legislation. There is supreme legislation and then there is subordinate legislation. Now they aren't necessarily stated as being supreme or subordinate, but when you're interpreting legislation it becomes clear whether or not a piece of legislation is supposed to be subordinate to another piece of legislation.
+
+    The idea of entrenchment essentially means that legislation cannot be changed very easily by subsequent governments. It means that there is a higher threshold in order to change that particular piece of legislation. If you think about our current government and the pace at which they are rolling back and repealing and extinguishing a lot of legislation that was made by the previous government - had any of those legislations been entrenched, there would have been a higher threshold in terms of process and voting in order to repeal or extinguish those pieces of legislation.
+
+    Supreme Law and Constitutional Courts
+
+    If NZBoRA was entrenched, it would essentially become a constitutional document that is unable to be changed very easily. Because of that entrenchment, the idea was that it would be supreme law. Supreme law is akin to the United States of America's constitution - it essentially governs all other pieces of legislation. So if another piece of legislation is inconsistent with NZBoRA, and if it was supreme law, then NZBoRA would have the ability to strike down that piece of legislation.
+
+    If it was supreme and did have the ability to strike down other legislation, then there are other requirements that needed to be put in place. Other frameworks such as a constitutional court or a supreme court that has the role of ensuring that NZBoRA and other legislation aren't limiting the rights within NZBoRA. Much like the United States of America and their Supreme Court - a constitutional court that can strike down legislation that parliament has created.
+
+    Essentially, if we created a framework like that, where NZBoRA is supreme law and there is a court that is able to strike down legislation that is inconsistent with NZBoRA - legislation that our government has enacted - then we have an issue when it comes to this concept of parliamentary sovereignty. There would be another branch of government that is essentially able to strike down legislation that a sovereign parliament has created.
+
+    New Zealand's Decision: Subordinate Legislation
+
+    The question became whether or not New Zealand was ready for that sort of framework. The short answer was no. There wasn't much appetite for an entrenched, supreme piece of legislation that fundamentally protected rights. There was the view that our country and our legal system and our political system was relatively progressive when it came to protecting rights. We were one of the first countries to enfranchise women. We had a number of other protections that were well more advanced than a lot of other countries. It was decided that we didn't need to have these extra protections and that the process that we had for protecting the fundamental rights of our citizens was sufficient.
+
+    NZBoRA was still enacted, but without these provisions that entrenched it and made it supreme law. NZBoRA is now part of our constitutional makeup - it is a fundamental piece of legislation, but it is subordinate to all other pieces of legislation. This recognises that parliament is sovereign and that if parliament intended to limit a particular right within NZBoRA, then that legislation prevails.
+
+    Because NZBoRA is subordinate, it operates differently from supreme constitutional documents. In order for NZBoRA to protect fundamental rights and freedoms of individuals against the coercive and supreme authority of sovereign parliament, the courts need to use statutory interpretation. The courts are our backstop in protecting against the potential coercive influence or undue influence of a sovereign parliament upon our individual rights. Should parliament go too far, it is up to the courts to attempt to interpret a piece of legislation in such a way that protects those fundamental rights and freedoms.
+
+    NZBoRA's Purpose and Scope
+
+    The Long Title and Purpose
+
+    NZBoRA's purpose, as stated in the long title, is that NZBoRA is "an act to affirm, protect, promote human rights and fundamental freedoms in New Zealand and to affirm New Zealand's commitment to the International Covenant on Civil and Political Rights."
+
+    NZBoRA translates into domestic legislation our commitments and our obligations under ICCPR. It doesn't legislate for ICESCR - it legislates our obligations under ICCPR but does not legislate our obligations under ICESCR (the International Covenant on Economic, Social and Cultural Rights).
+
+    Why Only ICCPR?
+
+    The reason for focusing only on ICCPR was that it was decided that the rights under ICCPR are fundamental to the rule of law and individual freedoms and they are political in nature and therefore should be protected by legislation. Whereas the International Covenant on Economic, Social and Cultural Rights were better suited to be legislated for and protected on an ad hoc basis. So as they come up, they are better protected using policy, using regulations and so on.
+
+    Types of Rights Under Each Covenant
+
+    In terms of ICCPR, the types of rights that are available under the International Covenant on Civil and Political Rights essentially obligate countries to protect and preserve basic human rights. These include:
+
+    The right to life and human dignity
+
+    Equality before the law
+
+    Freedom of speech, assembly, association
+
+    Religious freedom and privacy
+
+    Freedom from torture and ill treatment and arbitrary detention
+
+    Equality
+
+    Right to a fair trial
+
+    Right to family life and unity
+
+    Minority rights
+
+    These are fundamental - those things that are in essence what a moral and just society ought to protect.
+
+    ICESCR, on the other hand, includes things like:
+
+    Labour rights
+
+    Right to health
+
+    Education
+
+    Adequate standard of living
+
+    Self-determination of individuals and of communities
+
+    Right to freely pursue social, cultural and political goals
+
+    The idea was that things like labour rights, right to health and education would be better protected individually in different pieces of legislation or regulations - policy that drives community housing, for example, or policy that drives access to education, and legislation that is created specifically to increase access to education. Whereas NZBoRA is one piece of legislation that is aimed at protecting all of those fundamental rights - those fundamental human rights that are available under ICCPR.
+
+    Recognition of Existing Rights
+
+    NZBoRA recognises that these rights already exist. The rights that are in the Universal Declaration of Human Rights that are then put into the ICCPR and then further codified into NZBoRA already exist. So we aren't creating new rights - they already exist at common law, as universal rights existing at international law. The legislation itself reaffirms our commitment to and duty as a signatory to the ICCPR.
+
+    The Fundamental Rights Protected by NZBoRA
+
+    The fundamental rights that NZBoRA protects - and these are the types of things that you'll be thinking about if you're reading a fact scenario - if the fact scenario brings up any of these fundamental rights, you're going to immediately think NZBoRA. This is an NZBoRA issue and now I need to start thinking about this notion of legality and how NZBoRA might influence how we interpret this.
+
+    NZBoRA is civil, democratic, political, procedural and anti-discrimination in nature. The key rights include:
+
+    The right to peaceful assembly, including the right to peaceful protest
+
+    The right to freedom of expression - essentially the right to say what you want with certain limits without punishment from the state
+
+    The right not to be discriminated against by the state
+
+    The right to vote in general elections
+
+    The right to justice
+
+    NZBoRA's Structure and Application to Statutory Interpretation
+
+    For the purposes of statutory interpretation - our purposes - the first part of the Act is what is most important. This contains the principles for statutory interpretation. The second part contains those substantive rights and freedoms that are protected by the Act. Focus primarily on the first part when we're talking about statutory interpretation because that's what's going to guide us in our interpretive method.
+
+    Generally speaking, if there is a problem question on NZBoRA in your exam, it will be incorporated into the standard interpretation scenario. You'll need to understand how NZBoRA influences the interpretation of other statutes when fundamental rights are at stake.
+
+    Student Exercise: Applying NZBoRA's Interpretive Framework
+
+    Scenario: The "Public Safety Act" contains the following provision: "Any person who engages in activities that may cause public alarm shall be liable to a fine not exceeding $5,000." 
+
+    Maria, a street performer, is fined under this provision after her mime performance drew a large crowd of onlookers who blocked part of the footpath. The council argues that the gathering "caused public alarm" because some pedestrians had to walk around the crowd.
+
+    Your Task: Work through the NZBoRA interpretive framework:
+
+    Is there NZBoRA engagement?
+
+    What interpretive approach should the court take?
+
+    How might section 6 apply?
+
+    What would be the likely outcome?
+
+    Answer and Explanation:
+
+    NZBoRA engagement: Yes. The council (a public authority) is limiting Maria's freedom of expression through the application of this statute. Freedom of expression includes artistic expression and street performance.
+
+    Interpretive approach: The court would examine whether "activities that may cause public alarm" can be interpreted consistently with NZBoRA rights. The phrase is quite general and could potentially capture a wide range of legitimate expression.
+
+    Section 6 application: Under section 6, if the provision can be given a meaning consistent with freedom of expression, that meaning shall be preferred. The court would likely interpret "public alarm" narrowly - perhaps requiring genuine fear, distress, or safety concerns rather than mere inconvenience or crowd-gathering.
+
+    Likely outcome: The court would probably find that peaceful street performance that simply draws a crowd doesn't constitute "causing public alarm" within the proper interpretation of the Act. The fine would likely be overturned. If Parliament wanted to restrict street performance, it would need to use much clearer language that explicitly addresses this activity.
+
+    This demonstrates how NZBoRA operates through interpretation - protecting rights by preferring meanings that are consistent with fundamental freedoms, while still respecting Parliament's ultimate authority to legislate clearly when it chooses to limit rights.
+
+    Now that we understand NZBoRA's background and purpose, let's examine how it actually operates within our legal system. The key operational provisions are found in sections 2 through 7, which establish the scope, application, and interpretive framework for the Act.
+
+    Sections 2 and 3: Reaffirmation and Scope of Application
+
+    Section 2 serves an important declaratory function - it reaffirms that the rights and freedoms contained within NZBoRA already exist. This provision emphasises that NZBoRA isn't doing anything radical or creating entirely new rights. These are freedoms that are well-established in international law and common law, fundamental to our system of law and constitutional makeup. They would have been protected under the principle of legality we discussed earlier.
+
+    Section 3 defines the crucial scope of application for NZBoRA. The Act applies only to "acts or omissions done by central organs of the state or by any person who respect of the performance of a public function, duty or power." This is absolutely fundamental to understand: if it's an NZBoRA issue, the limitation on your fundamental right must come from a public power.
+
+    This means NZBoRA applies when:
+
+    Parliament limits your fundamental rights through legislation (for example, legislation that restricts your ability to vote)
+
+    Government ministers make decisions that affect your rights (such as an immigration minister's visa decision that you believe unfairly discriminates against you)
+
+    Any public official acting in their official capacity limits your rights
+
+    However, NZBoRA does not apply to private individuals or businesses. If a local bakery refuses to serve you or bake you a cake because you're in a same-sex couple, that wouldn't be an NZBoRA issue - that falls under different legislation like the Human Rights Act. We're only concerned with what public officials are doing, not what private individuals are doing.
+
+    Sections 4-7: The Interpretive Framework
+
+    Sections 4, 5, 6, and 7 are administratively crucial - they guide our statutory interpretive method and tell us exactly how NZBoRA operates within our legal system.
+
+    Section 4: Parliamentary Sovereignty Preserved
+
+    Section 4 is titled "other enactments are not affected" and it essentially subordinates NZBoRA to every other piece of legislation. This section states that no court shall hold any provision of any enactment to be "impliedly repealed or revoked or to be in any way invalid or ineffective" purely because it's inconsistent with NZBoRA.
+
+    This provision recognises and preserves parliamentary sovereignty. Parliament can legislate whatever it likes - they still have to face the political cost of their decisions, but legislation remains one of the highest sources of law. Section 4 automatically places NZBoRA beneath any other legislation passed by Parliament.
+
+    The practical effect is this: if there's an inconsistency between NZBoRA and another piece of legislation, the other legislation prevails. Courts can't declare other legislation invalid or decline to apply it purely because it conflicts with NZBoRA. This reflects the Commonwealth principle of generalia specialia non derogant - where there's a clearly worded statute inconsistent with NZBoRA, and the purpose is clear, the specific statute will apply.
+
+    You might be wondering: if NZBoRA is subordinate and courts must give effect to inconsistent legislation, why does NZBoRA matter at all? The answer lies in the concept of justified limitations and the interpretive process established by the remaining sections.
+
+    Section 5: Justified Limitations
+
+    Section 5 provides the key to NZBoRA's practical operation. It states that "subject to section 4" (remember, that's the subordination provision), the rights and freedoms in NZBoRA "may be subject only to such reasonable limits prescribed by law as can be demonstrably justified in a free and democratic society."
+
+    This section recognises that fundamental rights are not absolute - they can be limited, but there must be good reasons for doing so. The limitation must be:
+
+    Reasonable
+
+    Prescribed by law (not arbitrary)
+
+    Demonstrably justified in a free and democratic society
+
+    This recognises that individual freedoms are necessarily limited by membership in society, balanced against both the rights of others and the interests of the community. Sometimes there may be legitimate objectives that justify limiting individual rights to preserve justice for society as a whole.
+
+    ##### The Proportionality Test
+
+    The key requirement is that any limitation must be proportionate to the objective being pursued. Let's work through a practical example:
+
+    Imagine there's a health and safety objective for limiting assembly in Hagley Park (a public space where we have freedom of assembly rights). If there are legitimate structural safety concerns - perhaps the area isn't structurally sound or emergency services can't access it safely - the government might be justified in limiting our freedom of assembly there.
+
+    However, the limitation must be proportionate:
+
+    A disproportionate limitation might be legislation saying you can't congregate in groups of more than three in Hagley Park
+
+    A proportionate limitation might restrict assembly to groups of no more than 40 people during nighttime hours when ensuring safety becomes more difficult
+
+    The proportionality approach involves three steps:
+
+    Identify the acts - how has parliament limited a fundamental freedom or right?
+
+    Demonstrate the infringement - how do these acts infringe upon the protected right?
+
+    Consider justification - are any limits justified under section 5 as "demonstrably justified in a free and democratic society"?
+
+    This process involves examining parliament's stated purpose for the limitation and determining whether, based on the facts, it's proportionate. This is sometimes called an ad hoc balancing methodology.
+
+    Section 6: Interpretation Consistent with Rights
+
+    Section 6 creates what might seem like a contradiction with section 4. While section 4 says courts must give effect to all other legislation even when inconsistent with NZBoRA, section 6 states that "where an enactment can be given a meaning that is consistent with the rights and freedoms contained in this Bill of Rights, that meaning shall be preferred to any other meaning."
+
+    This apparent tension has led to the development of a sophisticated interpretive approach. Remember our discussions about statutory interpretation - when you're looking at text, context, and purpose, you're examining the natural flexibility of words and asking whether they're capable of different interpretations.
+
+    With NZBoRA issues, it's much the same process. You examine the text and ask whether there's adequate flexibility to read the legislation in a way that's more consistent with NZBoRA - an interpretation that doesn't limit rights as much as a strict reading might suggest.
+
+    Courts will, where possible, read legislation in ways that give effect to NZBoRA rights and freedoms. However, this must be read alongside section 4 - courts cannot decline to apply legislation purely because it's inconsistent with NZBoRA.
+
+    The Principle of Legality in Practice
+
+    This interpretive framework leads us back to the principle of legality we discussed earlier. If Parliament wants to legislate in breach of an affirmed right, it must be done in clear and unambiguous words. Parliament must clearly confront what it's doing.
+
+    This means:
+
+    Parliament cannot limit fundamental rights through vague or ambiguous language
+
+    If there's flexibility in the wording that allows a rights-consistent interpretation, courts will prefer that interpretation
+
+    Only when Parliament has clearly and unambiguously intended to limit a right will courts give effect to that limitation
+
+    Now that we understand the individual sections, let's examine how they work together in practice. The reality is that NZBoRA creates a sophisticated interpretive framework that gives real protection to fundamental rights, even though it remains subordinate to other legislation.
+
+    The Ideal Scenario: Clear Parliamentary Intent
+
+    Ideally, if a piece of legislation is inconsistent with NZBoRA, Parliament would have been very clear that there was an intention for it to be inconsistent with NZBoRA. In this scenario, the courts would be directed to give effect to Parliament's intention and give legal effect to the other piece of legislation that limits the right.
+
+    This reflects the principle we discussed earlier - Parliament must genuinely confront what it's doing when limiting fundamental rights. When Parliament is explicit about its intention to limit rights, courts will respect that decision under section 4.
+
+    When Parliamentary Intent is Unclear: The Balancing Process
+
+    However, the more common and complex scenario occurs when parliamentary intent isn't crystal clear. In these cases, courts will try to find an interpretation that is consistent with NZBoRA. Although we're still guided by Parliament's intention - Parliament remains sovereign - the courts will look at the purpose of legislation and engage in a process of balancing whether or not there has been a justified limit.
+
+    Step 1: The Justification Analysis
+
+    The courts first engage in that ad hoc balancing methodology we discussed under section 5. They ask: is this limitation on fundamental rights demonstrably justified in a free and democratic society? This involves examining:
+
+    The importance of the government objective
+
+    Whether the limitation is proportionate to that objective
+
+    Whether there are less restrictive means available to achieve the same goal
+
+    The severity of the impact on the affected right
+
+    If the court finds that there has been a justified limit - that the limitation passes this proportionality test - then they will give effect to Parliament's intention and apply the legislation as written, even though it limits NZBoRA rights.
+
+    Step 2: The Interpretive Method for Unjustified Limitations
+
+    But here's where it gets interesting. If the court finds that the inconsistency or limitation is not justified based on that ad hoc balancing method, then they move to what we might call the "interpretive rescue" method.
+
+    The courts will look at the words of the provision and see if they can interpret them in such a way that is more consistent with NZBoRA. Remember, this connects back to our standard statutory interpretation approach of examining text, purpose, and context. NZBoRA just gives a slightly different flavour to how we go about interpreting legislation - it's another factor in how we develop our argument.
+
+    There's actually a lot of guidance in the NZBoRA approach because we can go through that balancing method systematically. We can ask ourselves whether the limitation was justified. If it is justified, then we give effect to Parliament's intention and apply the words of the inconsistent legislation. But if we find that the inconsistency or limitation is not justified, then we turn to this interpretive method where we examine whether the natural flexibility of the words allows for a more rights-consistent reading.
+
+    Step 3: When Interpretation Cannot Save the Day
+
+    Sometimes, however, courts find themselves in an impossible position. They may determine that:
+
+    The limitation is not justified under section 5
+
+    But the natural words of the legislation do not allow for any interpretive flexibility
+
+    Even if the limitation is unjustified, if the words simply cannot be read in a more rights-consistent way, then the courts must return to section 4. They must give effect to that inconsistent and unjustified limit on our fundamental rights and freedoms.
+
+    This might seem harsh, but it reflects the fundamental principle of parliamentary sovereignty. Courts cannot legislate from the bench - they cannot change the words Parliament has chosen, even when those words create unjustified limitations on rights.
+
+    Real-World Examples of Unjustified Limitations
+
+    There have indeed been cases where courts have been required to give effect to unjustified limitations on fundamental freedoms. In these cases, courts have gone through this entire process:
+
+    They've applied the ad hoc balancing method
+
+    They've found that the limitation is simply not justifiable under section 5 in a free and democratic society
+
+    They've examined whether the proportionate test can be satisfied
+
+    They've concluded it cannot be satisfied
+
+    But they haven't been able to find, within the natural flexibility of the words provided by Parliament, a more consistent interpretation
+
+    Therefore, they've had to give effect to that unjustified provision
+
+    In these situations, there is essentially no remedy for the individual whose right has been unjustifiably limited. Courts cannot provide relief because they cannot change legislation. The only remedy comes from Parliament changing that law.
+
+    The Remedial Framework: Section 7 and Beyond
+
+    This is where NZBoRA's preventive mechanisms become crucial. We might assume that Parliament was not fully aware that a piece of legislation would limit someone's fundamental right in a particular way. To address this, we have section 7, which requires the Attorney-General to report to Parliament where a Bill appears to be inconsistent with NZBoRA.
+
+    In the Bill-making process, we go through every means possible to ensure that a piece of legislation isn't going to limit a fundamental right. If it does limit a fundamental right, section 7 gives Parliament the opportunity to consider and argue how that limitation is legitimate, proportionate, and justified in a free and democratic society.
+
+    Declaration of Inconsistency
+
+    There's one other provision that provides a form of remedy when courts find unjustified limitations. Should the courts find that there is an unjustified limit, they can issue a declaration of inconsistency. This is a formal statement that the legislation unjustifiably limits NZBoRA rights.
+
+    Once such a declaration is made, the Attorney-General must take that declaration of unjustified inconsistency to the House of Representatives and say: "This is an unjustified limitation on fundamental rights. You have X amount of days to respond to this."
+
+    This creates a formal process that forces Parliament to confront the consequences of its legislation. Parliament must then either:
+
+    Create new legislation that removes the unjustified limitation, or
+
+    Provide a public justification for maintaining that limitation
+
+    This is essentially the only remedy we have to address unjustified inconsistencies. It goes back to Parliament to respond to, recognising that in our constitutional system, Parliament remains the ultimate authority for law-making.
+
+    Bringing It All Together: NZBoRA as an Interpretive Tool
+
+    What this complete framework shows us is that NZBoRA operates much like our standard approach of examining text, purpose, and context, but with additional layers of analysis. When you encounter legislation that potentially affects fundamental rights, you'll work through this process:
+
+    Identify the NZBoRA engagement - is a public power limiting a protected right?
+
+    Examine parliamentary intent - has Parliament clearly intended to limit the right?
+
+    Apply the justification test - if there's a limitation, is it demonstrably justified in a free and democratic society?
+
+    Use interpretive flexibility - if the limitation isn't justified, can the words be read more consistently with NZBoRA?
+
+    Apply section 4 if necessary - if Parliament's words are clear and inflexible, give effect to them even if the limitation is unjustified
+
+    Consider remedial mechanisms - are there grounds for a declaration of inconsistency?
+
+    This framework ensures that fundamental rights receive robust protection through the interpretive process, while maintaining parliamentary sovereignty. This represents a distinctly New Zealand approach that balances democratic governance with rights protection - and understanding this nuanced balance is essential for your legal practice.
+
+    The key insight is that NZBoRA gives courts significant tools to protect rights through interpretation, but it does so within our constitutional framework rather than overriding it. This makes NZBoRA analysis an essential skill for any lawyer dealing with legislation that touches on fundamental rights and freedoms.
+
+    Student Exercise: Comprehensive NZBoRA Analysis
+
+    Scenario: The "Emergency Powers Act" states: "During a declared emergency, the Minister may impose such restrictions on movement and assembly as are necessary for public safety." 
+
+    During a flood emergency, the Minister issues an order prohibiting all gatherings of more than 5 people, including religious services, family gatherings, and support group meetings. The order remains in place for 3 months after flood waters have receded. 
+
+    Sarah challenges this order, arguing it unjustifiably limits her rights to freedom of assembly and religious freedom.
+
+    Your Task: Conduct a complete NZBoRA analysis:
+
+    Identify the NZBoRA rights engaged
+
+    Apply the section 5 justified limitations test
+
+    Consider the interpretive options under section 6
+
+    Determine the likely outcome and reasoning
+
+    Answer and Explanation:
+
+    Rights engaged:
+
+    Freedom of peaceful assembly (protected under NZBoRA)
+
+    Freedom of religion and belief (protected under NZBoRA)
+
+    The Minister (public authority) is clearly limiting these rights through statutory power
+
+    Section 5 justified limitations analysis:
+
+    Legitimate objective: Public safety during emergency - this is clearly a legitimate government objective
+
+    Prescribed by law: Yes, the limitation is authorised by statute
+
+    Proportionality analysis:
+
+    During active flooding: A complete prohibition might be justified given immediate safety risks
+
+    Three months after flood waters receded: Much harder to justify - the emergency rationale has largely disappeared
+
+    Blanket prohibition vs targeted approach: A complete ban on all gatherings (including small religious services) seems disproportionate when less restrictive measures might achieve the same safety objectives
+
+    Section 6 interpretive options:
+
+       The phrase "necessary for public safety" provides interpretive flexibility. Courts could interpret "necessary" strictly, requiring the Minister to demonstrate that restrictions are actually needed for ongoing safety concerns, not just convenient for administrative purposes.
+
+    Likely outcome:
+
+       The court would likely find:
+
+    Initial restrictions during active flooding were justified
+
+    Continuing restrictions for 3 months after flood waters receded were not demonstrably justified
+
+    The court would interpret "necessary for public safety" as requiring ongoing, actual safety concerns
+
+    The blanket prohibition would be found disproportionate - the Minister should have used more targeted, less restrictive measures
+
+    Sarah's challenge would likely succeed regarding the extended timeframe and blanket nature of the restrictions
+
+    This exercise demonstrates the complete NZBoRA analytical framework: identifying rights engagement, applying the justified limitations test, using interpretive tools where possible, and reaching conclusions based on proportionality and necessity rather than mere government convenience.
+
+    In-Confidence
+
+    In-Confidence
+
+    In-Confidence
+
+    In-Confidence

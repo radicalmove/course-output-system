@@ -1,0 +1,311 @@
+document_type: lecture_slides_yaml
+course_code: CRJU150
+source_file: CRJU150 2024 L7 Slides.pptx
+extracted_title: Structure of a case
+transcript_metadata:
+  speaker_role: Lecturer
+  language: en-NZ
+  notes:
+  - Verbatim import from slides including speaker notes and image placeholders; no text edits.
+render_hints:
+  exporter_target: slides
+  paragraph_split: blank_line
+  subheading_detection: match-exact-paragraph-start
+structure:
+  section_outline:
+  - Structure of a case
+  - Previous Lecture Recap
+  - "An unreported case (older) – \vLowe v Auckland City Council HC Auckland AP44/93, 12 May 1993"
+  - "An unreported case (modern) – \vNew Zealand Police v Heath [2019] NZDC 16542"
+  - 'Summary: 4 main points about the anatomy of a case'
+  - A Note on Law and Fact
+  - The Structure of a Case
+  - Kinney v Police
+  - Kinney v Police – anatomy of the case
+  - Kinney v Police – anatomy of the case cont.
+  - Kinney v Police – anatomy of the case
+  - Facts
+  - Facts in Police v Kinney
+  - Facts in Police v Kinney cont.
+  - Issue
+  - Issue in Kinney v Police
+  - Issue in Kinney v Police cont.
+  - Issue in Kinney v Police cont.
+  - Rule
+  - The “rule” in Kinney v Police
+  - The “rule” in Kinney v Police cont.
+  - The “rule” in Kinney v Police cont.
+  - The “rule” in Kinney v Police cont.
+  - Application
+  - Application in Kinney v Police
+  - Application in Kinney v Police cont.
+  - Next Lecture
+  - Structure of a case
+content_blocks:
+- type: heading
+  level: 2
+  text: Structure of a case
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 4, Lecture 1
+
+    Jono Folwell'
+- type: heading
+  level: 2
+  text: Previous Lecture Recap
+- type: paragraph
+  text: 'Terminology and syntax of case names
+
+    Terminology regarding parties to a case
+
+    Terminology relating to courts/Judges
+
+    Reporting and citing cases
+
+    Example of a reported judgment'
+- type: heading
+  level: 2
+  text: "An unreported case (older) – \vLowe v Auckland City Council HC Auckland AP44/93, 12 May 1993"
+- type: paragraph
+  text: "An unreported case (older) – Lowe v Auckland City Council HC Auckland AP44/93, 12 May 1993 \n3) The defendant at first instance\n4) The prosecutor at first instance\n1) Where the case was heard\n2) Court reference number\n8) No paragraph numbers? – cite by page\n7) Type of judgment\n6) Counsel?\n5) Two dates – indicator of reserved judgment"
+- type: heading
+  level: 2
+  text: "An unreported case (modern) – \vNew Zealand Police v Heath [2019] NZDC 16542"
+- type: paragraph
+  text: 'An unreported case (modern) – New Zealand Police v Heath [2019] NZDC 16542
+
+    2) Neutral citation
+
+    1) Court heard in
+
+    5) Type of judgment
+
+    6) Paragraph numbers
+
+    4) Police prosecutor
+
+    3) Same date – indicator of oral judgment'
+- type: heading
+  level: 2
+  text: 'Summary: 4 main points about the anatomy of a case'
+- type: paragraph
+  text: 'Who are the parties and how would you refer to them?
+
+    What Court was it in and who was the Judge (or Judges)?
+
+    Was it a reserved judgment or not?
+
+    Is the case reported or unreported?'
+- type: heading
+  level: 2
+  text: A Note on Law and Fact
+- type: images
+  items:
+  - description: Content Placeholder 5
+    filename: image.PNG
+- type: heading
+  level: 2
+  text: The Structure of a Case
+- type: paragraph
+  text: "Five typical aspects to identify when analysing the structure of a case:\nFacts\nIssue\nRule \nApplication\nConclusion\nIf there is more than one issue, you would not repeat the facts each time, but will need to go through issue, rule, application and conclusion for each"
+- type: heading
+  level: 2
+  text: Kinney v Police
+- type: images
+  items:
+  - description: Content Placeholder 3
+    filename: image.jpg
+- type: heading
+  level: 2
+  text: Kinney v Police – anatomy of the case
+- type: paragraph
+  text: 'Who are the parties, and how should we refer to them?
+
+    What Court was this case decided in, and who was the Judge?
+
+    Is this case reported? If so, where/how would we cite the case?
+
+    Is the decision in this case a “reserved” decision?'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.png
+- type: heading
+  level: 2
+  text: Kinney v Police – anatomy of the case cont.
+- type: paragraph
+  text: 'Who are the parties, and how should we refer to them?
+
+    Between Kinney and the Police.  Kinney is the appellant and the Police are the respondent
+
+    What Court was this case decided in, and who was the Judge?
+
+    High Court, and the Judge was Woodhouse J'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.png
+- type: heading
+  level: 2
+  text: Kinney v Police – anatomy of the case
+- type: paragraph
+  text: 'Is this case reported? If so, where/how would we cite the case?
+
+    Yes – 1971 New Zealand Law Reports (see second page) at page 924
+
+    Is the decision in this case a “reserved” decision?
+
+    Yes – there are two dates.  The appeal was heard on 10 March 1971 and the decision was given on 5 April 1971'
+- type: images
+  items:
+  - description: Picture 2
+    filename: image.png
+- type: heading
+  level: 2
+  text: Facts
+- type: paragraph
+  text: 'The “what, who, where, when, how” aspect of a case
+
+    Proven facts, not claims/arguments or hypotheticals
+
+    For our purposes, facts also include what the charge(s) was and, if it is an appeal, the history of the case (what court it was first heard in, what the first Judge decided etc)'
+- type: heading
+  level: 2
+  text: Facts in Police v Kinney
+- type: paragraph
+  text: 'Kinney (who) was at the Napier Botanical Gardens (where), attending a concert (what)
+
+    As he was leaving he waded up to his knees into an ornamental pond, in the direction of two ducks, returning to land after a minute or so (what)
+
+    He was arrested and charged with behaving, in a public place, in a disorderly manner, contrary to section 3D of the Police Offences Act 1927 (what)
+
+    Convicted in the District Court, appealed to the High Court (what)'
+- type: heading
+  level: 2
+  text: Facts in Police v Kinney cont.
+- type: paragraph
+  text: 'An example of a test/tutorial answer identifying the “facts” of the case
+
+    “Kinney was at the Napier Botanical Gardens, attending a concert.  As he was leaving he waded up to his knees into an ornamental pond, in the direction of two ducks, returning to land after a minute or so.  He was arrested and charged with behaving, in a public place, in a disorderly manner, contrary to section 3D of the Police Offences Act 1927.  He was convicted in the District Court and has appealed to the High Court”'
+- type: heading
+  level: 2
+  text: Issue
+- type: paragraph
+  text: 'The specific legal issue (or issues) that the Judge had to decide to resolve the case
+
+    In a criminal case about whether the defendant committed a crime, the issue will likely relate to the “elements” of the offence need to be proved to make the defendant guilty
+
+    A question in relation to the element(s) which is in dispute will be the issue(s)
+
+    Sometimes it will be explicit what is in dispute and what is not, but on other occasions you will need to work it out from what the judge says
+
+    You should always try to phrase the issue as a question, which can then be answered'
+- type: heading
+  level: 2
+  text: Issue in Kinney v Police
+- type: paragraph
+  text: 'The alleged offence (from page 925, lines 1-4) under s 3D of the Police Offences Act has two elements (each containing options):
+
+    “Every person commits an offence … who, in or within view of any public place … behaves in a riotous, offensive, threatening, insulting, or disorderly manner, or uses any threatening, abusive, or insulting words.”
+
+    (Element 1 and Element 2)
+
+    Both elements must be proved (beyond reasonable doubt) for Kinney to be convicted'
+- type: heading
+  level: 2
+  text: Issue in Kinney v Police cont.
+- type: paragraph
+  text: 'Determining the issue from the elements of the offence:
+
+    Element 1:
+
+    Not in dispute – it was in or within view of a public place
+
+    Element 2:
+
+    Not in dispute – Kinney was not behaving in riotous, offensive, threatening, or insulting manner, or using any threatening, abusive or insulting words
+
+    In dispute (i.e. issue for the Court): was Kinney behaving in disorderly manner?'
+- type: heading
+  level: 2
+  text: Issue in Kinney v Police cont.
+- type: paragraph
+  text: 'An example of a test/tutorial answer identifying the “issue” in the case:
+
+    “To be found guilty of an offence against section 3D(1) of the Police Offences Act 1927, Kinney needs to have behaved, in or within view of any public place, in a riotous, offensive, threatening, insulting, or disorderly manner, or used any threatening, abusive, or insulting words.  The only issue in dispute for the Judge was whether Kinney had behaved in a disorderly manner”'
+- type: heading
+  level: 2
+  text: Rule
+- type: paragraph
+  text: 'The “rule” in a case is some legal principle which determines the answer to the specific (legal) issue
+
+    Sometimes this will not be stated explicitly, and you will have to work out what “rule” the Judge has used to decide the issue'
+- type: heading
+  level: 2
+  text: The “rule” in Kinney v Police
+- type: paragraph
+  text: "Recall that the issue was, essentially: “was Kinney behaving in a disorderly manner?”\nWoodhouse J (at page 925, lines 49-51), identifies the “rule” that is used to determine the issue as follows: \n“The expression ‘disorderly behaviour’ is, of course, a somewhat nebulous term…but it is clear that the conduct under review must be something more than unmannerly, or disturbing, or annoying…”."
+- type: heading
+  level: 2
+  text: The “rule” in Kinney v Police cont.
+- type: paragraph
+  text: "Why was this interpretation adopted? \nEssentially, section 3D (the offence in this case) is not about “scoop[ing] up all sorts of minor troubles and it certainly is not designed to enable the police to discipline every irregular or inconvenient, or exhibitionist activity or to put a criminal sanction on over-exuberant behaviour, even when it might be possible to discern a few conventional hands raised in protest or surprise” (page 926, lines 2-6)."
+- type: heading
+  level: 2
+  text: The “rule” in Kinney v Police cont.
+- type: paragraph
+  text: 'An example of a test/tutorial answer identifying the “rule” used to determine the issue in the case:
+
+    “The rule that Woodhouse J relied on to decide the issue was that, to be disorderly behaviour, the conduct under review must be “something more than unmannerly, or disturbing, or annoying” (from page 925, lines 49-51).”'
+- type: heading
+  level: 2
+  text: The “rule” in Kinney v Police cont.
+- type: paragraph
+  text: 'The best answers would then go on to say something like:
+
+    “This interpretation of disorderly behaviour was adopted because section 3D of the Police Offences Act 1927 is not about “scoop[ing] up all sorts of minor troubles and it certainly is not designed to enable the police to discipline every irregular or inconvenient, or exhibitionist activity or to put a criminal sanction on over-exuberant behaviour, even when it might be possible to discern a few conventional hands raised in protest or surprise” (from page 926, lines 2-6).”'
+- type: heading
+  level: 2
+  text: Application
+- type: paragraph
+  text: 'Simply asking what follows, on the facts of the case, from the rule
+
+    This part is about identifying how the Judge resolved the issue, by “applying” the rule to the facts'
+- type: heading
+  level: 2
+  text: Application in Kinney v Police
+- type: paragraph
+  text: 'Woodhouse J (at page 926, lines 11-14):
+
+    “I am clearly of the opinion that while the activity complained of may deserve to be labelled immature or even stupid, it nevertheless falls well short [of disorderly behaviour].”'
+- type: heading
+  level: 2
+  text: Application in Kinney v Police cont.
+- type: paragraph
+  text: 'An example of a test/tutorial answer explaining how the judge applied the rule to the facts to determine the issue:
+
+    “Woodhouse J held that Kinney’s conduct did not amount to disorderly behaviour, finding that “while the activity complained of may deserve to be labelled immature or even stupid, it nevertheless falls well short” of the test he had previously set out (at page 926, lines 11-14)”'
+- type: heading
+  level: 2
+  text: Next Lecture
+- type: paragraph
+  text: 'Analysing a case (will use Kinney again as our example)
+
+    Reading:
+
+    Required – Penk & Russell at 18.1-18.2
+
+    Optional - Goodhart “Determining the Ratio Decidendi of a Case” (1930) 40(2) The Yale Law Journal 161 (on LEARN)'
+- type: heading
+  level: 2
+  text: Structure of a case
+- type: paragraph
+  text: 'CRJU150 Legal Method in the Criminal Justice Context
+
+    Week 4, Lecture 1
+
+    Jono Folwell'
+transcript:
+  format: raw_text
+  content: ''
