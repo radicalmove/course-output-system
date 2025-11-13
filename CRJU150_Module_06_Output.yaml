@@ -372,13 +372,28 @@ module:
                 - "Circle sentences lacking facts or reasoning."
                 - "Write one suggestion for improvement."
         - lesson_id: "6.5.3"
-          lesson_title: "IRAC peer workshop (Moodle)"
+          lesson_title: "IRAC peer exchange (Major activity)"
           minutes_for_learners: 45
           notes:
-            - "Set up a Moodle workshop where students upload a full IRAC paragraph and grade two peers."
+            - "Host a standard LMS discussion/assignment where students upload a full IRAC paragraph and review two peers."
           content_blocks:
             - type: subheading
-              text: "Workshop instructions"
+              text: "Peer-exchange instructions"
             - type: paragraph
               text: >-
-                Learners submit a 200-word IRAC response to a short scenario. Moodle assigns two peers to evaluate each submission using a rubric (issue, rule accuracy, application depth, conclusion clarity). Encourage references to paragraph numbers in feedback.
+                Learners submit a 200-word IRAC response to a short scenario in the LMS discussion space. The facilitator pairs
+                them manually (or students self-select) to review two peers’ paragraphs using a provided rubric (issue framing,
+                rule accuracy, application depth, conclusion clarity). Encourage references to paragraph numbers in feedback.
+        - lesson_id: "6.5.4"
+          lesson_title: "AISLA coaching – IRAC rehearsal (Major activity)"
+          minutes_for_learners: 35
+          notes:
+            - "Prompt AISLA to act as a supervising solicitor critiquing IRAC paragraphs."
+          content_blocks:
+            - type: subheading
+              text: "AISLA prompt"
+            - type: paragraph
+              text: >-
+                Learners ask AISLA to review their draft IRAC paragraph (issue, rule, application, conclusion). The persona questions unclear
+                statements (“Where is your pinpoint?”), requests tighter application, and offers suggestions. Students iterate until the virtual
+                supervisor is satisfied, then log two improvements they will carry into Assessment 3.

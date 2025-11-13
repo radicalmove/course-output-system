@@ -177,6 +177,21 @@ module:
                 - "Is the statement necessary for the decision?"
                 - "Does it address facts not before the court?"
                 - "Could it still be persuasive in another scenario?"
+        - lesson_id: "5.2.3"
+          lesson_title: "AISLA moot – ratio versus obiter (Major activity)"
+          minutes_for_learners: 35
+          notes:
+            - "Ask learners to use AISLA as a High Court judge questioning their classification of case passages."
+          content_blocks:
+            - type: subheading
+              text: "AISLA prompt"
+            - type: paragraph
+              text: >-
+                Have AISLA role-play a judge who challenges whether a quoted passage is ratio or obiter.
+                Learners provide the extract (e.g., from Kinney or Peterson), defend their position, ask
+                AISLA to raise counterarguments, and iterate until they can restate the ratio succinctly.
+                Encourage them to request feedback on clarity and to record one insight from the exchange
+                for their reflection.
     - topic_code: "5.3"
       topic_title: "How courts treat earlier authorities"
       lessons:

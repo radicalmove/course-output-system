@@ -345,6 +345,25 @@ module:
                 - "1987: Court of Appeal articulates Treaty partnership principles."
                 - "2004: Supreme Court recognises NZ conditions."
                 - "Today: Tikanga and Treaty arguments appear in sentencing and policy design."
+        - lesson_id: "2.3.3"
+          lesson_title: "AISLA conversation – briefing a Minister (Major activity)"
+          minutes_for_learners: 35
+          notes:
+            - "Have learners use AISLA to simulate a conversation with a newly appointed Minister of Justice who needs a Treaty/tikanga briefing."
+          content_blocks:
+            - type: subheading
+              text: "AISLA prompt"
+            - type: paragraph
+              text: >-
+                Ask AISLA to role-play a Minister preparing for a press conference about a sentencing
+                decision that referenced tikanga. Learners must explain how parliamentary sovereignty,
+                Treaty principles, and tikanga recognition interact, then answer follow-up questions
+                from the persona. Encourage them to request challenges (e.g., “Convince me this doesn’t
+                threaten judicial independence”) and to cite Module 2 readings.
+            - type: paragraph
+              text: >-
+                After the chat, have students jot a 100-word reflection for the tutorial forum outlining
+                one misconception the virtual Minister had and how they corrected it with evidence.
     - topic_code: "2.4"
       topic_title: "The rule of law and the common law tradition"
       lessons:

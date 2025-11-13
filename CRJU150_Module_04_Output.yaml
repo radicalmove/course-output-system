@@ -267,16 +267,18 @@ module:
                 - "Extract the ratio and note citations."
                 - "Draft the IRAC paragraph with pinpoints."
         - lesson_id: "4.3.3"
-          lesson_title: "Case brief peer review (Moodle)"
+          lesson_title: "Case brief peer exchange (Major activity)"
           minutes_for_learners: 40
           notes:
-            - "Set up a Moodle workshop where students upload a 250-word FIRAC summary and provide feedback."
+            - "Use the LMS discussion/assignment space for learners to upload a 250-word FIRAC summary and provide feedback."
           content_blocks:
             - type: subheading
               text: "Peer-review instructions"
             - type: paragraph
               text: >-
-                Students submit a short FIRAC summary with pinpoints. Moodle assigns two peers to review using a rubric that checks facts, issue, rule, application, and conclusion. Encourage constructive suggestions and require a self-reflection after revisions.
+                Learners post a 250-word FIRAC summary (with pinpoints) to the discussion space. The facilitator pairs
+                them (or students self-select) to review two peers using a rubric covering facts, issue, rule, application,
+                and conclusion. Encourage constructive suggestions and require a short self-reflection after revisions.
     - topic_code: "4.4"
       topic_title: "Types of judicial opinions"
       lessons:
