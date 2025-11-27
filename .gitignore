@@ -1,0 +1,17 @@
+# OS cruft
+.DS_Store
+
+# Virtual environments
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Generated outputs
+exports/
+markdown_exports/
+tools/__pycache__/
+
+# Editor/IDE temp files
+*.swp

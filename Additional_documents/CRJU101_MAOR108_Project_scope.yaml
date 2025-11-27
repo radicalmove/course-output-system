@@ -1,0 +1,205 @@
+project:
+  id: "CRJU101_MAOR108_12MODULE_EXPANSION"
+  title: "CRJU101 and MAOR108 12-Module Expansion and Rebuild"
+  purpose: "Rebuild CRJU101 and MAOR108 into a consistent 12-module UC Online structure by reorganising content in Moodle, reworking Rise lessons, applying the latest UC Online template, and making light-touch assessment and content refinements."
+
+scope:
+  included:
+    - "Rebuild both courses in Moodle using a consistent 12-module pattern."
+    - "Rebuild and reorganise Rise content using efficient copy, paste, duplication and light rewriting."
+    - "Create new module-level framing text, introductions, transitions, and brief summaries."
+    - "Ensure existing content fits the new structure logically and cleanly."
+    - "Light-touch assessment updates for clarity, alignment, and AI-resilience."
+    - "Full QA pass on navigation, formatting, consistency, and sequencing."
+    - "Update both courses to reflect the latest UC Online course template."
+
+  excluded:
+    - "Major rewriting of academic content."
+    - "New media production or animation."
+    - "Major assessment redesign or new assessment formats."
+    - "Curriculum redevelopment or CUAP-level changes."
+
+courses:
+  - code: "CRJU101"
+    current_modules: 7
+    target_modules: 12
+    reason_for_hours: "CRJU101 already contains more segmented and sequential content, making it easier to restructure into 12 modules. Rise content can be efficiently reorganised using copy/paste workflows with AI-assisted transitions."
+
+  - code: "MAOR108"
+    current_modules: 4
+    target_modules: 12
+    reason_for_hours: "MAOR108 consists of four large conceptual modules requiring more detailed structural planning and more Rise reorganisation to distribute content evenly into twelve modules."
+
+task_detail:
+
+  - id: "T0"
+    name: "Summary of workload difference"
+    crju101_hours: "50-60"
+    maor108_hours: "65-80"
+    justification: "MAOR108 requires more work due to the need to split four large conceptual modules into twelve, requiring more conceptual planning and more Rise reorganisation. CRJU101 has clearer and more linear segmentation. AI accelerates structural drafting, rewriting transitions, and producing framing text."
+
+  - id: "T1"
+    name: "Course and content mapping"
+    description: "Review current Moodle and Rise content, identify split points, map module boundaries, and determine how existing content fits the new 12-module structure."
+    justification: "MAOR108 requires more conceptual assessment due to larger original modules. AI assists with generating a structural map."
+    hours_crju101: "4-6"
+    hours_maor108: "8-10"
+
+  - id: "T2"
+    name: "Design of 12-module structure"
+    description: "Create 12-module outlines, establish module purposes, allocate lessons, and define learning flow."
+    justification: "CRJU101 is more linear; MAOR108 requires deeper thematic planning and redistribution."
+    hours_crju101: "4-6"
+    hours_maor108: "8-10"
+
+  - id: "T3"
+    name: "Rise content rebuild and reorganisation"
+    description: "Restructure Rise content via copy/paste workflows. Duplicate and move relevant blocks, reorganise sequencing, and insert short AI-generated transitions, introductions, and framing statements."
+    justification: "MAOR108 requires more Rise manipulation because more content must be redistributed. CRJU101 has more naturally segmented content."
+    hours_crju101: "18-24"
+    hours_maor108: "30-38"
+
+  - id: "T4"
+    name: "Moodle course rebuild"
+    description: "Build complete 12-module structure in Moodle, embed Rise lessons, and apply UC Online design conventions."
+    justification: "Workload is similar across both courses, with slight reduction for MAOR108 due to clearer independent blocks."
+    hours_crju101: "12-14"
+    hours_maor108: "10-12"
+
+  - id: "T5"
+    name: "Assessment alignment and refinement"
+    description: "Update numbering, module references, AI-related instructions, and minor text clarity. No redesign."
+    justification: "Both courses require consistent refinement but not redesign."
+    hours_crju101: "5-6"
+    hours_maor108: "4-6"
+
+  - id: "T6"
+    name: "Quality assurance and polish"
+    description: "Full QA pass across Moodle and Rise checking navigation, consistency, broken links, formatting, and rendering."
+    justification: "MAOR108 requires slightly more QA due to more extensive Rise editing."
+    hours_crju101: "5-6"
+    hours_maor108: "5-7"
+
+  - id: "T7"
+    name: "Update to latest UC Online course template"
+    description: "Apply the newest UC Online template, including headings, banners, colour schemes, activity icons, weekly overview layout, and general formatting updates."
+    justification: "Template updates are mechanical and supported by reusable patterns. Required for programme-level consistency."
+    hours_crju101: "4-6"
+    hours_maor108: "4-6"
+
+resource_summary:
+  instructional_design:
+    crju101_total_hours: "50-60"
+    maor108_total_hours: "65-80"
+    combined_total_hours: "115-140"
+  reason_for_difference: "MAOR108 rebuild requires more conceptual planning and more extensive Rise reorganisation due to the need to split four large modules into twelve. CRJU101 is more linear and faster to restructure. AI support accelerates transitions, framing text, and module outline generation."
+
+sme_involvement:
+  expected: "Low"
+  estimated_hours: "5-10"
+  justification: "Primarily for confirming interpretation of conceptual content during MAOR108 module splitting, not for content rewriting."
+
+risks:
+  - name: "Rise reorganisation complexity"
+    explanation: "MAOR108 may require more manual block reshuffling than estimated."
+  - name: "Module split flow issues"
+    explanation: "Splitting larger modules risks breaking flow; mitigated with AI-supported transition writing."
+  - name: "Assessment reference mismatches"
+    explanation: "All numbering and module references must be updated accurately after rebuild."
+  - name: "Template update minor delays"
+    explanation: "Template application can reveal inconsistencies requiring additional formatting passes."
+
+deliverables:
+  - "Rebuilt 12-module Moodle course for CRJU101"
+  - "Rebuilt 12-module Moodle course for MAOR108"
+  - "Reorganised Rise lessons aligned with new modules"
+  - "Updated assessments with improved clarity"
+  - "Both courses refreshed using the latest UC Online template"
+  - "Completed QA across Moodle and Rise"
+
+weekly_workload_plan:
+
+  - week: "Week 1"
+    dates: "25 Nov – 1 Dec"
+    focus: "High-level structural planning for both courses"
+    hours: "12-15"
+    tasks:
+      - "CRJU101 content mapping"
+      - "MAOR108 content mapping"
+      - "Draft initial 12-module outlines for both courses"
+    rationale: "Cognitive-heavy planning work done early while workload is lower."
+
+  - week: "Week 2"
+    dates: "2 Dec – 8 Dec"
+    focus: "MAOR108 Rise Rebuild Part 1"
+    hours: "14-18"
+    tasks:
+      - "Rebuild MAOR108 Modules 1–3 in Rise"
+      - "Add AI-supported transitions and framing"
+    rationale: "Begin steady Rise work with manageable scope."
+
+  - week: "Week 3"
+    dates: "9 Dec – 15 Dec"
+    focus: "MAOR108 Rise Rebuild Part 2"
+    hours: "14-18"
+    tasks:
+      - "Rebuild MAOR108 Modules 4–6"
+      - "Continue refining structural flow"
+    rationale: "Maintain consistent progress before shutdown."
+
+  - week: "Week 4"
+    dates: "16 Dec – 22 Dec"
+    focus: "MAOR108 Rise Rebuild Part 3"
+    hours: "12-15"
+    tasks:
+      - "Rebuild MAOR108 Modules 7–9"
+      - "Prepare remaining tasks for early January"
+    rationale: "Lower load before closure while keeping momentum."
+
+  - week: "UNIVERSITY CLOSED"
+    dates: "23 Dec – 4 Jan"
+    focus: "No work"
+    hours: "0"
+    tasks:
+      - "University closed"
+    rationale: "Mandatory shutdown period."
+
+  - week: "Week 5"
+    dates: "6 Jan – 12 Jan"
+    focus: "CRJU101 Structure and Initial Rebuild"
+    hours: "12-15"
+    tasks:
+      - "Finalise CRJU101 12-module structure"
+      - "Begin initial Rise block reorganisation"
+      - "Start applying UC Online template updates"
+    rationale: "Light-to-medium workload suitable for post-break restart."
+
+  - week: "Week 6"
+    dates: "13 Jan – 19 Jan"
+    focus: "CRJU101 Main Rebuild"
+    hours: "14-18"
+    tasks:
+      - "Rebuild CRJU101 Modules 1–6 in Rise"
+      - "Build Moodle shell for CRJU101"
+      - "Continue course template updates"
+    rationale: "Mechanical tasks ideal for mid-January productivity."
+
+  - week: "Week 7"
+    dates: "20 Jan – 26 Jan"
+    focus: "Final Assembly, Assessments, and QA"
+    hours: "14-18"
+    tasks:
+      - "Rebuild CRJU101 Modules 7–12"
+      - "Assessment alignment for both courses"
+      - "Initial QA across Rise and Moodle"
+    rationale: "Ensures both courses are structurally complete before buffer week."
+
+  - week: "Week 8"
+    dates: "27 Jan – 2 Feb"
+    focus: "Buffer and Final QA"
+    hours: "0-4"
+    tasks:
+      - "Minor fixes and adjustments"
+      - "Final consistency checks"
+      - "Publish-ready validation"
+    rationale: "Ensures a safe margin before go-live on 2 February."
